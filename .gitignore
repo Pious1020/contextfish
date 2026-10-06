@@ -1,0 +1,51 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Rust
+target/
+
+# Local tool state and run output
+runs/
+.contextfish/
+
+# Benchmark run archives, datasets and evidence dumps (kept locally only)
+docs/evidence/
+bench/broad_eval/archive/
+bench/broad_eval/integration-audit/
+bench/neural/partitions/
+*.zip
+*.tar.gz
+*.gz
+*.log
+
+# Vendored third-party source (provenance recorded in engines/contextfish-stockfish/PROVENANCE.json)
+engines/contextfish-stockfish/upstream/
+engines/contextfish-stockfish/vendor/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+
+# Secrets
+.env*
+*.pem
+*.key
+*.p12
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

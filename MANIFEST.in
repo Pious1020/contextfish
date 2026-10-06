@@ -1,0 +1,10 @@
+include README.md MVP_PLAN.md IMPLEMENTATION_CONTRACT.md uv.lock
+recursive-include bench *.py *.json *.md *.js *.mjs *.sbatch *.sh *.txt
+recursive-include docs *.md *.json *.txt *.patch *.log
+recursive-include tests *.py
+recursive-include src/contextfish/_rust *.rs Cargo.toml Cargo.lock
+recursive-include engines/contextfish-stockfish *.cpp *.h *.hpp *.json *.md *.txt AUTHORS COPYING
+recursive-include schemas *.json
+prune src/contextfish/_rust/target
+prune bench/broad_eval/archive
+prune bench/broad_eval/integration-audit
