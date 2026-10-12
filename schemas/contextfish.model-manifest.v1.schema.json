@@ -1,0 +1,68 @@
+{
+  "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+  "$id": "contextfish.model-manifest.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": true,
+  "properties": {
+    "architecture": {
+      "const": "source-conv-pairs-128-v1"
+    },
+    "calibrated": {
+      "type": "boolean"
+    },
+    "encoder_version": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "feature_version": {
+      "const": "contextfish.observable-features.v2.1"
+    },
+    "head_version": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "kind": {
+      "const": "contextfish.neural-bundle.v1"
+    },
+    "model_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "parameters": {
+      "maximum": 6000000,
+      "minimum": 4000000,
+      "type": "integer"
+    },
+    "status": {
+      "type": "string"
+    },
+    "supported_max_spans": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "tokenizer_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "training_target": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "architecture",
+    "parameters",
+    "model_sha256",
+    "tokenizer_sha256",
+    "encoder_version",
+    "head_version",
+    "feature_version",
+    "training_target",
+    "status",
+    "calibrated",
+    "supported_max_spans"
+  ],
+  "type": "object"
+}

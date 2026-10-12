@@ -1,0 +1,270 @@
+{
+  "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+  "$id": "contextfish.position.v2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "budget": {
+      "maximum": 1500,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "budget_scope": {
+      "enum": [
+        "active_contextfish",
+        "per_decision"
+      ]
+    },
+    "candidates": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "complete": {
+            "type": "boolean"
+          },
+          "edges": {
+            "items": {
+              "type": "string"
+            },
+            "minItems": 0,
+            "type": "array"
+          },
+          "edges_known": {
+            "type": "boolean"
+          },
+          "end_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "file",
+              "function",
+              "method",
+              "test",
+              "range"
+            ]
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "path": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "span_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "start_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "path",
+          "start_line",
+          "end_line",
+          "text",
+          "source_sha256",
+          "span_sha256",
+          "kind",
+          "complete",
+          "mandatory",
+          "edges",
+          "edges_known"
+        ],
+        "type": "object"
+      },
+      "maxItems": 32,
+      "minItems": 0,
+      "type": "array"
+    },
+    "continuation_policy_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "decision_index": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "feedback": {
+      "type": "string"
+    },
+    "historical": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "end_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "path": {
+            "type": "string"
+          },
+          "span_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "start_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "start_line",
+          "end_line",
+          "text",
+          "span_sha256"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "intervention_boundary": {
+      "const": "post-search/pre-provider"
+    },
+    "messages": {
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "previous_pack_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 0,
+      "type": "array"
+    },
+    "query": {
+      "type": "string"
+    },
+    "remaining": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "minimum": 0,
+            "type": "number"
+          }
+        ]
+      },
+      "type": "object"
+    },
+    "repository_commit": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "pattern": "^[a-f0-9]{40}$",
+          "type": "string"
+        }
+      ]
+    },
+    "schema": {
+      "const": "contextfish.position.v2"
+    },
+    "source_snapshot_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "task": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "tokenizer": {
+      "type": "string"
+    },
+    "versions": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "visibility": {
+      "enum": [
+        "known",
+        "unknown"
+      ]
+    },
+    "visible": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "end_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "path": {
+            "type": "string"
+          },
+          "span_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "start_line": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path",
+          "start_line",
+          "end_line",
+          "text",
+          "span_sha256"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema",
+    "task",
+    "query",
+    "feedback",
+    "repository_commit",
+    "source_snapshot_sha256",
+    "messages",
+    "candidates",
+    "continuation_policy_sha256",
+    "versions",
+    "visible",
+    "historical",
+    "visibility",
+    "decision_index",
+    "previous_pack_ids",
+    "remaining",
+    "budget",
+    "budget_scope",
+    "tokenizer",
+    "intervention_boundary"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,678 @@
+{
+  "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+  "$id": "contextfish.select.v2",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "oneOf": [
+    {
+      "additionalProperties": false,
+      "properties": {
+        "budget": {
+          "maximum": 1500,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "bundle_costs": {
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[0-9]+$": {
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "candidates": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "complete": {
+                "type": "boolean"
+              },
+              "edges": {
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "edges_known": {
+                "type": "boolean"
+              },
+              "end_line": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "file",
+                  "function",
+                  "method",
+                  "test",
+                  "range"
+                ]
+              },
+              "mandatory": {
+                "type": "boolean"
+              },
+              "path": {
+                "type": "string"
+              },
+              "source_sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "span_sha256": {
+                "pattern": "^[0-9a-f]{64}$",
+                "type": "string"
+              },
+              "start_line": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "text": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "path",
+              "start_line",
+              "end_line",
+              "text",
+              "source_sha256",
+              "span_sha256",
+              "kind",
+              "complete",
+              "mandatory",
+              "edges",
+              "edges_known"
+            ],
+            "type": "object"
+          },
+          "maxItems": 32,
+          "minItems": 0,
+          "type": "array"
+        },
+        "continuation_policy_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "feature_version": {
+          "const": "contextfish.observable-features.v2.1"
+        },
+        "layers": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "bias": {
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "weight": {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 0,
+                  "type": "array"
+                },
+                "minItems": 0,
+                "type": "array"
+              }
+            },
+            "required": [
+              "weight",
+              "bias"
+            ],
+            "type": "object"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "limits": {
+          "additionalProperties": false,
+          "properties": {
+            "deadline_ms": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "max_depth": {
+              "maximum": 8,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "max_nodes": {
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "max_nodes",
+            "deadline_ms",
+            "max_depth"
+          ],
+          "type": "object"
+        },
+        "masks": {
+          "items": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "model": {
+          "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+          "$id": "contextfish.model-manifest.v1",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": true,
+          "properties": {
+            "architecture": {
+              "const": "source-conv-pairs-128-v1"
+            },
+            "calibrated": {
+              "type": "boolean"
+            },
+            "encoder_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "feature_version": {
+              "const": "contextfish.observable-features.v2.1"
+            },
+            "head_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "contextfish.neural-bundle.v1"
+            },
+            "model_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "parameters": {
+              "maximum": 6000000,
+              "minimum": 4000000,
+              "type": "integer"
+            },
+            "status": {
+              "type": "string"
+            },
+            "supported_max_spans": {
+              "maximum": 4,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "tokenizer_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "training_target": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "architecture",
+            "parameters",
+            "model_sha256",
+            "tokenizer_sha256",
+            "encoder_version",
+            "head_version",
+            "feature_version",
+            "training_target",
+            "status",
+            "calibrated",
+            "supported_max_spans"
+          ],
+          "type": "object"
+        },
+        "objective": {
+          "additionalProperties": false,
+          "properties": {
+            "correctness_value": {
+              "minimum": 0,
+              "type": "number"
+            },
+            "resource_weights": {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 5,
+              "minItems": 5,
+              "type": "array"
+            }
+          },
+          "required": [
+            "correctness_value",
+            "resource_weights"
+          ],
+          "type": "object"
+        },
+        "operation": {
+          "enum": [
+            "search",
+            "evaluate"
+          ]
+        },
+        "position_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "preprocessing": {
+          "type": "object"
+        },
+        "projections": {
+          "additionalProperties": false,
+          "properties": {
+            "pairs": {
+              "items": {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "maxItems": 64,
+                  "minItems": 64,
+                  "type": "array"
+                },
+                "maxItems": 32,
+                "minItems": 0,
+                "type": "array"
+              },
+              "maxItems": 32,
+              "minItems": 0,
+              "type": "array"
+            },
+            "sources": {
+              "items": {
+                "items": {
+                  "type": "number"
+                },
+                "maxItems": 128,
+                "minItems": 128,
+                "type": "array"
+              },
+              "maxItems": 32,
+              "minItems": 0,
+              "type": "array"
+            },
+            "state": {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 128,
+              "minItems": 128,
+              "type": "array"
+            }
+          },
+          "required": [
+            "state",
+            "sources",
+            "pairs"
+          ],
+          "type": "object"
+        },
+        "projections_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "required_mask": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "schema": {
+          "const": "contextfish.select.v2"
+        },
+        "source_window_provenance": {
+          "items": {
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "trace_limit": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "schema",
+        "model",
+        "position_sha256",
+        "projections_sha256",
+        "continuation_policy_sha256",
+        "feature_version",
+        "projections",
+        "layers",
+        "candidates",
+        "bundle_costs",
+        "required_mask",
+        "budget",
+        "objective",
+        "limits",
+        "preprocessing",
+        "source_window_provenance"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "empty_optional_prediction": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array"
+        },
+        "engine": {
+          "const": "Stockfish-derived context engine"
+        },
+        "engine_binary_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "gain_before_local_overhead": {
+          "type": "number"
+        },
+        "greedy_mask": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "greedy_objective": {
+          "type": "number"
+        },
+        "mask": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "model": {
+          "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+          "$id": "contextfish.model-manifest.v1",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": true,
+          "properties": {
+            "architecture": {
+              "const": "source-conv-pairs-128-v1"
+            },
+            "calibrated": {
+              "type": "boolean"
+            },
+            "encoder_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "feature_version": {
+              "const": "contextfish.observable-features.v2.1"
+            },
+            "head_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "contextfish.neural-bundle.v1"
+            },
+            "model_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "parameters": {
+              "maximum": 6000000,
+              "minimum": 4000000,
+              "type": "integer"
+            },
+            "status": {
+              "type": "string"
+            },
+            "supported_max_spans": {
+              "maximum": 4,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "tokenizer_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "training_target": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "architecture",
+            "parameters",
+            "model_sha256",
+            "tokenizer_sha256",
+            "encoder_version",
+            "head_version",
+            "feature_version",
+            "training_target",
+            "status",
+            "calibrated",
+            "supported_max_spans"
+          ],
+          "type": "object"
+        },
+        "neural_trace": {
+          "items": {
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "position_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "prediction": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 6,
+          "minItems": 6,
+          "type": "array"
+        },
+        "principal_variation": {
+          "items": {
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "schema": {
+          "const": "contextfish.select.v2"
+        },
+        "selected": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 0,
+          "type": "array"
+        },
+        "stats": {
+          "type": "object"
+        },
+        "tokens": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "upstream_revision": {
+          "const": "31275420c720e98fa5061c4e2a0bb4e716a85561"
+        }
+      },
+      "required": [
+        "schema",
+        "model",
+        "position_sha256",
+        "upstream_revision",
+        "mask",
+        "prediction",
+        "empty_optional_prediction",
+        "selected",
+        "tokens",
+        "engine",
+        "gain_before_local_overhead",
+        "greedy_mask",
+        "greedy_objective",
+        "principal_variation",
+        "neural_trace",
+        "stats"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "engine_binary_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "evaluations": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "absolute_objective": {
+                "type": "number"
+              },
+              "mask": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "prediction": {
+                "items": {
+                  "type": "number"
+                },
+                "maxItems": 6,
+                "minItems": 6,
+                "type": "array"
+              }
+            },
+            "required": [
+              "mask",
+              "prediction",
+              "absolute_objective"
+            ],
+            "type": "object"
+          },
+          "minItems": 0,
+          "type": "array"
+        },
+        "model": {
+          "$comment": "JSON shape validation complements contract.py, neural manifest checks and C++ hard-constraint checks; neural utility is never a hard constraint.",
+          "$id": "contextfish.model-manifest.v1",
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "additionalProperties": true,
+          "properties": {
+            "architecture": {
+              "const": "source-conv-pairs-128-v1"
+            },
+            "calibrated": {
+              "type": "boolean"
+            },
+            "encoder_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "feature_version": {
+              "const": "contextfish.observable-features.v2.1"
+            },
+            "head_version": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "kind": {
+              "const": "contextfish.neural-bundle.v1"
+            },
+            "model_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "parameters": {
+              "maximum": 6000000,
+              "minimum": 4000000,
+              "type": "integer"
+            },
+            "status": {
+              "type": "string"
+            },
+            "supported_max_spans": {
+              "maximum": 4,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "tokenizer_sha256": {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "training_target": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "kind",
+            "architecture",
+            "parameters",
+            "model_sha256",
+            "tokenizer_sha256",
+            "encoder_version",
+            "head_version",
+            "feature_version",
+            "training_target",
+            "status",
+            "calibrated",
+            "supported_max_spans"
+          ],
+          "type": "object"
+        },
+        "position_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "schema": {
+          "const": "contextfish.select.v2"
+        },
+        "upstream_revision": {
+          "const": "31275420c720e98fa5061c4e2a0bb4e716a85561"
+        }
+      },
+      "required": [
+        "schema",
+        "model",
+        "position_sha256",
+        "upstream_revision",
+        "evaluations"
+      ],
+      "type": "object"
+    },
+    {
+      "additionalProperties": false,
+      "properties": {
+        "error": {
+          "type": "string"
+        },
+        "schema": {
+          "const": "contextfish.select.v2"
+        }
+      },
+      "required": [
+        "schema",
+        "error"
+      ],
+      "type": "object"
+    }
+  ]
+}

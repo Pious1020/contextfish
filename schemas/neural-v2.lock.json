@@ -1,0 +1,8 @@
+{
+  "schema": "contextfish.contract-lock.v1",
+  "hashes": {
+    "contextfish.position.v2": "12ecfa8e31f7eab161260f4836b5db6159dd5fc9257f939757904da8af878512",
+    "contextfish.select.v2": "eea5f84779808e564cbca78921ada3f67603a1cb1bec9bd90b4051367f32fc75",
+    "contextfish.model-manifest.v1": "b2c63af9bb40caf679f139df02a1e47cebf70c84089c1f52a4a3d6ede9bbe584"
+  }
+}

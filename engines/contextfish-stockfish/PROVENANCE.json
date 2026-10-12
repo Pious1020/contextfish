@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/official-stockfish/Stockfish.git",
+  "revision": "31275420c720e98fa5061c4e2a0bb4e716a85561",
+  "revision_date": "2026-10-11",
+  "tag": "stockfish-dev-20261011-31275420",
+  "clone_is_shallow": true,
+  "files": [
+    {
+      "path": "src/search.cpp",
+      "sha256": "fc6a6d854028b9a8e9d02d0fc043aa3733e398012d048a8538c52e37571553f2",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "src/search.h",
+      "sha256": "80d6981444494876c27e4f3a0e8eeead7439ad8f8aa9c642c73a1222edd84a26",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "src/tt.cpp",
+      "sha256": "b8332e1dd5c5d1589f2855aa586fda6423197a39167e95b0001a7b4c5049648a",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "src/tt.h",
+      "sha256": "a13bb0e12e927e3f17015a143cdcb53bdf863f250ffe6036aa97fbed3e838e14",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "src/nnue/nnue_accumulator.h",
+      "sha256": "587b99e4a863ae2a37f09c132e1ddbdff62fe7ddfd3420f4da23fc418cf1e1d8",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "Copying.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "status": "verbatim audit reference"
+    },
+    {
+      "path": "AUTHORS",
+      "sha256": "750f3af841eb5751a4b5d50f238db6ce4b487ccdaa5af162b154f523fdd25de6",
+      "status": "verbatim audit reference"
+    }
+  ]
+}
