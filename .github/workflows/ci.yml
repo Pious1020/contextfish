@@ -1,0 +1,27 @@
+name: verify
+on: [push, pull_request]
+jobs:
+  tests:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: dtolnay/rust-toolchain@stable
+      - run: uv sync --extra dev --python ${{ matrix.python }}
+      - run: cargo fmt --all --check --manifest-path src/contextfish/_rust/Cargo.toml
+      - run: cargo test --locked --manifest-path src/contextfish/_rust/Cargo.toml
+      - run: uv run --extra dev pytest -q
+      - run: uv build
+  neural:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv venv --python 3.12
+      - run: uv pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: uv pip install -e '.[dev,neural]'
+      - run: uv run --no-sync pytest -q tests/test_neural_bundle.py tests/test_neural_checkpoints.py tests/test_neural_schemas.py
