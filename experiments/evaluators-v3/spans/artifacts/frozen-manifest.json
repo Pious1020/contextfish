@@ -1,0 +1,26 @@
+{
+  "schema": "contextfish.evaluator-spans-frozen-manifest.v1",
+  "frozen_at_utc": "2026-10-14T04:50:49+00:00",
+  "base_commit": null,
+  "base_provenance": "The provided workspace has no Git commit metadata.",
+  "evaluator_version": "contextfish.evaluator.spans.v3-prototype.1",
+  "evaluator_sha256": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+  "files_sha256": {
+    "experiments/evaluators-v3/spans/evaluator_spans.py": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+    "experiments/evaluators-v3/spans/run_dev.py": "5131361767471d9f4080d819ba1e36ad32fa40ed614cecc143c19de42dc4b44e",
+    "experiments/evaluators-v3/spans/test_spans.py": "fec51f91f4ff13fedb85a7d28b1924dff41f5280508f9498ba658aa711769b97",
+    "experiments/evaluators-v3/spans/README.md": "45bccb0b33049b7518ef1caec6019816890d1ef683b06cee5849b455170b4ee4",
+    "experiments/evaluators-v3/spans/artifacts/dev-screen.json": "4763728ececcf0b801db3ad8a65f899514266906afeffd1e257a9c19eb338d98",
+    "docs/evidence/evaluator-loop/fresh-specs/development.cases.json": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+    "docs/evidence/evaluator-loop/round2-specs/development.cases.json": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+    "docs/EVALUATOR_LOOP_REPORT.md": "1d60e52cd077c91888beaf8e288ff486ecc9619fd235b485a3fe2e58833cafac",
+    "docs/evidence/selection-quality/candidate-diagnostic.json": "78df3f6992bcb75d8b60188caa494d5da733a8de16012f7e746c636380ccece1"
+  },
+  "allowed_development_inputs_only": true,
+  "coding_model_runs": 0,
+  "heldout_or_confirmation_access": false,
+  "reproduction_commands": [
+    "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:.:experiments/evaluators-v3/spans ./.venv/bin/python -m unittest discover -s experiments/evaluators-v3/spans -p 'test_spans.py'",
+    "PYTHONDONTWRITEBYTECODE=1 ./.venv/bin/python experiments/evaluators-v3/spans/run_dev.py --output experiments/evaluators-v3/spans/artifacts/dev-screen.json"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "ca6ef27272be31c9dc3753ede9232c39df9a75d8",
+      "base_tree": "9ead13ef9d0ea7727ae9af0e8e27cb5e04bbe69f",
+      "baseline_wrapper_result_path": "/tmp/contextfish-broad-sympy-baseline/sympy__sympy-12171/wrapper-output.json",
+      "baseline_wrapper_result_sha256": "5b34290945e8d137649df14a8a662f609d73e566be374afdcc4e64fdd068302f",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-sympy-py39/bin/python for all task arms; the task wrapper runs official SymPy selectors in a grader-only checkout.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 8,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 8,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sympy-py39/bin:/Users/piousvir/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "PYTHONPATH": "/private/tmp/contextfish-broad-sympy-py39/lib/python3.9/site-packages"
+      },
+      "environment_setup_commit": "50b81f9f6be151014501ffac44e5dc6b2416938f",
+      "grader_metadata_sha256": "be475ca813b96baf7b9931ea830437e01a29d0ecba0380d516ca0586e08e2591",
+      "grader_test_patch_sha256": "4e0dcceec782a7eb6996e6102808f989593578825a2cb057d00a8b97f179e251",
+      "id": "sympy__sympy-12171",
+      "protected_test_paths": [
+        "sympy/printing/tests/test_mathematica.py",
+        "sympy/utilities/runtests.py",
+        "sympy/utilities/pytest.py",
+        "bin/test"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sympy.git",
+      "runtime_file_sha256": {
+        "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+        "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+      },
+      "source_locator": "https://github.com/sympy/sympy.git",
+      "task": "matematica code printer does not handle floats and derivatives correctly\nIn its current state the mathematica code printer does not handle Derivative(func(vars), deriver) \r\ne.g. Derivative(f(t), t) yields Derivative(f(t), t) instead of D[f[t],t]\r\n\r\nAlso floats with exponents are not handled correctly e.g. 1.0e-4 is not converted to 1.0*^-4\r\n\r\nThis has an easy fix by adding the following lines to MCodePrinter:\r\n\r\n\r\ndef _print_Derivative(self, expr):\r\n        return \"D[%s]\" % (self.stringify(expr.args, \", \"))\r\n\r\ndef _print_Float(self, expr):\r\n        res =str(expr)\r\n        return res.replace('e','*^') \r\n\r\n\r\n\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sympy-py39/bin/python",
+        "{bench_dir}/broad_eval/sympy/grade_task.py",
+        "--task",
+        "sympy__sympy-12171",
+        "--timeout",
+        "300"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

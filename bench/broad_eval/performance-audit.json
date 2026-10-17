@@ -1,0 +1,4478 @@
+{
+  "cache_observations_and_counterfactual": {
+    "all_complete_phase_a_ideal_cross_arm_shared_index_counterfactual": {
+      "assumption": "Within each paired task, the later packed arm can reuse the exact immutable base-source index built by the earlier arm, skipping its full measured index stage. No warm cross-arm index is observed in the records.",
+      "hypothetical_aggregate_elapsed_delta_pct_vs_ordinary_after_subtraction": {
+        "greedy-focus-global": 47.58,
+        "greedy-structure": 38.19
+      },
+      "hypothetical_saved_index_seconds_by_arm": {
+        "greedy-focus-global": 76.374513,
+        "greedy-structure": 26.090468
+      },
+      "hypothetical_saved_index_seconds_total": 102.46498,
+      "per_task": [
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 10.910752,
+          "task_id": "django__django-10914"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 11.209871,
+          "task_id": "django__django-10924"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 12.196657,
+          "task_id": "django__django-11001"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.946952,
+          "task_id": "sphinx-doc__sphinx-10325"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 3.158565,
+          "task_id": "sphinx-doc__sphinx-11445"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.924525,
+          "task_id": "sphinx-doc__sphinx-7686"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.912859,
+          "task_id": "sphinx-doc__sphinx-7738"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.676433,
+          "task_id": "sphinx-doc__sphinx-7975"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.900135,
+          "task_id": "sphinx-doc__sphinx-8273"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.811099,
+          "task_id": "sphinx-doc__sphinx-8282"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.773743,
+          "task_id": "sphinx-doc__sphinx-8435"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.986154,
+          "task_id": "sphinx-doc__sphinx-8474"
+        },
+        {
+          "later_arm_order": 2,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 11.472529,
+          "task_id": "sympy__sympy-11400"
+        },
+        {
+          "later_arm_order": 2,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 16.663282,
+          "task_id": "sympy__sympy-11870"
+        },
+        {
+          "later_arm_order": 2,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 13.921422,
+          "task_id": "sympy__sympy-11897"
+        }
+      ],
+      "task_count": 15
+    },
+    "all_pack_records_cache_reused_files_zero": true,
+    "all_pack_records_files_reparsed_equal_files_indexed": true,
+    "current_cache_semantics": "The local indexer cache is stored under each workspace Git directory, requires a matching absolute repo root and indexer version, and verifies each file by reading and hashing source bytes before reusing extraction metadata. Each benchmark arm receives a fresh archive-backed snapshot, so this cache is cold between arms.",
+    "measured_phase_a_pack_records": 30,
+    "phase_a_cold_index_stage_seconds_sum": 204.714214,
+    "prior_nine_ideal_cross_arm_shared_index_counterfactual": {
+      "assumption": "Within each paired task, the later packed arm can reuse the exact immutable base-source index built by the earlier arm, skipping its full measured index stage. No warm cross-arm index is observed in the records.",
+      "hypothetical_saved_index_seconds_by_arm": {
+        "greedy-focus-global": 11.472529,
+        "greedy-structure": 23.104313
+      },
+      "hypothetical_saved_index_seconds_total": 34.576842,
+      "per_task": [
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.946952,
+          "task_id": "sphinx-doc__sphinx-10325"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 3.158565,
+          "task_id": "sphinx-doc__sphinx-11445"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.924525,
+          "task_id": "sphinx-doc__sphinx-7686"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.912859,
+          "task_id": "sphinx-doc__sphinx-7738"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.676433,
+          "task_id": "sphinx-doc__sphinx-7975"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.900135,
+          "task_id": "sphinx-doc__sphinx-8273"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.811099,
+          "task_id": "sphinx-doc__sphinx-8282"
+        },
+        {
+          "later_arm_order": 3,
+          "later_pack_arm": "greedy-structure",
+          "measured_index_seconds_that_could_be_avoided": 2.773743,
+          "task_id": "sphinx-doc__sphinx-8435"
+        },
+        {
+          "later_arm_order": 2,
+          "later_pack_arm": "greedy-focus-global",
+          "measured_index_seconds_that_could_be_avoided": 11.472529,
+          "task_id": "sympy__sympy-11400"
+        }
+      ]
+    },
+    "prior_nine_two_arm_index_stage_seconds_sum": 71.047189
+  },
+  "code_locations": [
+    {
+      "lines": "759-771, 822-870",
+      "path": "src/contextfish/benchmark.py",
+      "point": "Attempt elapsed timer includes fresh snapshot, packing, agent run and independent apply/test."
+    },
+    {
+      "lines": "402-449",
+      "path": "src/contextfish/benchmark.py",
+      "point": "Every arm extracts an isolated archive and initializes a clean local Git snapshot."
+    },
+    {
+      "lines": "24-50, 67-73, 115-121",
+      "path": "src/contextfish/packing.py",
+      "point": "TokenCounter initialization precedes pack timer; named index/retrieval/evaluator/selector timers and total are recorded."
+    },
+    {
+      "lines": "95-119, 207-355, 1531-1547",
+      "path": "src/contextfish/indexer.py",
+      "point": "Index reads/hashes source, optionally reuses per-worktree extraction, builds relationships, and keys its local JSON cache by absolute root and indexer version."
+    },
+    {
+      "lines": "112-151",
+      "path": "src/contextfish/retrieval.py",
+      "point": "Python baseline retrieval builds lexical data and loops all snippets."
+    },
+    {
+      "lines": "93-180, 199-231",
+      "path": "src/contextfish/retrieval_global.py",
+      "point": "Global path walks the index snippets, calls BM25F scoring twice and rebuilds bounded pool costs/relations."
+    },
+    {
+      "lines": "119-168, 170-192",
+      "path": "src/contextfish/evaluator_bm25.py",
+      "point": "BM25F rescoring constructs Python per-candidate features and loops candidates and relationships."
+    },
+    {
+      "lines": "494-520, 1100-1235",
+      "path": "src/contextfish/indexer.py",
+      "point": "Python source parsing uses ast.parse and Python-side AST/relationship extraction."
+    },
+    {
+      "lines": "14-59, 105-124",
+      "path": "src/contextfish/cpp_indexer.py",
+      "point": "C-family parsing uses Tree-sitter parser with Python-side tree walk; measured repositories/tasks are Python projects."
+    },
+    {
+      "lines": "12-45",
+      "path": "src/contextfish/core.py",
+      "point": "Selection is already delegated to a Rust executable over JSON."
+    },
+    {
+      "lines": "9-29",
+      "path": "src/contextfish/tokenizer.py",
+      "point": "Exact local token counting is provided by tiktoken; tokenizer initialization is not separately timed."
+    }
+  ],
+  "comparisons": [
+    {
+      "baseline_ordinary": {
+        "agent_duration_sum_seconds": 635.541964,
+        "agent_input_tokens_sum": 4960490,
+        "elapsed_sum_seconds": 685.445057
+      },
+      "greedy-focus-global": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 7.31,
+        "agent_duration_sum_seconds": 682.01086,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": -14.84,
+        "agent_input_tokens_sum": 4224414,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 32.1,
+        "elapsed_delta_seconds_vs_ordinary": 220.059203,
+        "elapsed_sum_seconds": 905.50426,
+        "pack_tokens_per_task": {
+          "max": 1983.0,
+          "mean": 1930.0,
+          "median": 1930.0,
+          "min": 1848.0,
+          "n": 9
+        },
+        "pack_tokens_sum": 17370,
+        "pack_total_seconds_per_task": {
+          "max": 47.661,
+          "mean": 18.911,
+          "median": 15.328,
+          "min": 14.667,
+          "n": 9
+        },
+        "pack_total_seconds_sum": 170.201359,
+        "per_task": [
+          {
+            "agent_delta_pct": -31.33,
+            "agent_input_tokens": 414719,
+            "elapsed_delta_pct": -13.52,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1962,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 62.854761,
+            "treatment_elapsed_seconds": 83.638538,
+            "treatment_pack_seconds": 15.496401,
+            "zero_pack_adjusted_delta_pct": -29.54
+          },
+          {
+            "agent_delta_pct": -49.83,
+            "agent_input_tokens": 1280658,
+            "elapsed_delta_pct": -40.88,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1901,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 103.399891,
+            "treatment_elapsed_seconds": 125.244722,
+            "treatment_pack_seconds": 15.313109,
+            "zero_pack_adjusted_delta_pct": -48.11
+          },
+          {
+            "agent_delta_pct": 43.98,
+            "agent_input_tokens": 457801,
+            "elapsed_delta_pct": 59.9,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1982,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 105.122083,
+            "treatment_elapsed_seconds": 129.865422,
+            "treatment_pack_seconds": 15.328257,
+            "zero_pack_adjusted_delta_pct": 41.03
+          },
+          {
+            "agent_delta_pct": -5.23,
+            "agent_input_tokens": 242096,
+            "elapsed_delta_pct": 25.04,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1983,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 47.898494,
+            "treatment_elapsed_seconds": 69.276554,
+            "treatment_pack_seconds": 15.63061,
+            "zero_pack_adjusted_delta_pct": -3.17
+          },
+          {
+            "agent_delta_pct": 6.46,
+            "agent_input_tokens": 453100,
+            "elapsed_delta_pct": 25.37,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1930,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 76.168887,
+            "treatment_elapsed_seconds": 95.897458,
+            "treatment_pack_seconds": 14.667341,
+            "zero_pack_adjusted_delta_pct": 6.19
+          },
+          {
+            "agent_delta_pct": 124.7,
+            "agent_input_tokens": 269546,
+            "elapsed_delta_pct": 146.47,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1907,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 68.87186,
+            "treatment_elapsed_seconds": 89.672847,
+            "treatment_pack_seconds": 15.242197,
+            "zero_pack_adjusted_delta_pct": 104.57
+          },
+          {
+            "agent_delta_pct": -5.43,
+            "agent_input_tokens": 249039,
+            "elapsed_delta_pct": 26.14,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1899,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 44.201659,
+            "treatment_elapsed_seconds": 65.77586,
+            "treatment_pack_seconds": 15.72804,
+            "zero_pack_adjusted_delta_pct": -4.02
+          },
+          {
+            "agent_delta_pct": 292.88,
+            "agent_input_tokens": 498140,
+            "elapsed_delta_pct": 289.58,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1848,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 123.788688,
+            "treatment_elapsed_seconds": 144.473172,
+            "treatment_pack_seconds": 15.133942,
+            "zero_pack_adjusted_delta_pct": 248.77
+          },
+          {
+            "agent_delta_pct": 46.5,
+            "agent_input_tokens": 359315,
+            "elapsed_delta_pct": 166.39,
+            "ordinary_agent_seconds": 33.92781,
+            "ordinary_elapsed_seconds": 38.162082,
+            "pack_tokens": 1958,
+            "task_id": "sympy__sympy-11400",
+            "treatment_agent_seconds": 49.704537,
+            "treatment_elapsed_seconds": 101.659687,
+            "treatment_pack_seconds": 47.661462,
+            "zero_pack_adjusted_delta_pct": 41.5
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 292.877,
+          "mean": 46.966,
+          "median": 6.463,
+          "min": -49.826,
+          "n": 9
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 289.577,
+          "mean": 76.054,
+          "median": 26.142,
+          "min": -40.879,
+          "n": 9
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 107.389,
+          "mean": 24.451,
+          "median": 19.405,
+          "min": -86.6,
+          "n": 9
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 7.27,
+          "adjusted_elapsed_sum_seconds": 735.302901,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 248.768,
+            "mean": 39.691,
+            "median": 6.193,
+            "min": -48.107,
+            "n": 9
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 18.8
+        }
+      },
+      "greedy-structure": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 7.48,
+        "agent_duration_sum_seconds": 683.07638,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": -13.41,
+        "agent_input_tokens_sum": 4295173,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 19.61,
+        "elapsed_delta_seconds_vs_ordinary": 134.399784,
+        "elapsed_sum_seconds": 819.844841,
+        "pack_tokens_per_task": {
+          "max": 1954.0,
+          "mean": 1901.444,
+          "median": 1895.0,
+          "min": 1805.0,
+          "n": 9
+        },
+        "pack_tokens_sum": 17113,
+        "pack_total_seconds_per_task": {
+          "max": 24.623,
+          "mean": 9.566,
+          "median": 7.833,
+          "min": 6.845,
+          "n": 9
+        },
+        "pack_total_seconds_sum": 86.097792,
+        "per_task": [
+          {
+            "agent_delta_pct": -1.73,
+            "agent_input_tokens": 534352,
+            "elapsed_delta_pct": 6.51,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1888,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 89.945671,
+            "treatment_elapsed_seconds": 103.009933,
+            "treatment_pack_seconds": 7.832704,
+            "zero_pack_adjusted_delta_pct": -1.59
+          },
+          {
+            "agent_delta_pct": -75.56,
+            "agent_input_tokens": 327393,
+            "elapsed_delta_pct": -70.07,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1915,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 50.376225,
+            "treatment_elapsed_seconds": 63.401389,
+            "treatment_pack_seconds": 7.822048,
+            "zero_pack_adjusted_delta_pct": -73.76
+          },
+          {
+            "agent_delta_pct": 20.67,
+            "agent_input_tokens": 531049,
+            "elapsed_delta_pct": 28.73,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1805,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 88.102379,
+            "treatment_elapsed_seconds": 104.546784,
+            "treatment_pack_seconds": 7.891965,
+            "zero_pack_adjusted_delta_pct": 19.01
+          },
+          {
+            "agent_delta_pct": 46.1,
+            "agent_input_tokens": 442496,
+            "elapsed_delta_pct": 58.28,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 73.842104,
+            "treatment_elapsed_seconds": 87.690171,
+            "treatment_pack_seconds": 8.434771,
+            "zero_pack_adjusted_delta_pct": 43.05
+          },
+          {
+            "agent_delta_pct": -25.03,
+            "agent_input_tokens": 341957,
+            "elapsed_delta_pct": -14.49,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1954,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 53.640265,
+            "treatment_elapsed_seconds": 65.409319,
+            "treatment_pack_seconds": 6.845181,
+            "zero_pack_adjusted_delta_pct": -23.44
+          },
+          {
+            "agent_delta_pct": 53.36,
+            "agent_input_tokens": 275218,
+            "elapsed_delta_pct": 65.49,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1946,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 47.006963,
+            "treatment_elapsed_seconds": 60.210007,
+            "treatment_pack_seconds": 7.965231,
+            "zero_pack_adjusted_delta_pct": 43.6
+          },
+          {
+            "agent_delta_pct": -25.68,
+            "agent_input_tokens": 282019,
+            "elapsed_delta_pct": -8.38,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1869,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 34.73817,
+            "treatment_elapsed_seconds": 47.77509,
+            "treatment_pack_seconds": 7.346472,
+            "zero_pack_adjusted_delta_pct": -22.47
+          },
+          {
+            "agent_delta_pct": 508.55,
+            "agent_input_tokens": 1197226,
+            "elapsed_delta_pct": 452.6,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 191.743577,
+            "treatment_elapsed_seconds": 204.929481,
+            "treatment_pack_seconds": 7.33676,
+            "zero_pack_adjusted_delta_pct": 432.82
+          },
+          {
+            "agent_delta_pct": 58.22,
+            "agent_input_tokens": 363463,
+            "elapsed_delta_pct": 117.16,
+            "ordinary_agent_seconds": 33.92781,
+            "ordinary_elapsed_seconds": 38.162082,
+            "pack_tokens": 1946,
+            "task_id": "sympy__sympy-11400",
+            "treatment_agent_seconds": 53.681026,
+            "treatment_elapsed_seconds": 82.872667,
+            "treatment_pack_seconds": 24.62266,
+            "zero_pack_adjusted_delta_pct": 52.64
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 508.551,
+          "mean": 62.101,
+          "median": 20.668,
+          "min": -75.555,
+          "n": 9
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 452.6,
+          "mean": 70.647,
+          "median": 28.725,
+          "min": -70.072,
+          "n": 9
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 167.845,
+          "mean": 14.933,
+          "median": 23.33,
+          "min": -148.443,
+          "n": 9
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 7.05,
+          "adjusted_elapsed_sum_seconds": 733.747049,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 432.816,
+            "mean": 52.206,
+            "median": 19.008,
+            "min": -73.764,
+            "n": 9
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 10.5
+        }
+      },
+      "name": "prior_user_facing_nine_complete_as_of_2026-10-14_05:07Z",
+      "task_count": 9,
+      "task_ids": [
+        "sphinx-doc__sphinx-10325",
+        "sphinx-doc__sphinx-11445",
+        "sphinx-doc__sphinx-7686",
+        "sphinx-doc__sphinx-7738",
+        "sphinx-doc__sphinx-7975",
+        "sphinx-doc__sphinx-8273",
+        "sphinx-doc__sphinx-8282",
+        "sphinx-doc__sphinx-8435",
+        "sympy__sympy-11400"
+      ]
+    },
+    {
+      "baseline_ordinary": {
+        "agent_duration_sum_seconds": 689.80714,
+        "agent_input_tokens_sum": 5728646,
+        "elapsed_sum_seconds": 750.932116
+      },
+      "greedy-focus-global": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 12.65,
+        "agent_duration_sum_seconds": 777.042925,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": -2.5,
+        "agent_input_tokens_sum": 5585531,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 30.19,
+        "elapsed_delta_seconds_vs_ordinary": 226.676339,
+        "elapsed_sum_seconds": 977.608455,
+        "pack_tokens_per_task": {
+          "max": 1983.0,
+          "mean": 1931.0,
+          "median": 1930.0,
+          "min": 1848.0,
+          "n": 9
+        },
+        "pack_tokens_sum": 17379,
+        "pack_total_seconds_per_task": {
+          "max": 15.728,
+          "mean": 15.19,
+          "median": 15.313,
+          "min": 14.172,
+          "n": 9
+        },
+        "pack_total_seconds_sum": 136.711473,
+        "per_task": [
+          {
+            "agent_delta_pct": -31.33,
+            "agent_input_tokens": 414719,
+            "elapsed_delta_pct": -13.52,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1962,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 62.854761,
+            "treatment_elapsed_seconds": 83.638538,
+            "treatment_pack_seconds": 15.496401,
+            "zero_pack_adjusted_delta_pct": -29.54
+          },
+          {
+            "agent_delta_pct": -49.83,
+            "agent_input_tokens": 1280658,
+            "elapsed_delta_pct": -40.88,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1901,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 103.399891,
+            "treatment_elapsed_seconds": 125.244722,
+            "treatment_pack_seconds": 15.313109,
+            "zero_pack_adjusted_delta_pct": -48.11
+          },
+          {
+            "agent_delta_pct": 43.98,
+            "agent_input_tokens": 457801,
+            "elapsed_delta_pct": 59.9,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1982,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 105.122083,
+            "treatment_elapsed_seconds": 129.865422,
+            "treatment_pack_seconds": 15.328257,
+            "zero_pack_adjusted_delta_pct": 41.03
+          },
+          {
+            "agent_delta_pct": -5.23,
+            "agent_input_tokens": 242096,
+            "elapsed_delta_pct": 25.04,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1983,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 47.898494,
+            "treatment_elapsed_seconds": 69.276554,
+            "treatment_pack_seconds": 15.63061,
+            "zero_pack_adjusted_delta_pct": -3.17
+          },
+          {
+            "agent_delta_pct": 6.46,
+            "agent_input_tokens": 453100,
+            "elapsed_delta_pct": 25.37,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1930,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 76.168887,
+            "treatment_elapsed_seconds": 95.897458,
+            "treatment_pack_seconds": 14.667341,
+            "zero_pack_adjusted_delta_pct": 6.19
+          },
+          {
+            "agent_delta_pct": 124.7,
+            "agent_input_tokens": 269546,
+            "elapsed_delta_pct": 146.47,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1907,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 68.87186,
+            "treatment_elapsed_seconds": 89.672847,
+            "treatment_pack_seconds": 15.242197,
+            "zero_pack_adjusted_delta_pct": 104.57
+          },
+          {
+            "agent_delta_pct": -5.43,
+            "agent_input_tokens": 249039,
+            "elapsed_delta_pct": 26.14,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1899,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 44.201659,
+            "treatment_elapsed_seconds": 65.77586,
+            "treatment_pack_seconds": 15.72804,
+            "zero_pack_adjusted_delta_pct": -4.02
+          },
+          {
+            "agent_delta_pct": 292.88,
+            "agent_input_tokens": 498140,
+            "elapsed_delta_pct": 289.58,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1848,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 123.788688,
+            "treatment_elapsed_seconds": 144.473172,
+            "treatment_pack_seconds": 15.133942,
+            "zero_pack_adjusted_delta_pct": 248.77
+          },
+          {
+            "agent_delta_pct": 64.11,
+            "agent_input_tokens": 1720432,
+            "elapsed_delta_pct": 67.65,
+            "ordinary_agent_seconds": 88.192986,
+            "ordinary_elapsed_seconds": 103.649141,
+            "pack_tokens": 1967,
+            "task_id": "sphinx-doc__sphinx-8474",
+            "treatment_agent_seconds": 144.736602,
+            "treatment_elapsed_seconds": 173.763882,
+            "treatment_pack_seconds": 14.171576,
+            "zero_pack_adjusted_delta_pct": 53.97
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 292.877,
+          "mean": 48.923,
+          "median": 6.463,
+          "min": -49.826,
+          "n": 9
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 289.577,
+          "mean": 65.083,
+          "median": 26.142,
+          "min": -40.879,
+          "n": 9
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 107.389,
+          "mean": 25.186,
+          "median": 19.405,
+          "min": -86.6,
+          "n": 9
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 11.98,
+          "adjusted_elapsed_sum_seconds": 840.896982,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 248.768,
+            "mean": 41.077,
+            "median": 6.193,
+            "min": -48.107,
+            "n": 9
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 13.98
+        }
+      },
+      "greedy-structure": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 10.27,
+        "agent_duration_sum_seconds": 760.619314,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": -6.9,
+        "agent_input_tokens_sum": 5333380,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 18.77,
+        "elapsed_delta_seconds_vs_ordinary": 140.978085,
+        "elapsed_sum_seconds": 891.910201,
+        "pack_tokens_per_task": {
+          "max": 1969.0,
+          "mean": 1904.0,
+          "median": 1895.0,
+          "min": 1805.0,
+          "n": 9
+        },
+        "pack_tokens_sum": 17136,
+        "pack_total_seconds_per_task": {
+          "max": 8.435,
+          "mean": 7.661,
+          "median": 7.822,
+          "min": 6.845,
+          "n": 9
+        },
+        "pack_total_seconds_sum": 68.948159,
+        "per_task": [
+          {
+            "agent_delta_pct": -1.73,
+            "agent_input_tokens": 534352,
+            "elapsed_delta_pct": 6.51,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1888,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 89.945671,
+            "treatment_elapsed_seconds": 103.009933,
+            "treatment_pack_seconds": 7.832704,
+            "zero_pack_adjusted_delta_pct": -1.59
+          },
+          {
+            "agent_delta_pct": -75.56,
+            "agent_input_tokens": 327393,
+            "elapsed_delta_pct": -70.07,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1915,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 50.376225,
+            "treatment_elapsed_seconds": 63.401389,
+            "treatment_pack_seconds": 7.822048,
+            "zero_pack_adjusted_delta_pct": -73.76
+          },
+          {
+            "agent_delta_pct": 20.67,
+            "agent_input_tokens": 531049,
+            "elapsed_delta_pct": 28.73,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1805,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 88.102379,
+            "treatment_elapsed_seconds": 104.546784,
+            "treatment_pack_seconds": 7.891965,
+            "zero_pack_adjusted_delta_pct": 19.01
+          },
+          {
+            "agent_delta_pct": 46.1,
+            "agent_input_tokens": 442496,
+            "elapsed_delta_pct": 58.28,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 73.842104,
+            "treatment_elapsed_seconds": 87.690171,
+            "treatment_pack_seconds": 8.434771,
+            "zero_pack_adjusted_delta_pct": 43.05
+          },
+          {
+            "agent_delta_pct": -25.03,
+            "agent_input_tokens": 341957,
+            "elapsed_delta_pct": -14.49,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1954,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 53.640265,
+            "treatment_elapsed_seconds": 65.409319,
+            "treatment_pack_seconds": 6.845181,
+            "zero_pack_adjusted_delta_pct": -23.44
+          },
+          {
+            "agent_delta_pct": 53.36,
+            "agent_input_tokens": 275218,
+            "elapsed_delta_pct": 65.49,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1946,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 47.006963,
+            "treatment_elapsed_seconds": 60.210007,
+            "treatment_pack_seconds": 7.965231,
+            "zero_pack_adjusted_delta_pct": 43.6
+          },
+          {
+            "agent_delta_pct": -25.68,
+            "agent_input_tokens": 282019,
+            "elapsed_delta_pct": -8.38,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1869,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 34.73817,
+            "treatment_elapsed_seconds": 47.77509,
+            "treatment_pack_seconds": 7.346472,
+            "zero_pack_adjusted_delta_pct": -22.47
+          },
+          {
+            "agent_delta_pct": 508.55,
+            "agent_input_tokens": 1197226,
+            "elapsed_delta_pct": 452.6,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 191.743577,
+            "treatment_elapsed_seconds": 204.929481,
+            "treatment_pack_seconds": 7.33676,
+            "zero_pack_adjusted_delta_pct": 432.82
+          },
+          {
+            "agent_delta_pct": 48.79,
+            "agent_input_tokens": 1401670,
+            "elapsed_delta_pct": 49.48,
+            "ordinary_agent_seconds": 88.192986,
+            "ordinary_elapsed_seconds": 103.649141,
+            "pack_tokens": 1969,
+            "task_id": "sphinx-doc__sphinx-8474",
+            "treatment_agent_seconds": 131.22396,
+            "treatment_elapsed_seconds": 154.938027,
+            "treatment_pack_seconds": 7.473028,
+            "zero_pack_adjusted_delta_pct": 42.27
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 508.551,
+          "mean": 61.053,
+          "median": 20.668,
+          "min": -75.555,
+          "n": 9
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 452.6,
+          "mean": 63.127,
+          "median": 28.725,
+          "min": -70.072,
+          "n": 9
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 167.845,
+          "mean": 15.664,
+          "median": 23.33,
+          "min": -148.443,
+          "n": 9
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 9.59,
+          "adjusted_elapsed_sum_seconds": 822.962042,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 432.816,
+            "mean": 51.054,
+            "median": 19.008,
+            "min": -73.764,
+            "n": 9
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 7.73
+        }
+      },
+      "name": "nine_sphinx_triads_in_phase_a_including_later_sphinx_8474",
+      "task_count": 9,
+      "task_ids": [
+        "sphinx-doc__sphinx-10325",
+        "sphinx-doc__sphinx-11445",
+        "sphinx-doc__sphinx-7686",
+        "sphinx-doc__sphinx-7738",
+        "sphinx-doc__sphinx-7975",
+        "sphinx-doc__sphinx-8273",
+        "sphinx-doc__sphinx-8282",
+        "sphinx-doc__sphinx-8435",
+        "sphinx-doc__sphinx-8474"
+      ]
+    },
+    {
+      "baseline_ordinary": {
+        "agent_duration_sum_seconds": 1083.25176,
+        "agent_input_tokens_sum": 7567783,
+        "elapsed_sum_seconds": 1215.869196
+      },
+      "greedy-focus-global": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 14.82,
+        "agent_duration_sum_seconds": 1243.750204,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": 6.46,
+        "agent_input_tokens_sum": 8056866,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 53.86,
+        "elapsed_delta_seconds_vs_ordinary": 654.878265,
+        "elapsed_sum_seconds": 1870.747461,
+        "pack_tokens_per_task": {
+          "max": 1983.0,
+          "mean": 1946.2,
+          "median": 1962.0,
+          "min": 1848.0,
+          "n": 15
+        },
+        "pack_tokens_sum": 29193,
+        "pack_total_seconds_per_task": {
+          "max": 65.538,
+          "mean": 32.392,
+          "median": 15.631,
+          "min": 14.172,
+          "n": 15
+        },
+        "pack_total_seconds_sum": 485.885111,
+        "per_task": [
+          {
+            "agent_delta_pct": 40.75,
+            "agent_input_tokens": 698014,
+            "elapsed_delta_pct": 98.25,
+            "ordinary_agent_seconds": 74.977353,
+            "ordinary_elapsed_seconds": 91.463001,
+            "pack_tokens": 1980,
+            "task_id": "django__django-10914",
+            "treatment_agent_seconds": 105.529685,
+            "treatment_elapsed_seconds": 181.323539,
+            "treatment_pack_seconds": 56.883329,
+            "zero_pack_adjusted_delta_pct": 36.06
+          },
+          {
+            "agent_delta_pct": -33.89,
+            "agent_input_tokens": 152449,
+            "elapsed_delta_pct": 66.56,
+            "ordinary_agent_seconds": 49.96402,
+            "ordinary_elapsed_seconds": 66.851926,
+            "pack_tokens": 1961,
+            "task_id": "django__django-10924",
+            "treatment_agent_seconds": 33.031779,
+            "treatment_elapsed_seconds": 111.349948,
+            "treatment_pack_seconds": 60.685385,
+            "zero_pack_adjusted_delta_pct": -24.21
+          },
+          {
+            "agent_delta_pct": 11.85,
+            "agent_input_tokens": 141072,
+            "elapsed_delta_pct": 169.24,
+            "ordinary_agent_seconds": 23.593977,
+            "ordinary_elapsed_seconds": 41.369407,
+            "pack_tokens": 1962,
+            "task_id": "django__django-11001",
+            "treatment_agent_seconds": 26.389733,
+            "treatment_elapsed_seconds": 111.381743,
+            "treatment_pack_seconds": 64.788547,
+            "zero_pack_adjusted_delta_pct": 12.63
+          },
+          {
+            "agent_delta_pct": -31.33,
+            "agent_input_tokens": 414719,
+            "elapsed_delta_pct": -13.52,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1962,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 62.854761,
+            "treatment_elapsed_seconds": 83.638538,
+            "treatment_pack_seconds": 15.496401,
+            "zero_pack_adjusted_delta_pct": -29.54
+          },
+          {
+            "agent_delta_pct": -49.83,
+            "agent_input_tokens": 1280658,
+            "elapsed_delta_pct": -40.88,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1901,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 103.399891,
+            "treatment_elapsed_seconds": 125.244722,
+            "treatment_pack_seconds": 15.313109,
+            "zero_pack_adjusted_delta_pct": -48.11
+          },
+          {
+            "agent_delta_pct": 43.98,
+            "agent_input_tokens": 457801,
+            "elapsed_delta_pct": 59.9,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1982,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 105.122083,
+            "treatment_elapsed_seconds": 129.865422,
+            "treatment_pack_seconds": 15.328257,
+            "zero_pack_adjusted_delta_pct": 41.03
+          },
+          {
+            "agent_delta_pct": -5.23,
+            "agent_input_tokens": 242096,
+            "elapsed_delta_pct": 25.04,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1983,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 47.898494,
+            "treatment_elapsed_seconds": 69.276554,
+            "treatment_pack_seconds": 15.63061,
+            "zero_pack_adjusted_delta_pct": -3.17
+          },
+          {
+            "agent_delta_pct": 6.46,
+            "agent_input_tokens": 453100,
+            "elapsed_delta_pct": 25.37,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1930,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 76.168887,
+            "treatment_elapsed_seconds": 95.897458,
+            "treatment_pack_seconds": 14.667341,
+            "zero_pack_adjusted_delta_pct": 6.19
+          },
+          {
+            "agent_delta_pct": 124.7,
+            "agent_input_tokens": 269546,
+            "elapsed_delta_pct": 146.47,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1907,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 68.87186,
+            "treatment_elapsed_seconds": 89.672847,
+            "treatment_pack_seconds": 15.242197,
+            "zero_pack_adjusted_delta_pct": 104.57
+          },
+          {
+            "agent_delta_pct": -5.43,
+            "agent_input_tokens": 249039,
+            "elapsed_delta_pct": 26.14,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1899,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 44.201659,
+            "treatment_elapsed_seconds": 65.77586,
+            "treatment_pack_seconds": 15.72804,
+            "zero_pack_adjusted_delta_pct": -4.02
+          },
+          {
+            "agent_delta_pct": 292.88,
+            "agent_input_tokens": 498140,
+            "elapsed_delta_pct": 289.58,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1848,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 123.788688,
+            "treatment_elapsed_seconds": 144.473172,
+            "treatment_pack_seconds": 15.133942,
+            "zero_pack_adjusted_delta_pct": 248.77
+          },
+          {
+            "agent_delta_pct": 64.11,
+            "agent_input_tokens": 1720432,
+            "elapsed_delta_pct": 67.65,
+            "ordinary_agent_seconds": 88.192986,
+            "ordinary_elapsed_seconds": 103.649141,
+            "pack_tokens": 1967,
+            "task_id": "sphinx-doc__sphinx-8474",
+            "treatment_agent_seconds": 144.736602,
+            "treatment_elapsed_seconds": 173.763882,
+            "treatment_pack_seconds": 14.171576,
+            "zero_pack_adjusted_delta_pct": 53.97
+          },
+          {
+            "agent_delta_pct": 46.5,
+            "agent_input_tokens": 359315,
+            "elapsed_delta_pct": 166.39,
+            "ordinary_agent_seconds": 33.92781,
+            "ordinary_elapsed_seconds": 38.162082,
+            "pack_tokens": 1958,
+            "task_id": "sympy__sympy-11400",
+            "treatment_agent_seconds": 49.704537,
+            "treatment_elapsed_seconds": 101.659687,
+            "treatment_pack_seconds": 47.661462,
+            "zero_pack_adjusted_delta_pct": 41.5
+          },
+          {
+            "agent_delta_pct": 11.0,
+            "agent_input_tokens": 558696,
+            "elapsed_delta_pct": 53.68,
+            "ordinary_agent_seconds": 138.476035,
+            "ordinary_elapsed_seconds": 149.723315,
+            "pack_tokens": 1980,
+            "task_id": "sympy__sympy-11870",
+            "treatment_agent_seconds": 153.713132,
+            "treatment_elapsed_seconds": 230.087396,
+            "treatment_pack_seconds": 65.537901,
+            "zero_pack_adjusted_delta_pct": 9.9
+          },
+          {
+            "agent_delta_pct": 35.63,
+            "agent_input_tokens": 561789,
+            "elapsed_delta_pct": 103.36,
+            "ordinary_agent_seconds": 72.505425,
+            "ordinary_elapsed_seconds": 77.367349,
+            "pack_tokens": 1973,
+            "task_id": "sympy__sympy-11897",
+            "treatment_agent_seconds": 98.338413,
+            "treatment_elapsed_seconds": 157.336693,
+            "treatment_pack_seconds": 53.617013,
+            "zero_pack_adjusted_delta_pct": 34.06
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 292.877,
+          "mean": 36.81,
+          "median": 11.849,
+          "min": -49.826,
+          "n": 15
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 289.577,
+          "mean": 82.881,
+          "median": 66.562,
+          "min": -40.879,
+          "n": 15
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 107.389,
+          "mean": 43.659,
+          "median": 53.29,
+          "min": -86.6,
+          "n": 15
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 13.9,
+          "adjusted_elapsed_sum_seconds": 1384.86235,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 248.768,
+            "mean": 31.975,
+            "median": 12.627,
+            "min": -48.107,
+            "n": 15
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 25.97
+        }
+      },
+      "greedy-structure": {
+        "agent_duration_delta_pct_of_sums_vs_ordinary": 22.76,
+        "agent_duration_sum_seconds": 1329.755064,
+        "agent_input_tokens_delta_pct_of_sums_vs_ordinary": 18.58,
+        "agent_input_tokens_sum": 8974001,
+        "elapsed_delta_pct_of_sums_vs_ordinary": 40.33,
+        "elapsed_delta_seconds_vs_ordinary": 490.405817,
+        "elapsed_sum_seconds": 1706.275013,
+        "pack_tokens_per_task": {
+          "max": 1970.0,
+          "mean": 1910.267,
+          "median": 1901.0,
+          "min": 1805.0,
+          "n": 15
+        },
+        "pack_tokens_sum": 28654,
+        "pack_total_seconds_per_task": {
+          "max": 32.801,
+          "mean": 16.013,
+          "median": 7.965,
+          "min": 6.845,
+          "n": 15
+        },
+        "pack_total_seconds_sum": 240.194469,
+        "per_task": [
+          {
+            "agent_delta_pct": -4.57,
+            "agent_input_tokens": 653784,
+            "elapsed_delta_pct": 26.25,
+            "ordinary_agent_seconds": 74.977353,
+            "ordinary_elapsed_seconds": 91.463001,
+            "pack_tokens": 1882,
+            "task_id": "django__django-10914",
+            "treatment_agent_seconds": 71.548147,
+            "treatment_elapsed_seconds": 115.468491,
+            "treatment_pack_seconds": 26.542402,
+            "zero_pack_adjusted_delta_pct": -2.77
+          },
+          {
+            "agent_delta_pct": -51.4,
+            "agent_input_tokens": 170134,
+            "elapsed_delta_pct": 5.72,
+            "ordinary_agent_seconds": 49.96402,
+            "ordinary_elapsed_seconds": 66.851926,
+            "pack_tokens": 1901,
+            "task_id": "django__django-10924",
+            "treatment_agent_seconds": 24.280135,
+            "treatment_elapsed_seconds": 70.677786,
+            "treatment_pack_seconds": 29.074462,
+            "zero_pack_adjusted_delta_pct": -37.77
+          },
+          {
+            "agent_delta_pct": 0.36,
+            "agent_input_tokens": 124618,
+            "elapsed_delta_pct": 81.21,
+            "ordinary_agent_seconds": 23.593977,
+            "ordinary_elapsed_seconds": 41.369407,
+            "pack_tokens": 1970,
+            "task_id": "django__django-11001",
+            "treatment_agent_seconds": 23.677951,
+            "treatment_elapsed_seconds": 74.964259,
+            "treatment_pack_seconds": 32.588375,
+            "zero_pack_adjusted_delta_pct": 2.43
+          },
+          {
+            "agent_delta_pct": -1.73,
+            "agent_input_tokens": 534352,
+            "elapsed_delta_pct": 6.51,
+            "ordinary_agent_seconds": 91.532567,
+            "ordinary_elapsed_seconds": 96.714309,
+            "pack_tokens": 1888,
+            "task_id": "sphinx-doc__sphinx-10325",
+            "treatment_agent_seconds": 89.945671,
+            "treatment_elapsed_seconds": 103.009933,
+            "treatment_pack_seconds": 7.832704,
+            "zero_pack_adjusted_delta_pct": -1.59
+          },
+          {
+            "agent_delta_pct": -75.56,
+            "agent_input_tokens": 327393,
+            "elapsed_delta_pct": -70.07,
+            "ordinary_agent_seconds": 206.080696,
+            "ordinary_elapsed_seconds": 211.844264,
+            "pack_tokens": 1915,
+            "task_id": "sphinx-doc__sphinx-11445",
+            "treatment_agent_seconds": 50.376225,
+            "treatment_elapsed_seconds": 63.401389,
+            "treatment_pack_seconds": 7.822048,
+            "zero_pack_adjusted_delta_pct": -73.76
+          },
+          {
+            "agent_delta_pct": 20.67,
+            "agent_input_tokens": 531049,
+            "elapsed_delta_pct": 28.73,
+            "ordinary_agent_seconds": 73.0125,
+            "ordinary_elapsed_seconds": 81.21703,
+            "pack_tokens": 1805,
+            "task_id": "sphinx-doc__sphinx-7686",
+            "treatment_agent_seconds": 88.102379,
+            "treatment_elapsed_seconds": 104.546784,
+            "treatment_pack_seconds": 7.891965,
+            "zero_pack_adjusted_delta_pct": 19.01
+          },
+          {
+            "agent_delta_pct": 46.1,
+            "agent_input_tokens": 442496,
+            "elapsed_delta_pct": 58.28,
+            "ordinary_agent_seconds": 50.543117,
+            "ordinary_elapsed_seconds": 55.402874,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-7738",
+            "treatment_agent_seconds": 73.842104,
+            "treatment_elapsed_seconds": 87.690171,
+            "treatment_pack_seconds": 8.434771,
+            "zero_pack_adjusted_delta_pct": 43.05
+          },
+          {
+            "agent_delta_pct": -25.03,
+            "agent_input_tokens": 341957,
+            "elapsed_delta_pct": -14.49,
+            "ordinary_agent_seconds": 71.544667,
+            "ordinary_elapsed_seconds": 76.492594,
+            "pack_tokens": 1954,
+            "task_id": "sphinx-doc__sphinx-7975",
+            "treatment_agent_seconds": 53.640265,
+            "treatment_elapsed_seconds": 65.409319,
+            "treatment_pack_seconds": 6.845181,
+            "zero_pack_adjusted_delta_pct": -23.44
+          },
+          {
+            "agent_delta_pct": 53.36,
+            "agent_input_tokens": 275218,
+            "elapsed_delta_pct": 65.49,
+            "ordinary_agent_seconds": 30.650519,
+            "ordinary_elapsed_seconds": 36.383119,
+            "pack_tokens": 1946,
+            "task_id": "sphinx-doc__sphinx-8273",
+            "treatment_agent_seconds": 47.006963,
+            "treatment_elapsed_seconds": 60.210007,
+            "treatment_pack_seconds": 7.965231,
+            "zero_pack_adjusted_delta_pct": 43.6
+          },
+          {
+            "agent_delta_pct": -25.68,
+            "agent_input_tokens": 282019,
+            "elapsed_delta_pct": -8.38,
+            "ordinary_agent_seconds": 46.741872,
+            "ordinary_elapsed_seconds": 52.144181,
+            "pack_tokens": 1869,
+            "task_id": "sphinx-doc__sphinx-8282",
+            "treatment_agent_seconds": 34.73817,
+            "treatment_elapsed_seconds": 47.77509,
+            "treatment_pack_seconds": 7.346472,
+            "zero_pack_adjusted_delta_pct": -22.47
+          },
+          {
+            "agent_delta_pct": 508.55,
+            "agent_input_tokens": 1197226,
+            "elapsed_delta_pct": 452.6,
+            "ordinary_agent_seconds": 31.508216,
+            "ordinary_elapsed_seconds": 37.084604,
+            "pack_tokens": 1895,
+            "task_id": "sphinx-doc__sphinx-8435",
+            "treatment_agent_seconds": 191.743577,
+            "treatment_elapsed_seconds": 204.929481,
+            "treatment_pack_seconds": 7.33676,
+            "zero_pack_adjusted_delta_pct": 432.82
+          },
+          {
+            "agent_delta_pct": 48.79,
+            "agent_input_tokens": 1401670,
+            "elapsed_delta_pct": 49.48,
+            "ordinary_agent_seconds": 88.192986,
+            "ordinary_elapsed_seconds": 103.649141,
+            "pack_tokens": 1969,
+            "task_id": "sphinx-doc__sphinx-8474",
+            "treatment_agent_seconds": 131.22396,
+            "treatment_elapsed_seconds": 154.938027,
+            "treatment_pack_seconds": 7.473028,
+            "zero_pack_adjusted_delta_pct": 42.27
+          },
+          {
+            "agent_delta_pct": 58.22,
+            "agent_input_tokens": 363463,
+            "elapsed_delta_pct": 117.16,
+            "ordinary_agent_seconds": 33.92781,
+            "ordinary_elapsed_seconds": 38.162082,
+            "pack_tokens": 1946,
+            "task_id": "sympy__sympy-11400",
+            "treatment_agent_seconds": 53.681026,
+            "treatment_elapsed_seconds": 82.872667,
+            "treatment_pack_seconds": 24.62266,
+            "zero_pack_adjusted_delta_pct": 52.64
+          },
+          {
+            "agent_delta_pct": 55.43,
+            "agent_input_tokens": 837364,
+            "elapsed_delta_pct": 72.66,
+            "ordinary_agent_seconds": 138.476035,
+            "ordinary_elapsed_seconds": 149.723315,
+            "pack_tokens": 1901,
+            "task_id": "sympy__sympy-11870",
+            "treatment_agent_seconds": 215.232825,
+            "treatment_elapsed_seconds": 258.515579,
+            "treatment_pack_seconds": 32.801165,
+            "zero_pack_adjusted_delta_pct": 50.75
+          },
+          {
+            "agent_delta_pct": 149.24,
+            "agent_input_tokens": 1491258,
+            "elapsed_delta_pct": 173.84,
+            "ordinary_agent_seconds": 72.505425,
+            "ordinary_elapsed_seconds": 77.367349,
+            "pack_tokens": 1918,
+            "task_id": "sympy__sympy-11897",
+            "treatment_agent_seconds": 180.715666,
+            "treatment_elapsed_seconds": 211.86603,
+            "treatment_pack_seconds": 25.617246,
+            "zero_pack_adjusted_delta_pct": 140.73
+          }
+        ],
+        "per_task_agent_duration_delta_pct": {
+          "max": 508.551,
+          "mean": 50.45,
+          "median": 20.668,
+          "min": -75.555,
+          "n": 15
+        },
+        "per_task_elapsed_delta_pct": {
+          "max": 452.6,
+          "mean": 69.666,
+          "median": 49.483,
+          "min": -70.072,
+          "n": 15
+        },
+        "per_task_elapsed_delta_seconds": {
+          "max": 167.845,
+          "mean": 32.694,
+          "median": 24.005,
+          "min": -148.443,
+          "n": 15
+        },
+        "zero_measured_pack_cost_counterfactual": {
+          "adjusted_elapsed_delta_pct_of_sums_vs_ordinary": 20.58,
+          "adjusted_elapsed_sum_seconds": 1466.080544,
+          "adjusted_per_task_elapsed_delta_pct": {
+            "max": 432.816,
+            "mean": 44.367,
+            "median": 19.008,
+            "min": -73.764,
+            "n": 15
+          },
+          "interpretation": "Subtracts all measured pack.stats.total_seconds from treated attempt elapsed. This is an impossible zero-cost-pack ceiling, not an observed intervention; TokenCounter initialization precedes the pack timer and other run costs remain.",
+          "reduction_pct_of_treatment_elapsed_sum": 14.08
+        }
+      },
+      "name": "all_complete_phase_a_triads",
+      "task_count": 15,
+      "task_ids": [
+        "django__django-10914",
+        "django__django-10924",
+        "django__django-11001",
+        "sphinx-doc__sphinx-10325",
+        "sphinx-doc__sphinx-11445",
+        "sphinx-doc__sphinx-7686",
+        "sphinx-doc__sphinx-7738",
+        "sphinx-doc__sphinx-7975",
+        "sphinx-doc__sphinx-8273",
+        "sphinx-doc__sphinx-8282",
+        "sphinx-doc__sphinx-8435",
+        "sphinx-doc__sphinx-8474",
+        "sympy__sympy-11400",
+        "sympy__sympy-11870",
+        "sympy__sympy-11897"
+      ]
+    }
+  ],
+  "created_at_utc": "2026-10-14T05:20:19+00:00",
+  "limits_and_recommendation": [
+    "No CPU or I/O profiler was run. Index stage does not split file reads, hashing, parser time, relationship construction or serialization.",
+    "The benchmark samples contain one attempt per task/arm; network/model, agent turn count and independent grader time create large variation. Pack subtraction is not causal evidence.",
+    "A full Rust/C rewrite cannot be justified from these records. The existing Rust selector costs about 12-37 ms per call, while Python global retrieval accounts for a median 11.5 s on Sphinx, 42.0 s on SymPy and 45.3 s in the one Django record. First profile and optimize that global path if it is CPU-bound.",
+    "A safe reusable index requires a cache key including exact source-tree identity, index schema/indexer source tag and parser dependency versions, plus explicit include paths/pins and path-filter rules. Rebind repo root and retain source hash verification before rendering; task/query belongs in retrieval/evaluator cache keys, not the source-index key."
+  ],
+  "metric_semantics": {
+    "agent_duration": "runner-recorded agent invocation wall duration. The difference from attempt elapsed includes snapshot setup, pack creation where present, prompt/persist/orchestration and independent grading.",
+    "attempt_elapsed": "benchmark._attempt timer starts before fresh source snapshot creation and ends after independent apply/test. It is not pure model completion latency.",
+    "pack_stats": "packing.pack stage timers: index, retrieval, evaluation, selector call, plus total. TokenCounter is initialized before pack total timer starts. Retrieval timer for bm25-global includes baseline and global retrieval.",
+    "token_counts": "pack_tokens is the exact rendered context token count. agent_input_tokens includes the full interaction, not only initial context and can vary with turns/history.",
+    "zero_pack_counterfactual": "Descriptive upper bound obtained by subtracting measured pack total from treated attempt elapsed. It leaves measured pack timer exclusions, snapshot/grader/model effects and any treatment-induced interaction changes untouched."
+  },
+  "per_attempt_measurements": [
+    {
+      "agent_duration_seconds": 74.977353,
+      "agent_input_tokens": 394199,
+      "agent_output_tokens": 7738,
+      "arm": "ordinary",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 91.463001,
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 71.548147,
+      "agent_input_tokens": 653784,
+      "agent_output_tokens": 6477,
+      "arm": "greedy-structure",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 115.468491,
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.1493570830207318,
+        "index_seconds": 11.070961332996376,
+        "omitted_candidates": 38227,
+        "removed_for_budget": [],
+        "retrieval_seconds": 14.260348625015467,
+        "selection_seconds": 0.027366124908439815,
+        "source_retries": 0,
+        "total_seconds": 26.542402207967825
+      },
+      "pack_tokens": 1882,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 105.529685,
+      "agent_input_tokens": 698014,
+      "agent_output_tokens": 10931,
+      "arm": "greedy-focus-global",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 181.323539,
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.6644072500057518,
+        "index_seconds": 10.910752082942054,
+        "omitted_candidates": 69025,
+        "removed_for_budget": [],
+        "retrieval_seconds": 45.26238304201979,
+        "selection_seconds": 0.02856991603039205,
+        "source_retries": 0,
+        "total_seconds": 56.88332920894027
+      },
+      "pack_tokens": 1980,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/03-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 49.96402,
+      "agent_input_tokens": 208041,
+      "agent_output_tokens": 4800,
+      "arm": "ordinary",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 66.851926,
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 24.280135,
+      "agent_input_tokens": 170134,
+      "agent_output_tokens": 2090,
+      "arm": "greedy-structure",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 70.677786,
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.0604213749757037,
+        "index_seconds": 11.26346962491516,
+        "omitted_candidates": 57178,
+        "removed_for_budget": [],
+        "retrieval_seconds": 16.687845583073795,
+        "selection_seconds": 0.03669612493831664,
+        "source_retries": 0,
+        "total_seconds": 29.074461875017732
+      },
+      "pack_tokens": 1901,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 33.031779,
+      "agent_input_tokens": 152449,
+      "agent_output_tokens": 2889,
+      "arm": "greedy-focus-global",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 111.349948,
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.4982053329003975,
+        "index_seconds": 11.209870624938048,
+        "omitted_candidates": 69618,
+        "removed_for_budget": [],
+        "retrieval_seconds": 48.93244866700843,
+        "selection_seconds": 0.028692124993540347,
+        "source_retries": 0,
+        "total_seconds": 60.68538504198659
+      },
+      "pack_tokens": 1961,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/03-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 23.593977,
+      "agent_input_tokens": 131576,
+      "agent_output_tokens": 1848,
+      "arm": "ordinary",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 41.369407,
+      "base_tree": "1b6d22c787dafd5cd06615511a724216fad221bf",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-11001"
+    },
+    {
+      "agent_duration_seconds": 23.677951,
+      "agent_input_tokens": 124618,
+      "agent_output_tokens": 2092,
+      "arm": "greedy-structure",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 74.964259,
+      "base_tree": "1b6d22c787dafd5cd06615511a724216fad221bf",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3490,
+        "files_reparsed": 3490,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73239,
+        "tracked_files_seen": 6074,
+        "unknown_links": 47446
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 3.3918955420376733,
+        "index_seconds": 11.818567125010304,
+        "omitted_candidates": 65510,
+        "removed_for_budget": [],
+        "retrieval_seconds": 17.312187040923163,
+        "selection_seconds": 0.023267665994353592,
+        "source_retries": 0,
+        "total_seconds": 32.588374541956
+      },
+      "pack_tokens": 1970,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/02-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-11001"
+    },
+    {
+      "agent_duration_seconds": 26.389733,
+      "agent_input_tokens": 141072,
+      "agent_output_tokens": 2039,
+      "arm": "greedy-focus-global",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 111.381743,
+      "base_tree": "1b6d22c787dafd5cd06615511a724216fad221bf",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3490,
+        "files_reparsed": 3490,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73239,
+        "tracked_files_seen": 6074,
+        "unknown_links": 47446
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.788627834059298,
+        "index_seconds": 12.196656791958958,
+        "omitted_candidates": 69627,
+        "removed_for_budget": [],
+        "retrieval_seconds": 50.746913665905595,
+        "selection_seconds": 0.02988475002348423,
+        "source_retries": 0,
+        "total_seconds": 64.78854658291675
+      },
+      "pack_tokens": 1962,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/03-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "django__django-11001"
+    },
+    {
+      "agent_duration_seconds": 62.854761,
+      "agent_input_tokens": 414719,
+      "agent_output_tokens": 5512,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 83.638538,
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.8697582909371704,
+        "index_seconds": 3.097152499947697,
+        "omitted_candidates": 14909,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.495409124996513,
+        "selection_seconds": 0.013942125020548701,
+        "source_retries": 0,
+        "total_seconds": 15.496401207987219
+      },
+      "pack_tokens": 1962,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 91.532567,
+      "agent_input_tokens": 401861,
+      "agent_output_tokens": 9098,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 96.714309,
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 89.945671,
+      "agent_input_tokens": 534352,
+      "agent_output_tokens": 8872,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 103.009933,
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.295603625010699,
+        "index_seconds": 2.9469522080617025,
+        "omitted_candidates": 13288,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.541903500095941,
+        "selection_seconds": 0.018910791957750916,
+        "source_retries": 0,
+        "total_seconds": 7.832703625084832
+      },
+      "pack_tokens": 1888,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 103.399891,
+      "agent_input_tokens": 1280658,
+      "agent_output_tokens": 9175,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 125.244722,
+      "base_tree": "1afe5fca816fdea85a33f47d86089a54456174f5",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1154,
+        "files_reparsed": 1154,
+        "files_skipped": 481,
+        "relationships": 10103,
+        "snippets": 15860,
+        "tracked_files_seen": 1635,
+        "unknown_links": 8602
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.7735129580833018,
+        "index_seconds": 3.1547000829596072,
+        "omitted_candidates": 14580,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.349095541983843,
+        "selection_seconds": 0.01785016607027501,
+        "source_retries": 0,
+        "total_seconds": 15.313108875066973
+      },
+      "pack_tokens": 1901,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-11445"
+    },
+    {
+      "agent_duration_seconds": 206.080696,
+      "agent_input_tokens": 2108588,
+      "agent_output_tokens": 19947,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 211.844264,
+      "base_tree": "1afe5fca816fdea85a33f47d86089a54456174f5",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-11445"
+    },
+    {
+      "agent_duration_seconds": 50.376225,
+      "agent_input_tokens": 327393,
+      "agent_output_tokens": 5607,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 63.401389,
+      "base_tree": "1afe5fca816fdea85a33f47d86089a54456174f5",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1154,
+        "files_reparsed": 1154,
+        "files_skipped": 481,
+        "relationships": 10103,
+        "snippets": 15860,
+        "tracked_files_seen": 1635,
+        "unknown_links": 8602
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.147952124942094,
+        "index_seconds": 3.1585652090143412,
+        "omitted_candidates": 14558,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.470240000053309,
+        "selection_seconds": 0.018237208016216755,
+        "source_retries": 0,
+        "total_seconds": 7.822048332891427
+      },
+      "pack_tokens": 1915,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-11445"
+    },
+    {
+      "agent_duration_seconds": 105.122083,
+      "agent_input_tokens": 457801,
+      "agent_output_tokens": 10821,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 129.865422,
+      "base_tree": "fbb6251bd0af33c7bd224c796b57ea40a9b7de5f",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1006,
+        "files_reparsed": 1006,
+        "files_skipped": 410,
+        "relationships": 9386,
+        "snippets": 15072,
+        "tracked_files_seen": 1416,
+        "unknown_links": 7144
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.699917208054103,
+        "index_seconds": 2.805256374995224,
+        "omitted_candidates": 13941,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.792507665930316,
+        "selection_seconds": 0.012303541996516287,
+        "source_retries": 0,
+        "total_seconds": 15.328257041983306
+      },
+      "pack_tokens": 1982,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7686"
+    },
+    {
+      "agent_duration_seconds": 73.0125,
+      "agent_input_tokens": 497959,
+      "agent_output_tokens": 6428,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 81.21703,
+      "base_tree": "fbb6251bd0af33c7bd224c796b57ea40a9b7de5f",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7686"
+    },
+    {
+      "agent_duration_seconds": 88.102379,
+      "agent_input_tokens": 531049,
+      "agent_output_tokens": 8620,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 104.546784,
+      "base_tree": "fbb6251bd0af33c7bd224c796b57ea40a9b7de5f",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1006,
+        "files_reparsed": 1006,
+        "files_skipped": 410,
+        "relationships": 9386,
+        "snippets": 15072,
+        "tracked_files_seen": 1416,
+        "unknown_links": 7144
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.0585212910082191,
+        "index_seconds": 2.9245254170382395,
+        "omitted_candidates": 13905,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.8628138749627396,
+        "selection_seconds": 0.018521959078498185,
+        "source_retries": 0,
+        "total_seconds": 7.89196458295919
+      },
+      "pack_tokens": 1805,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-7686"
+    },
+    {
+      "agent_duration_seconds": 47.898494,
+      "agent_input_tokens": 242096,
+      "agent_output_tokens": 4337,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 69.276554,
+      "base_tree": "090f6e4ffad4d5eb2036d3be1a38996d58176227",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1006,
+        "files_reparsed": 1006,
+        "files_skipped": 410,
+        "relationships": 9398,
+        "snippets": 15114,
+        "tracked_files_seen": 1416,
+        "unknown_links": 7174
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.8537977079395205,
+        "index_seconds": 2.8071413330035284,
+        "omitted_candidates": 13983,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.93891008303035,
+        "selection_seconds": 0.013232457917183638,
+        "source_retries": 0,
+        "total_seconds": 15.6306100419024
+      },
+      "pack_tokens": 1983,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7738"
+    },
+    {
+      "agent_duration_seconds": 50.543117,
+      "agent_input_tokens": 430463,
+      "agent_output_tokens": 5301,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 55.402874,
+      "base_tree": "090f6e4ffad4d5eb2036d3be1a38996d58176227",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7738"
+    },
+    {
+      "agent_duration_seconds": 73.842104,
+      "agent_input_tokens": 442496,
+      "agent_output_tokens": 6347,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 87.690171,
+      "base_tree": "090f6e4ffad4d5eb2036d3be1a38996d58176227",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1006,
+        "files_reparsed": 1006,
+        "files_skipped": 410,
+        "relationships": 9398,
+        "snippets": 15114,
+        "tracked_files_seen": 1416,
+        "unknown_links": 7174
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.5799215829465538,
+        "index_seconds": 2.912859291071072,
+        "omitted_candidates": 13956,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.892381333047524,
+        "selection_seconds": 0.019906042027287185,
+        "source_retries": 0,
+        "total_seconds": 8.434771165950224
+      },
+      "pack_tokens": 1895,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-7738"
+    },
+    {
+      "agent_duration_seconds": 76.168887,
+      "agent_input_tokens": 453100,
+      "agent_output_tokens": 7045,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 95.897458,
+      "base_tree": "180c750b16cd568461d1d2b4a64eb71128a34310",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1014,
+        "files_reparsed": 1014,
+        "files_skipped": 418,
+        "relationships": 9592,
+        "snippets": 15295,
+        "tracked_files_seen": 1432,
+        "unknown_links": 7502
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.40888954093679786,
+        "index_seconds": 2.963834457914345,
+        "omitted_candidates": 14156,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.26291150006,
+        "selection_seconds": 0.01237616699654609,
+        "source_retries": 0,
+        "total_seconds": 14.667341207969002
+      },
+      "pack_tokens": 1930,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7975"
+    },
+    {
+      "agent_duration_seconds": 71.544667,
+      "agent_input_tokens": 552769,
+      "agent_output_tokens": 6253,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 76.492594,
+      "base_tree": "180c750b16cd568461d1d2b4a64eb71128a34310",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-7975"
+    },
+    {
+      "agent_duration_seconds": 53.640265,
+      "agent_input_tokens": 341957,
+      "agent_output_tokens": 5564,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 65.409319,
+      "base_tree": "180c750b16cd568461d1d2b4a64eb71128a34310",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1014,
+        "files_reparsed": 1014,
+        "files_skipped": 418,
+        "relationships": 9592,
+        "snippets": 15295,
+        "tracked_files_seen": 1432,
+        "unknown_links": 7502
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.5781000420683995,
+        "index_seconds": 2.676433416083455,
+        "omitted_candidates": 12131,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.5477845000568777,
+        "selection_seconds": 0.01742483291309327,
+        "source_retries": 0,
+        "total_seconds": 6.845180666074157
+      },
+      "pack_tokens": 1954,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-7975"
+    },
+    {
+      "agent_duration_seconds": 68.87186,
+      "agent_input_tokens": 269546,
+      "agent_output_tokens": 6176,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 89.672847,
+      "base_tree": "6278d4c6f19396b4405b90faa5b1244844ee84bf",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1021,
+        "files_reparsed": 1021,
+        "files_skipped": 421,
+        "relationships": 9663,
+        "snippets": 15471,
+        "tracked_files_seen": 1442,
+        "unknown_links": 7665
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.6088369169738144,
+        "index_seconds": 2.9039626659359783,
+        "omitted_candidates": 14325,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.691301999962889,
+        "selection_seconds": 0.015465790987946093,
+        "source_retries": 0,
+        "total_seconds": 15.24219737504609
+      },
+      "pack_tokens": 1907,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8273"
+    },
+    {
+      "agent_duration_seconds": 30.650519,
+      "agent_input_tokens": 209592,
+      "agent_output_tokens": 2636,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 36.383119,
+      "base_tree": "6278d4c6f19396b4405b90faa5b1244844ee84bf",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8273"
+    },
+    {
+      "agent_duration_seconds": 47.006963,
+      "agent_input_tokens": 275218,
+      "agent_output_tokens": 4159,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 60.210007,
+      "base_tree": "6278d4c6f19396b4405b90faa5b1244844ee84bf",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1021,
+        "files_reparsed": 1021,
+        "files_skipped": 421,
+        "relationships": 9663,
+        "snippets": 15471,
+        "tracked_files_seen": 1442,
+        "unknown_links": 7665
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.1965757498983294,
+        "index_seconds": 2.900135290925391,
+        "omitted_candidates": 12374,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.8208677909569815,
+        "selection_seconds": 0.016019374947063625,
+        "source_retries": 0,
+        "total_seconds": 7.965231167036109
+      },
+      "pack_tokens": 1946,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-8273"
+    },
+    {
+      "agent_duration_seconds": 44.201659,
+      "agent_input_tokens": 249039,
+      "agent_output_tokens": 5285,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 65.77586,
+      "base_tree": "e6f5e1ead6126fbeed399c4eb3d5a41580412cbf",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1022,
+        "files_reparsed": 1022,
+        "files_skipped": 423,
+        "relationships": 9688,
+        "snippets": 15506,
+        "tracked_files_seen": 1445,
+        "unknown_links": 7694
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.5031661660177633,
+        "index_seconds": 2.9169452920323238,
+        "omitted_candidates": 14359,
+        "removed_for_budget": [],
+        "retrieval_seconds": 12.260277540888637,
+        "selection_seconds": 0.020847334060817957,
+        "source_retries": 0,
+        "total_seconds": 15.728039792040363
+      },
+      "pack_tokens": 1899,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8282"
+    },
+    {
+      "agent_duration_seconds": 46.741872,
+      "agent_input_tokens": 263221,
+      "agent_output_tokens": 4357,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 52.144181,
+      "base_tree": "e6f5e1ead6126fbeed399c4eb3d5a41580412cbf",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8282"
+    },
+    {
+      "agent_duration_seconds": 34.73817,
+      "agent_input_tokens": 282019,
+      "agent_output_tokens": 3474,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 47.77509,
+      "base_tree": "e6f5e1ead6126fbeed399c4eb3d5a41580412cbf",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1022,
+        "files_reparsed": 1022,
+        "files_skipped": 423,
+        "relationships": 9688,
+        "snippets": 15506,
+        "tracked_files_seen": 1445,
+        "unknown_links": 7694
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.798232041997835,
+        "index_seconds": 2.8110992080764845,
+        "omitted_candidates": 14310,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.6955339160049334,
+        "selection_seconds": 0.019434917019680142,
+        "source_retries": 0,
+        "total_seconds": 7.346471500000916
+      },
+      "pack_tokens": 1869,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-8282"
+    },
+    {
+      "agent_duration_seconds": 123.788688,
+      "agent_input_tokens": 498140,
+      "agent_output_tokens": 14401,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 144.473172,
+      "base_tree": "9e3d5e25efcef13b80d964f6e9aac2453dbaf79a",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1030,
+        "files_reparsed": 1030,
+        "files_skipped": 424,
+        "relationships": 9737,
+        "snippets": 15654,
+        "tracked_files_seen": 1454,
+        "unknown_links": 7733
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.6684899169486016,
+        "index_seconds": 2.918248959002085,
+        "omitted_candidates": 14499,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.51292074995581,
+        "selection_seconds": 0.016296249930746853,
+        "source_retries": 0,
+        "total_seconds": 15.133941582986154
+      },
+      "pack_tokens": 1848,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8435"
+    },
+    {
+      "agent_duration_seconds": 31.508216,
+      "agent_input_tokens": 229560,
+      "agent_output_tokens": 3035,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 37.084604,
+      "base_tree": "9e3d5e25efcef13b80d964f6e9aac2453dbaf79a",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8435"
+    },
+    {
+      "agent_duration_seconds": 191.743577,
+      "agent_input_tokens": 1197226,
+      "agent_output_tokens": 20061,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 204.929481,
+      "base_tree": "9e3d5e25efcef13b80d964f6e9aac2453dbaf79a",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1030,
+        "files_reparsed": 1030,
+        "files_skipped": 424,
+        "relationships": 9737,
+        "snippets": 15654,
+        "tracked_files_seen": 1454,
+        "unknown_links": 7733
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.8236529999412596,
+        "index_seconds": 2.773743374971673,
+        "omitted_candidates": 14447,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.698914875043556,
+        "selection_seconds": 0.018492165952920914,
+        "source_retries": 0,
+        "total_seconds": 7.336760084028356
+      },
+      "pack_tokens": 1895,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-8435"
+    },
+    {
+      "agent_duration_seconds": 144.736602,
+      "agent_input_tokens": 1720432,
+      "agent_output_tokens": 12831,
+      "arm": "greedy-focus-global",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 173.763882,
+      "base_tree": "3532e3bb4c25e44e2741eb63b5b634207583c743",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1033,
+        "files_reparsed": 1033,
+        "files_skipped": 424,
+        "relationships": 9961,
+        "snippets": 15704,
+        "tracked_files_seen": 1457,
+        "unknown_links": 7663
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.3177974160062149,
+        "index_seconds": 2.7624730420066044,
+        "omitted_candidates": 14546,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.06297175004147,
+        "selection_seconds": 0.014822416007518768,
+        "source_retries": 0,
+        "total_seconds": 14.171575958025642
+      },
+      "pack_tokens": 1967,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/01-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8474"
+    },
+    {
+      "agent_duration_seconds": 88.192986,
+      "agent_input_tokens": 1034633,
+      "agent_output_tokens": 7282,
+      "arm": "ordinary",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 103.649141,
+      "base_tree": "3532e3bb4c25e44e2741eb63b5b634207583c743",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sphinx-doc__sphinx-8474"
+    },
+    {
+      "agent_duration_seconds": 131.22396,
+      "agent_input_tokens": 1401670,
+      "agent_output_tokens": 12262,
+      "arm": "greedy-structure",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 154.938027,
+      "base_tree": "3532e3bb4c25e44e2741eb63b5b634207583c743",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1033,
+        "files_reparsed": 1033,
+        "files_skipped": 424,
+        "relationships": 9961,
+        "snippets": 15704,
+        "tracked_files_seen": 1457,
+        "unknown_links": 7663
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.7301158750196919,
+        "index_seconds": 2.9861541249556467,
+        "omitted_candidates": 12501,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.711147958994843,
+        "selection_seconds": 0.019600500003434718,
+        "source_retries": 0,
+        "total_seconds": 7.473027540952899
+      },
+      "pack_tokens": 1969,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/03-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-8474"
+    },
+    {
+      "agent_duration_seconds": 53.681026,
+      "agent_input_tokens": 363463,
+      "agent_output_tokens": 5222,
+      "arm": "greedy-structure",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 82.872667,
+      "base_tree": "7fe60cfda7a0396aa3328ecb08731bd70b0461cb",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.7313203749945387,
+        "index_seconds": 12.903104625060223,
+        "omitted_candidates": 46210,
+        "removed_for_budget": [],
+        "retrieval_seconds": 10.939306041924283,
+        "selection_seconds": 0.023159249918535352,
+        "source_retries": 0,
+        "total_seconds": 24.62266041606199
+      },
+      "pack_tokens": 1946,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 49.704537,
+      "agent_input_tokens": 359315,
+      "agent_output_tokens": 4673,
+      "arm": "greedy-focus-global",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 101.659687,
+      "base_tree": "7fe60cfda7a0396aa3328ecb08731bd70b0461cb",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.5680171669228002,
+        "index_seconds": 11.472528917016461,
+        "omitted_candidates": 46964,
+        "removed_for_budget": [],
+        "retrieval_seconds": 35.5860518750269,
+        "selection_seconds": 0.01641529204789549,
+        "source_retries": 0,
+        "total_seconds": 47.661462165997364
+      },
+      "pack_tokens": 1958,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/02-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 33.92781,
+      "agent_input_tokens": 266477,
+      "agent_output_tokens": 2972,
+      "arm": "ordinary",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 38.162082,
+      "base_tree": "7fe60cfda7a0396aa3328ecb08731bd70b0461cb",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 215.232825,
+      "agent_input_tokens": 837364,
+      "agent_output_tokens": 24016,
+      "arm": "greedy-structure",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 258.515579,
+      "base_tree": "2b2ed40a21c6b204166d7aee9eee6a6a49f47d46",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 20,
+        "files_indexed": 1423,
+        "files_reparsed": 1423,
+        "files_skipped": 75,
+        "relationships": 27760,
+        "snippets": 53087,
+        "tracked_files_seen": 1498,
+        "unknown_links": 96571
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.6230801669880748,
+        "index_seconds": 16.31892487499863,
+        "omitted_candidates": 50291,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.804337999899872,
+        "selection_seconds": 0.029838207992725074,
+        "source_retries": 0,
+        "total_seconds": 32.801165334065445
+      },
+      "pack_tokens": 1901,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11870"
+    },
+    {
+      "agent_duration_seconds": 153.713132,
+      "agent_input_tokens": 558696,
+      "agent_output_tokens": 15903,
+      "arm": "greedy-focus-global",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 230.087396,
+      "base_tree": "2b2ed40a21c6b204166d7aee9eee6a6a49f47d46",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 20,
+        "files_indexed": 1423,
+        "files_reparsed": 1423,
+        "files_skipped": 75,
+        "relationships": 27760,
+        "snippets": 53087,
+        "tracked_files_seen": 1498,
+        "unknown_links": 96571
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.5263187909731641,
+        "index_seconds": 16.663282167050056,
+        "omitted_candidates": 51544,
+        "removed_for_budget": [],
+        "retrieval_seconds": 48.310149334021844,
+        "selection_seconds": 0.02181795798242092,
+        "source_retries": 0,
+        "total_seconds": 65.53790120896883
+      },
+      "pack_tokens": 1980,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/02-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11870"
+    },
+    {
+      "agent_duration_seconds": 138.476035,
+      "agent_input_tokens": 521440,
+      "agent_output_tokens": 15136,
+      "arm": "ordinary",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 149.723315,
+      "base_tree": "2b2ed40a21c6b204166d7aee9eee6a6a49f47d46",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11870"
+    },
+    {
+      "agent_duration_seconds": 180.715666,
+      "agent_input_tokens": 1491258,
+      "agent_output_tokens": 17281,
+      "arm": "greedy-structure",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 211.86603,
+      "base_tree": "03eb7afbc3ea2544fc7f8d78d132bbc349f63808",
+      "evaluator": "structure",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1345,
+        "files_reparsed": 1345,
+        "files_skipped": 74,
+        "relationships": 26269,
+        "snippets": 49028,
+        "tracked_files_seen": 1419,
+        "unknown_links": 89331
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.2683612500550225,
+        "index_seconds": 12.544492166955024,
+        "omitted_candidates": 47391,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.744717000052333,
+        "selection_seconds": 0.026726833079010248,
+        "source_retries": 0,
+        "total_seconds": 25.617245792062022
+      },
+      "pack_tokens": 1918,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/01-greedy-structure/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11897"
+    },
+    {
+      "agent_duration_seconds": 98.338413,
+      "agent_input_tokens": 561789,
+      "agent_output_tokens": 9504,
+      "arm": "greedy-focus-global",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 157.336693,
+      "base_tree": "03eb7afbc3ea2544fc7f8d78d132bbc349f63808",
+      "evaluator": "focus",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1345,
+        "files_reparsed": 1345,
+        "files_skipped": 74,
+        "relationships": 26269,
+        "snippets": 49028,
+        "tracked_files_seen": 1419,
+        "unknown_links": 89331
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 0.8021049589151517,
+        "index_seconds": 13.921421916922554,
+        "omitted_candidates": 47562,
+        "removed_for_budget": [],
+        "retrieval_seconds": 38.84993400005624,
+        "selection_seconds": 0.017878999933600426,
+        "source_retries": 0,
+        "total_seconds": 53.617013375042006
+      },
+      "pack_tokens": 1973,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/02-greedy-focus-global/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11897"
+    },
+    {
+      "agent_duration_seconds": 72.505425,
+      "agent_input_tokens": 317404,
+      "agent_output_tokens": 7525,
+      "arm": "ordinary",
+      "arm_order": 3,
+      "attempt_elapsed_seconds": 77.367349,
+      "base_tree": "03eb7afbc3ea2544fc7f8d78d132bbc349f63808",
+      "evaluator": null,
+      "evaluator_latency_seconds": null,
+      "index_stats": null,
+      "pack_stage_seconds": null,
+      "pack_tokens": null,
+      "phase": "phase-a",
+      "record_path": "runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/record.json",
+      "retrieval_policy": null,
+      "task_id": "sympy__sympy-11897"
+    },
+    {
+      "agent_duration_seconds": 105.875214,
+      "agent_input_tokens": 705980,
+      "agent_output_tokens": 10815,
+      "arm": "greedy-spans_v3",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 152.181504,
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.2391013340093195,
+        "index_seconds": 11.209216208080761,
+        "omitted_candidates": 38227,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.391184958047234,
+        "selection_seconds": 0.026268125046044588,
+        "source_retries": 0,
+        "total_seconds": 27.897391750011593
+      },
+      "pack_tokens": 1830,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/01-greedy-spans_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 41.599033,
+      "agent_input_tokens": 189855,
+      "agent_output_tokens": 4231,
+      "arm": "greedy-semantic_v3",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 96.316141,
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.679793749935925,
+        "model_load": 3.382548249908723,
+        "subprocess_wall": 6.4423512920038775
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 9.83133895904757,
+        "index_seconds": 12.04346983297728,
+        "omitted_candidates": 38227,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.075191375100985,
+        "selection_seconds": 0.025598625070415437,
+        "source_retries": 0,
+        "total_seconds": 37.00770095793996
+      },
+      "pack_tokens": 1830,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-semantic_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 20.788102,
+      "agent_input_tokens": 149951,
+      "agent_output_tokens": 1688,
+      "arm": "greedy-semantic_v3",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 74.753372,
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.333911166060716,
+        "model_load": 2.3821552919689566,
+        "subprocess_wall": 5.100684417062439
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 8.56438654102385,
+        "index_seconds": 11.655959542025812,
+        "omitted_candidates": 57178,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.20552187494468,
+        "selection_seconds": 0.027621082961559296,
+        "source_retries": 0,
+        "total_seconds": 35.48159595800098
+      },
+      "pack_tokens": 1908,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/01-greedy-semantic_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 34.090606,
+      "agent_input_tokens": 228470,
+      "agent_output_tokens": 2933,
+      "arm": "greedy-spans_v3",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 81.939284,
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.3328573330072686,
+        "index_seconds": 12.261898374999873,
+        "omitted_candidates": 57178,
+        "removed_for_budget": [],
+        "retrieval_seconds": 16.609290249994956,
+        "selection_seconds": 0.03723137499764562,
+        "source_retries": 0,
+        "total_seconds": 30.267456750036217
+      },
+      "pack_tokens": 1901,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-spans_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 195.192135,
+      "agent_input_tokens": 1732262,
+      "agent_output_tokens": 19568,
+      "arm": "greedy-spans_v3",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 209.505501,
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.501422292087227,
+        "index_seconds": 3.225378124974668,
+        "omitted_candidates": 13285,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.6554646670119837,
+        "selection_seconds": 0.017909374902956188,
+        "source_retries": 0,
+        "total_seconds": 8.42781137500424
+      },
+      "pack_tokens": 1928,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/01-greedy-spans_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 176.526148,
+      "agent_input_tokens": 1223778,
+      "agent_output_tokens": 17455,
+      "arm": "greedy-semantic_v3",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 197.311229,
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.3929659579880536,
+        "model_load": 2.934260957990773,
+        "subprocess_wall": 5.704978291993029
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 7.737634832970798,
+        "index_seconds": 3.3074796659639105,
+        "omitted_candidates": 13285,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.779520083917305,
+        "selection_seconds": 0.014469250105321407,
+        "source_retries": 0,
+        "total_seconds": 14.872949791024439
+      },
+      "pack_tokens": 1946,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-greedy-semantic_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 51.108837,
+      "agent_input_tokens": 381145,
+      "agent_output_tokens": 3924,
+      "arm": "greedy-semantic_v3",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 88.245328,
+      "base_tree": "7fe60cfda7a0396aa3328ecb08731bd70b0461cb",
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.4838969160337,
+        "model_load": 2.481716667069122,
+        "subprocess_wall": 5.373744374956004
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 8.210766791016795,
+        "index_seconds": 12.797762166941538,
+        "omitted_candidates": 46210,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.424500999972224,
+        "selection_seconds": 0.024273124989122152,
+        "source_retries": 0,
+        "total_seconds": 32.48807650001254
+      },
+      "pack_tokens": 1965,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-semantic_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 51.886844,
+      "agent_input_tokens": 349625,
+      "agent_output_tokens": 4426,
+      "arm": "greedy-spans_v3",
+      "arm_order": 2,
+      "attempt_elapsed_seconds": 81.940888,
+      "base_tree": "7fe60cfda7a0396aa3328ecb08731bd70b0461cb",
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.8895674580708146,
+        "index_seconds": 12.558198582963087,
+        "omitted_candidates": 46210,
+        "removed_for_budget": [],
+        "retrieval_seconds": 10.99201400007587,
+        "selection_seconds": 0.025533334002830088,
+        "source_retries": 0,
+        "total_seconds": 25.490745875053108
+      },
+      "pack_tokens": 1907,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/02-greedy-spans_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 126.647206,
+      "agent_input_tokens": 430781,
+      "agent_output_tokens": 13555,
+      "arm": "greedy-spans_v3",
+      "arm_order": 1,
+      "attempt_elapsed_seconds": 174.311501,
+      "base_tree": "2b2ed40a21c6b204166d7aee9eee6a6a49f47d46",
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 20,
+        "files_indexed": 1423,
+        "files_reparsed": 1423,
+        "files_skipped": 75,
+        "relationships": 27760,
+        "snippets": 53087,
+        "tracked_files_seen": 1498,
+        "unknown_links": 96571
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.094215999939479,
+        "index_seconds": 17.96905016701203,
+        "omitted_candidates": 50291,
+        "removed_for_budget": [],
+        "retrieval_seconds": 17.013338917051442,
+        "selection_seconds": 0.033284458913840353,
+        "source_retries": 0,
+        "total_seconds": 36.13717662496492
+      },
+      "pack_tokens": 1955,
+      "phase": "phase-b",
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-spans_v3/record.json",
+      "retrieval_policy": "baseline",
+      "task_id": "sympy__sympy-11870"
+    }
+  ],
+  "phase_a_per_repository": {
+    "django": {
+      "greedy-focus-global": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "fallback_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "files_indexed": {
+            "max": 3490.0,
+            "mean": 3483.667,
+            "median": 3489.0,
+            "min": 3472.0,
+            "n": 3
+          },
+          "files_reparsed": {
+            "max": 3490.0,
+            "mean": 3483.667,
+            "median": 3489.0,
+            "min": 3472.0,
+            "n": 3
+          },
+          "files_skipped": {
+            "max": 2584.0,
+            "mean": 2583.333,
+            "median": 2584.0,
+            "min": 2582.0,
+            "n": 3
+          },
+          "relationships": {
+            "max": 34925.0,
+            "mean": 34790.0,
+            "median": 34925.0,
+            "min": 34520.0,
+            "n": 3
+          },
+          "snippets": {
+            "max": 73239.0,
+            "mean": 73029.0,
+            "median": 73229.0,
+            "min": 72619.0,
+            "n": 3
+          },
+          "tracked_files_seen": {
+            "max": 6074.0,
+            "mean": 6067.0,
+            "median": 6073.0,
+            "min": 6054.0,
+            "n": 3
+          },
+          "unknown_links": {
+            "max": 47446.0,
+            "mean": 47436.333,
+            "median": 47437.0,
+            "min": 47426.0,
+            "n": 3
+          }
+        },
+        "n": 3,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 1.789,
+            "mean": 0.984,
+            "median": 0.664,
+            "min": 0.498,
+            "n": 3
+          },
+          "index_seconds": {
+            "max": 12.197,
+            "mean": 11.439,
+            "median": 11.21,
+            "min": 10.911,
+            "n": 3
+          },
+          "retrieval_seconds": {
+            "max": 50.747,
+            "mean": 48.314,
+            "median": 48.932,
+            "min": 45.262,
+            "n": 3
+          },
+          "selection_seconds": {
+            "max": 0.03,
+            "mean": 0.029,
+            "median": 0.029,
+            "min": 0.029,
+            "n": 3
+          },
+          "total_seconds": {
+            "max": 64.789,
+            "mean": 60.786,
+            "median": 60.685,
+            "min": 56.883,
+            "n": 3
+          }
+        },
+        "pack_tokens": {
+          "max": 1980.0,
+          "mean": 1967.667,
+          "median": 1962.0,
+          "min": 1961.0,
+          "n": 3
+        }
+      },
+      "greedy-structure": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "fallback_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "files_indexed": {
+            "max": 3490.0,
+            "mean": 3483.667,
+            "median": 3489.0,
+            "min": 3472.0,
+            "n": 3
+          },
+          "files_reparsed": {
+            "max": 3490.0,
+            "mean": 3483.667,
+            "median": 3489.0,
+            "min": 3472.0,
+            "n": 3
+          },
+          "files_skipped": {
+            "max": 2584.0,
+            "mean": 2583.333,
+            "median": 2584.0,
+            "min": 2582.0,
+            "n": 3
+          },
+          "relationships": {
+            "max": 34925.0,
+            "mean": 34790.0,
+            "median": 34925.0,
+            "min": 34520.0,
+            "n": 3
+          },
+          "snippets": {
+            "max": 73239.0,
+            "mean": 73029.0,
+            "median": 73229.0,
+            "min": 72619.0,
+            "n": 3
+          },
+          "tracked_files_seen": {
+            "max": 6074.0,
+            "mean": 6067.0,
+            "median": 6073.0,
+            "min": 6054.0,
+            "n": 3
+          },
+          "unknown_links": {
+            "max": 47446.0,
+            "mean": 47436.333,
+            "median": 47437.0,
+            "min": 47426.0,
+            "n": 3
+          }
+        },
+        "n": 3,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 3.392,
+            "mean": 1.867,
+            "median": 1.149,
+            "min": 1.06,
+            "n": 3
+          },
+          "index_seconds": {
+            "max": 11.819,
+            "mean": 11.384,
+            "median": 11.263,
+            "min": 11.071,
+            "n": 3
+          },
+          "retrieval_seconds": {
+            "max": 17.312,
+            "mean": 16.087,
+            "median": 16.688,
+            "min": 14.26,
+            "n": 3
+          },
+          "selection_seconds": {
+            "max": 0.037,
+            "mean": 0.029,
+            "median": 0.027,
+            "min": 0.023,
+            "n": 3
+          },
+          "total_seconds": {
+            "max": 32.588,
+            "mean": 29.402,
+            "median": 29.074,
+            "min": 26.542,
+            "n": 3
+          }
+        },
+        "pack_tokens": {
+          "max": 1970.0,
+          "mean": 1917.667,
+          "median": 1901.0,
+          "min": 1882.0,
+          "n": 3
+        }
+      }
+    },
+    "sphinx": {
+      "greedy-focus-global": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 9
+          },
+          "fallback_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 9
+          },
+          "files_indexed": {
+            "max": 1154.0,
+            "mean": 1044.556,
+            "median": 1022.0,
+            "min": 1006.0,
+            "n": 9
+          },
+          "files_reparsed": {
+            "max": 1154.0,
+            "mean": 1044.556,
+            "median": 1022.0,
+            "min": 1006.0,
+            "n": 9
+          },
+          "files_skipped": {
+            "max": 481.0,
+            "mean": 431.889,
+            "median": 423.0,
+            "min": 410.0,
+            "n": 9
+          },
+          "relationships": {
+            "max": 10323.0,
+            "mean": 9761.222,
+            "median": 9688.0,
+            "min": 9386.0,
+            "n": 9
+          },
+          "snippets": {
+            "max": 16150.0,
+            "mean": 15536.222,
+            "median": 15506.0,
+            "min": 15072.0,
+            "n": 9
+          },
+          "tracked_files_seen": {
+            "max": 1635.0,
+            "mean": 1476.444,
+            "median": 1445.0,
+            "min": 1416.0,
+            "n": 9
+          },
+          "unknown_links": {
+            "max": 8602.0,
+            "mean": 7683.556,
+            "median": 7665.0,
+            "min": 7144.0,
+            "n": 9
+          }
+        },
+        "n": 9,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 0.87,
+            "mean": 0.634,
+            "median": 0.668,
+            "min": 0.318,
+            "n": 9
+          },
+          "index_seconds": {
+            "max": 3.155,
+            "mean": 2.926,
+            "median": 2.917,
+            "min": 2.762,
+            "n": 9
+          },
+          "retrieval_seconds": {
+            "max": 12.26,
+            "mean": 11.596,
+            "median": 11.513,
+            "min": 11.063,
+            "n": 9
+          },
+          "selection_seconds": {
+            "max": 0.021,
+            "mean": 0.015,
+            "median": 0.015,
+            "min": 0.012,
+            "n": 9
+          },
+          "total_seconds": {
+            "max": 15.728,
+            "mean": 15.19,
+            "median": 15.313,
+            "min": 14.172,
+            "n": 9
+          }
+        },
+        "pack_tokens": {
+          "max": 1983.0,
+          "mean": 1931.0,
+          "median": 1930.0,
+          "min": 1848.0,
+          "n": 9
+        }
+      },
+      "greedy-structure": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 9
+          },
+          "fallback_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 9
+          },
+          "files_indexed": {
+            "max": 1154.0,
+            "mean": 1044.556,
+            "median": 1022.0,
+            "min": 1006.0,
+            "n": 9
+          },
+          "files_reparsed": {
+            "max": 1154.0,
+            "mean": 1044.556,
+            "median": 1022.0,
+            "min": 1006.0,
+            "n": 9
+          },
+          "files_skipped": {
+            "max": 481.0,
+            "mean": 431.889,
+            "median": 423.0,
+            "min": 410.0,
+            "n": 9
+          },
+          "relationships": {
+            "max": 10323.0,
+            "mean": 9761.222,
+            "median": 9688.0,
+            "min": 9386.0,
+            "n": 9
+          },
+          "snippets": {
+            "max": 16150.0,
+            "mean": 15536.222,
+            "median": 15506.0,
+            "min": 15072.0,
+            "n": 9
+          },
+          "tracked_files_seen": {
+            "max": 1635.0,
+            "mean": 1476.444,
+            "median": 1445.0,
+            "min": 1416.0,
+            "n": 9
+          },
+          "unknown_links": {
+            "max": 8602.0,
+            "mean": 7683.556,
+            "median": 7665.0,
+            "min": 7144.0,
+            "n": 9
+          }
+        },
+        "n": 9,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 1.58,
+            "mean": 1.023,
+            "median": 1.059,
+            "min": 0.578,
+            "n": 9
+          },
+          "index_seconds": {
+            "max": 3.159,
+            "mean": 2.899,
+            "median": 2.913,
+            "min": 2.676,
+            "n": 9
+          },
+          "retrieval_seconds": {
+            "max": 3.892,
+            "mean": 3.694,
+            "median": 3.699,
+            "min": 3.47,
+            "n": 9
+          },
+          "selection_seconds": {
+            "max": 0.02,
+            "mean": 0.019,
+            "median": 0.019,
+            "min": 0.016,
+            "n": 9
+          },
+          "total_seconds": {
+            "max": 8.435,
+            "mean": 7.661,
+            "median": 7.822,
+            "min": 6.845,
+            "n": 9
+          }
+        },
+        "pack_tokens": {
+          "max": 1969.0,
+          "mean": 1904.0,
+          "median": 1895.0,
+          "min": 1805.0,
+          "n": 9
+        }
+      }
+    },
+    "sympy": {
+      "greedy-focus-global": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "fallback_files": {
+            "max": 20.0,
+            "mean": 10.0,
+            "median": 5.0,
+            "min": 5.0,
+            "n": 3
+          },
+          "files_indexed": {
+            "max": 1423.0,
+            "mean": 1365.0,
+            "median": 1345.0,
+            "min": 1327.0,
+            "n": 3
+          },
+          "files_reparsed": {
+            "max": 1423.0,
+            "mean": 1365.0,
+            "median": 1345.0,
+            "min": 1327.0,
+            "n": 3
+          },
+          "files_skipped": {
+            "max": 75.0,
+            "mean": 74.333,
+            "median": 74.0,
+            "min": 74.0,
+            "n": 3
+          },
+          "relationships": {
+            "max": 27760.0,
+            "mean": 26650.667,
+            "median": 26269.0,
+            "min": 25923.0,
+            "n": 3
+          },
+          "snippets": {
+            "max": 53087.0,
+            "mean": 50176.0,
+            "median": 49028.0,
+            "min": 48413.0,
+            "n": 3
+          },
+          "tracked_files_seen": {
+            "max": 1498.0,
+            "mean": 1439.333,
+            "median": 1419.0,
+            "min": 1401.0,
+            "n": 3
+          },
+          "unknown_links": {
+            "max": 96571.0,
+            "mean": 91225.333,
+            "median": 89331.0,
+            "min": 87774.0,
+            "n": 3
+          }
+        },
+        "n": 3,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 0.802,
+            "mean": 0.632,
+            "median": 0.568,
+            "min": 0.526,
+            "n": 3
+          },
+          "index_seconds": {
+            "max": 16.663,
+            "mean": 14.019,
+            "median": 13.921,
+            "min": 11.473,
+            "n": 3
+          },
+          "retrieval_seconds": {
+            "max": 48.31,
+            "mean": 40.915,
+            "median": 38.85,
+            "min": 35.586,
+            "n": 3
+          },
+          "selection_seconds": {
+            "max": 0.022,
+            "mean": 0.019,
+            "median": 0.018,
+            "min": 0.016,
+            "n": 3
+          },
+          "total_seconds": {
+            "max": 65.538,
+            "mean": 55.605,
+            "median": 53.617,
+            "min": 47.661,
+            "n": 3
+          }
+        },
+        "pack_tokens": {
+          "max": 1980.0,
+          "mean": 1970.333,
+          "median": 1973.0,
+          "min": 1958.0,
+          "n": 3
+        }
+      },
+      "greedy-structure": {
+        "index_counts": {
+          "cache_reused_files": {
+            "max": 0.0,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "n": 3
+          },
+          "fallback_files": {
+            "max": 20.0,
+            "mean": 10.0,
+            "median": 5.0,
+            "min": 5.0,
+            "n": 3
+          },
+          "files_indexed": {
+            "max": 1423.0,
+            "mean": 1365.0,
+            "median": 1345.0,
+            "min": 1327.0,
+            "n": 3
+          },
+          "files_reparsed": {
+            "max": 1423.0,
+            "mean": 1365.0,
+            "median": 1345.0,
+            "min": 1327.0,
+            "n": 3
+          },
+          "files_skipped": {
+            "max": 75.0,
+            "mean": 74.333,
+            "median": 74.0,
+            "min": 74.0,
+            "n": 3
+          },
+          "relationships": {
+            "max": 27760.0,
+            "mean": 26650.667,
+            "median": 26269.0,
+            "min": 25923.0,
+            "n": 3
+          },
+          "snippets": {
+            "max": 53087.0,
+            "mean": 50176.0,
+            "median": 49028.0,
+            "min": 48413.0,
+            "n": 3
+          },
+          "tracked_files_seen": {
+            "max": 1498.0,
+            "mean": 1439.333,
+            "median": 1419.0,
+            "min": 1401.0,
+            "n": 3
+          },
+          "unknown_links": {
+            "max": 96571.0,
+            "mean": 91225.333,
+            "median": 89331.0,
+            "min": 87774.0,
+            "n": 3
+          }
+        },
+        "n": 3,
+        "pack_stage_seconds": {
+          "evaluation_seconds": {
+            "max": 1.268,
+            "mean": 0.874,
+            "median": 0.731,
+            "min": 0.623,
+            "n": 3
+          },
+          "index_seconds": {
+            "max": 16.319,
+            "mean": 13.922,
+            "median": 12.903,
+            "min": 12.544,
+            "n": 3
+          },
+          "retrieval_seconds": {
+            "max": 15.804,
+            "mean": 12.829,
+            "median": 11.745,
+            "min": 10.939,
+            "n": 3
+          },
+          "selection_seconds": {
+            "max": 0.03,
+            "mean": 0.027,
+            "median": 0.027,
+            "min": 0.023,
+            "n": 3
+          },
+          "total_seconds": {
+            "max": 32.801,
+            "mean": 27.68,
+            "median": 25.617,
+            "min": 24.623,
+            "n": 3
+          }
+        },
+        "pack_tokens": {
+          "max": 1946.0,
+          "mean": 1921.667,
+          "median": 1918.0,
+          "min": 1901.0,
+          "n": 3
+        }
+      }
+    }
+  },
+  "phase_b_by_evaluator": {
+    "semantic_v3": {
+      "evaluator_latency_seconds": {
+        "inference": {
+          "max": 2.679794,
+          "mean": 2.472642,
+          "median": 2.438431,
+          "min": 2.333911,
+          "n": 4
+        },
+        "model_load": {
+          "max": 3.382548,
+          "mean": 2.79517,
+          "median": 2.707989,
+          "min": 2.382155,
+          "n": 4
+        },
+        "subprocess_wall": {
+          "max": 6.442351,
+          "mean": 5.65544,
+          "median": 5.539361,
+          "min": 5.100684,
+          "n": 4
+        }
+      },
+      "n": 4,
+      "pack_stage_seconds": {
+        "evaluation_seconds": {
+          "max": 9.831339,
+          "mean": 8.586032,
+          "median": 8.387577,
+          "min": 7.737635,
+          "n": 4
+        },
+        "index_seconds": {
+          "max": 12.797762,
+          "mean": 9.951168,
+          "median": 11.849715,
+          "min": 3.30748,
+          "n": 4
+        },
+        "retrieval_seconds": {
+          "max": 15.205522,
+          "mean": 11.371184,
+          "median": 13.249846,
+          "min": 3.77952,
+          "n": 4
+        },
+        "selection_seconds": {
+          "max": 0.027621,
+          "mean": 0.022991,
+          "median": 0.024936,
+          "min": 0.014469,
+          "n": 4
+        },
+        "total_seconds": {
+          "max": 37.007701,
+          "mean": 29.962581,
+          "median": 33.984836,
+          "min": 14.87295,
+          "n": 4
+        }
+      },
+      "pack_tokens": {
+        "max": 1965.0,
+        "mean": 1912.25,
+        "median": 1927.0,
+        "min": 1830.0,
+        "n": 4
+      }
+    },
+    "spans_v3": {
+      "evaluator_latency_seconds": {},
+      "n": 5,
+      "pack_stage_seconds": {
+        "evaluation_seconds": {
+          "max": 1.889567,
+          "mean": 1.411433,
+          "median": 1.332857,
+          "min": 1.094216,
+          "n": 5
+        },
+        "index_seconds": {
+          "max": 17.96905,
+          "mean": 11.444748,
+          "median": 12.261898,
+          "min": 3.225378,
+          "n": 5
+        },
+        "retrieval_seconds": {
+          "max": 17.013339,
+          "mean": 12.732259,
+          "median": 15.391185,
+          "min": 3.655465,
+          "n": 5
+        },
+        "selection_seconds": {
+          "max": 0.037231,
+          "mean": 0.028045,
+          "median": 0.026268,
+          "min": 0.017909,
+          "n": 5
+        },
+        "total_seconds": {
+          "max": 36.137177,
+          "mean": 25.644116,
+          "median": 27.897392,
+          "min": 8.427811,
+          "n": 5
+        }
+      },
+      "pack_tokens": {
+        "max": 1955.0,
+        "mean": 1904.2,
+        "median": 1907.0,
+        "min": 1830.0,
+        "n": 5
+      }
+    }
+  },
+  "phase_b_standalone_probes": [
+    {
+      "agent_duration_seconds": 105.875214,
+      "arm": "greedy-spans_v3",
+      "attempt_elapsed_seconds": 152.181504,
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.2391013340093195,
+        "index_seconds": 11.209216208080761,
+        "omitted_candidates": 38227,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.391184958047234,
+        "selection_seconds": 0.026268125046044588,
+        "source_retries": 0,
+        "total_seconds": 27.897391750011593
+      },
+      "pack_tokens": 1830,
+      "record_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/01-greedy-spans_v3/record.json",
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 41.599033,
+      "arm": "greedy-semantic_v3",
+      "attempt_elapsed_seconds": 96.316141,
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.679793749935925,
+        "model_load": 3.382548249908723,
+        "subprocess_wall": 6.4423512920038775
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3472,
+        "files_reparsed": 3472,
+        "files_skipped": 2582,
+        "relationships": 34520,
+        "snippets": 72619,
+        "tracked_files_seen": 6054,
+        "unknown_links": 47426
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 9.83133895904757,
+        "index_seconds": 12.04346983297728,
+        "omitted_candidates": 38227,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.075191375100985,
+        "selection_seconds": 0.025598625070415437,
+        "source_retries": 0,
+        "total_seconds": 37.00770095793996
+      },
+      "pack_tokens": 1830,
+      "record_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-semantic_v3/record.json",
+      "task_id": "django__django-10914"
+    },
+    {
+      "agent_duration_seconds": 20.788102,
+      "arm": "greedy-semantic_v3",
+      "attempt_elapsed_seconds": 74.753372,
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.333911166060716,
+        "model_load": 2.3821552919689566,
+        "subprocess_wall": 5.100684417062439
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 8.56438654102385,
+        "index_seconds": 11.655959542025812,
+        "omitted_candidates": 57178,
+        "removed_for_budget": [],
+        "retrieval_seconds": 15.20552187494468,
+        "selection_seconds": 0.027621082961559296,
+        "source_retries": 0,
+        "total_seconds": 35.48159595800098
+      },
+      "pack_tokens": 1908,
+      "record_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/01-greedy-semantic_v3/record.json",
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 34.090606,
+      "arm": "greedy-spans_v3",
+      "attempt_elapsed_seconds": 81.939284,
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 3489,
+        "files_reparsed": 3489,
+        "files_skipped": 2584,
+        "relationships": 34925,
+        "snippets": 73229,
+        "tracked_files_seen": 6073,
+        "unknown_links": 47437
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.3328573330072686,
+        "index_seconds": 12.261898374999873,
+        "omitted_candidates": 57178,
+        "removed_for_budget": [],
+        "retrieval_seconds": 16.609290249994956,
+        "selection_seconds": 0.03723137499764562,
+        "source_retries": 0,
+        "total_seconds": 30.267456750036217
+      },
+      "pack_tokens": 1901,
+      "record_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-spans_v3/record.json",
+      "task_id": "django__django-10924"
+    },
+    {
+      "agent_duration_seconds": 195.192135,
+      "arm": "greedy-spans_v3",
+      "attempt_elapsed_seconds": 209.505501,
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.501422292087227,
+        "index_seconds": 3.225378124974668,
+        "omitted_candidates": 13285,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.6554646670119837,
+        "selection_seconds": 0.017909374902956188,
+        "source_retries": 0,
+        "total_seconds": 8.42781137500424
+      },
+      "pack_tokens": 1928,
+      "record_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/01-greedy-spans_v3/record.json",
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 176.526148,
+      "arm": "greedy-semantic_v3",
+      "attempt_elapsed_seconds": 197.311229,
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.3929659579880536,
+        "model_load": 2.934260957990773,
+        "subprocess_wall": 5.704978291993029
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 0,
+        "files_indexed": 1115,
+        "files_reparsed": 1115,
+        "files_skipped": 476,
+        "relationships": 10323,
+        "snippets": 16150,
+        "tracked_files_seen": 1591,
+        "unknown_links": 7975
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 7.737634832970798,
+        "index_seconds": 3.3074796659639105,
+        "omitted_candidates": 13285,
+        "removed_for_budget": [],
+        "retrieval_seconds": 3.779520083917305,
+        "selection_seconds": 0.014469250105321407,
+        "source_retries": 0,
+        "total_seconds": 14.872949791024439
+      },
+      "pack_tokens": 1946,
+      "record_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-greedy-semantic_v3/record.json",
+      "task_id": "sphinx-doc__sphinx-10325"
+    },
+    {
+      "agent_duration_seconds": 51.108837,
+      "arm": "greedy-semantic_v3",
+      "attempt_elapsed_seconds": 88.245328,
+      "evaluator": "semantic_v3",
+      "evaluator_latency_seconds": {
+        "inference": 2.4838969160337,
+        "model_load": 2.481716667069122,
+        "subprocess_wall": 5.373744374956004
+      },
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 8.210766791016795,
+        "index_seconds": 12.797762166941538,
+        "omitted_candidates": 46210,
+        "removed_for_budget": [],
+        "retrieval_seconds": 11.424500999972224,
+        "selection_seconds": 0.024273124989122152,
+        "source_retries": 0,
+        "total_seconds": 32.48807650001254
+      },
+      "pack_tokens": 1965,
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-semantic_v3/record.json",
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 51.886844,
+      "arm": "greedy-spans_v3",
+      "attempt_elapsed_seconds": 81.940888,
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 5,
+        "files_indexed": 1327,
+        "files_reparsed": 1327,
+        "files_skipped": 74,
+        "relationships": 25923,
+        "snippets": 48413,
+        "tracked_files_seen": 1401,
+        "unknown_links": 87774
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.8895674580708146,
+        "index_seconds": 12.558198582963087,
+        "omitted_candidates": 46210,
+        "removed_for_budget": [],
+        "retrieval_seconds": 10.99201400007587,
+        "selection_seconds": 0.025533334002830088,
+        "source_retries": 0,
+        "total_seconds": 25.490745875053108
+      },
+      "pack_tokens": 1907,
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/02-greedy-spans_v3/record.json",
+      "task_id": "sympy__sympy-11400"
+    },
+    {
+      "agent_duration_seconds": 126.647206,
+      "arm": "greedy-spans_v3",
+      "attempt_elapsed_seconds": 174.311501,
+      "evaluator": "spans_v3",
+      "evaluator_latency_seconds": null,
+      "index_stats": {
+        "cache_reused_files": 0,
+        "explicit_files_requested": 0,
+        "fallback_files": 20,
+        "files_indexed": 1423,
+        "files_reparsed": 1423,
+        "files_skipped": 75,
+        "relationships": 27760,
+        "snippets": 53087,
+        "tracked_files_seen": 1498,
+        "unknown_links": 96571
+      },
+      "pack_stage_seconds": {
+        "candidate_count": 128,
+        "evaluation_seconds": 1.094215999939479,
+        "index_seconds": 17.96905016701203,
+        "omitted_candidates": 50291,
+        "removed_for_budget": [],
+        "retrieval_seconds": 17.013338917051442,
+        "selection_seconds": 0.033284458913840353,
+        "source_retries": 0,
+        "total_seconds": 36.13717662496492
+      },
+      "pack_tokens": 1955,
+      "record_path": "runs/broad-eval/phase-b/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-spans_v3/record.json",
+      "task_id": "sympy__sympy-11870"
+    }
+  ],
+  "schema": "contextfish.broad-eval.performance-audit.v1",
+  "scope": {
+    "phase_a_complete_three_arm_triads": 15,
+    "phase_a_record_count": 45,
+    "phase_a_run_headers": "Run headers still say running; this audit treats only existing attempt record.json files as completed records. No active workspaces or patch fields were inspected.",
+    "phase_a_tasks_missing_an_arm": [],
+    "phase_a_unique_task_count": 15,
+    "phase_b_isolated_probes": "Nine evaluator-variant records across five tasks (five spans_v3, four semantic_v3); they are separate from Phase A baseline/structure/global comparisons.",
+    "phase_b_record_count": 9,
+    "sample_notes": "The prior nine-complete snapshot is the eight Sphinx tasks excluding sphinx-8474 plus SymPy 11400. The later nine-Sphinx triad set is reported separately.",
+    "timing_source": "Completed attempt record.json projected fields and pack metadata stats only."
+  }
+}

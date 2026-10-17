@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "5d8d6275a54f2c5fb72b82383b5712c22d337634",
+      "base_tree": "9e3d5e25efcef13b80d964f6e9aac2453dbaf79a",
+      "diagnostics": "Use the Python 3.9.6 executable at /tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8435/bin/python for local Python tests.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 16,
+          "selectors": 16,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8435/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "sphinx-doc__sphinx-8435",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "pyproject.toml"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sphinx.git",
+      "source_locator": "https://github.com/sphinx-doc/sphinx.git",
+      "split": "native-sphinx",
+      "task": "autodoc_type_aliases does not effect to variables and attributes\n**Describe the bug**\r\nautodoc_type_aliases does not effect to variables and attributes\r\n\r\n**To Reproduce**\r\n\r\n```\r\n# example.py\r\nfrom __future__ import annotations\r\n\r\n\r\n#: blah blah blah\r\nvar: String\r\n\r\n\r\nclass MyString:\r\n    \"mystring\"\r\n\r\n    #: blah blah blah\r\n    var: String\r\n```\r\n```\r\n# index.rst\r\n.. automodule:: example\r\n   :members:\r\n   :undoc-members:\r\n```\r\n```\r\n# conf.py\r\nautodoc_type_aliases = {\r\n    'String': 'example.MyString'\r\n}\r\n```\r\n\r\n**Expected behavior**\r\n`autodoc_type_aliases` should be applied to `example.var` and `example.MyString.var`.\r\n\r\n**Your project**\r\nN/A\r\n\r\n**Screenshots**\r\nN/A\r\n\r\n**Environment info**\r\n- OS: Mac\r\n- Python version: 3.9.0\r\n- Sphinx version: HEAD of 3.x branch\r\n- Sphinx extensions: sphinx.ext.autodoc\r\n- Extra tools: Nothing\r\n\r\n**Additional context**\r\nN/A\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8435/bin/python",
+        "{bench_dir}/broad_eval/sphinx/grade.py",
+        "--grader-context",
+        "sphinx-doc__sphinx-8435"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

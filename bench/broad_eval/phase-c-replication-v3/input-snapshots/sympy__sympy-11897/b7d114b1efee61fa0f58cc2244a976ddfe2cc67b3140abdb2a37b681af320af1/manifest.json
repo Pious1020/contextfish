@@ -1,0 +1,59 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "e2918c1205c47345eb73c9be68b14c0f15fdeb17",
+      "base_tree": "03eb7afbc3ea2544fc7f8d78d132bbc349f63808",
+      "baseline_wrapper_result_path": "/tmp/contextfish-broad-sympy-baseline/sympy__sympy-11897/wrapper-output.json",
+      "baseline_wrapper_result_sha256": "f1447fc5b2f02c3a47de46a259dd71bcf3842820a56c23391d314239a783fa70",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-sympy-py39/bin/python for all task arms; the task wrapper runs official SymPy selectors in a grader-only checkout.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 95,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 95,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sympy-py39/bin:/Users/piousvir/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "PYTHONPATH": "/private/tmp/contextfish-broad-sympy-py39/lib/python3.9/site-packages"
+      },
+      "environment_setup_commit": "50b81f9f6be151014501ffac44e5dc6b2416938f",
+      "grader_metadata_sha256": "7ac73fe2a01f0251959b187bb5e6c0c1614400a07e8731d638891813ce0ef789",
+      "grader_test_patch_sha256": "f537d4b33fe513c146093c2e0f9d666b679e747583749fc1c4b5f36a205d446a",
+      "id": "sympy__sympy-11897",
+      "protected_test_paths": [
+        "sympy/printing/tests/test_latex.py",
+        "sympy/utilities/runtests.py",
+        "sympy/utilities/pytest.py",
+        "bin/test"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sympy.git",
+      "runtime_file_sha256": {
+        "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+        "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+      },
+      "source_locator": "https://github.com/sympy/sympy.git",
+      "task": "LaTeX printer inconsistent with pretty printer\nThe LaTeX printer should always give the same output as the pretty printer, unless better output is possible from LaTeX. In some cases it is inconsistent. For instance:\n\n``` py\nIn [9]: var('x', positive=True)\nOut[9]: x\n\nIn [10]: latex(exp(-x)*log(x))\nOut[10]: '\\\\frac{1}{e^{x}} \\\\log{\\\\left (x \\\\right )}'\n\nIn [11]: pprint(exp(-x)*log(x))\n -x\n\u212f  \u22c5log(x)\n```\n\n(I also don't think the assumptions should affect printing). \n\n``` py\nIn [14]: var('x y')\nOut[14]: (x, y)\n\nIn [15]: latex(1/(x + y)/2)\nOut[15]: '\\\\frac{1}{2 x + 2 y}'\n\nIn [16]: pprint(1/(x + y)/2)\n    1\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n2\u22c5(x + y)\n```\n\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sympy-py39/bin/python",
+        "{bench_dir}/broad_eval/sympy/grade_task.py",
+        "--task",
+        "sympy__sympy-11897",
+        "--timeout",
+        "300"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

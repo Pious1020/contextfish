@@ -1,0 +1,43 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "7bdc11e87c7d86dcc2a087eccb7a7c129a473415",
+      "base_tree": "e34be74cbb717a7e06ee6dee6e78d0eaa2e0cd07",
+      "diagnostics": {
+        "python_executable": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-10325/bin/python",
+        "runtime_hint": "Use this absolute Python 3.9 executable for every arm; import the repository from the grader or agent working directory."
+      },
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "native_python": "3.9.6",
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-10325/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "sphinx-doc__sphinx-10325",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "pyproject.toml"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sphinx.git",
+      "source_locator": "https://github.com/sphinx-doc/sphinx.git",
+      "task": "inherited-members should support more than one class\n**Is your feature request related to a problem? Please describe.**\r\nI have two situations:\r\n- A class inherits from multiple other classes. I want to document members from some of the base classes but ignore some of the base classes\r\n- A module contains several class definitions that inherit from different classes that should all be ignored (e.g., classes that inherit from list or set or tuple). I want to ignore members from list, set, and tuple while documenting all other inherited members in classes in the module.\r\n\r\n**Describe the solution you'd like**\r\nThe :inherited-members: option to automodule should accept a list of classes. If any of these classes are encountered as base classes when instantiating autoclass documentation, they should be ignored.\r\n\r\n**Describe alternatives you've considered**\r\nThe alternative is to not use automodule, but instead manually enumerate several autoclass blocks for a module. This only addresses the second bullet in the problem description and not the first. It is also tedious for modules containing many class definitions.\r\n\r\n\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-10325/bin/python",
+        "{bench_dir}/broad_eval/sphinx/grade.py",
+        "--grader-context",
+        "sphinx-doc__sphinx-10325"
+      ]
+    }
+  ]
+}

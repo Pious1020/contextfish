@@ -1,0 +1,342 @@
+{
+  "phase": "phase-a",
+  "schema": "contextfish.broad-eval.plan.v1",
+  "task_count": 30,
+  "tasks": [
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-10914",
+      "roster_index": 0,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11400",
+      "roster_index": 1,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-10325",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/manifest.json",
+      "manifest_sha256": "64af2ad191c27253941fbaf384f0cdb7505edf6c90ebbbe9ad945efc571070af",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325",
+      "roster_index": 2,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-10924",
+      "roster_index": 3,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11870",
+      "roster_index": 4,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-10451",
+      "roster_index": 5,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11001",
+      "roster_index": 6,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11897",
+      "roster_index": 7,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-11445",
+      "roster_index": 8,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11019",
+      "roster_index": 9,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12171",
+      "roster_index": 10,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-7686",
+      "roster_index": 11,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11039",
+      "roster_index": 12,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12236",
+      "roster_index": 13,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-7738",
+      "roster_index": 14,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11049",
+      "roster_index": 15,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12419",
+      "roster_index": 16,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-7975",
+      "roster_index": 17,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11099",
+      "roster_index": 18,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12454",
+      "roster_index": 19,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-8273",
+      "roster_index": 20,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11133",
+      "roster_index": 21,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12481",
+      "roster_index": 22,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-8282",
+      "roster_index": 23,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11179",
+      "roster_index": 24,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-13031",
+      "roster_index": 25,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-8435",
+      "roster_index": 26,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11283",
+      "roster_index": 27,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-13043",
+      "roster_index": 28,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-8474",
+      "roster_index": 29,
+      "status": "not_admitted"
+    }
+  ]
+}

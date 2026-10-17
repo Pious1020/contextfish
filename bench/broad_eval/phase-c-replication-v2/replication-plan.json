@@ -1,0 +1,559 @@
+{
+  "attempt_count": 30,
+  "campaign_accounting": {
+    "phase_a_planned_attempts": 87,
+    "phase_b_planned_attempts": 58,
+    "phase_c_replication_attempts": 30,
+    "projected_registered_total": 175,
+    "registered_attempt_ceiling": 180
+  },
+  "dispatcher": {
+    "dispatch_log_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/replication-plan.dispatch.jsonl",
+    "launch_behavior": "verifies plan, dispatcher, registrations, input hashes, frozen source archive, and all frozen source files; refuses existing outputs/logs; writes only under Phase C output root",
+    "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py",
+    "planned_command": [
+      "uv",
+      "run",
+      "--extra",
+      "dev",
+      "--extra",
+      "chess",
+      "python",
+      "bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py",
+      "--plan",
+      "bench/broad_eval/phase-c-replication-v2/replication-plan.json",
+      "--workers",
+      "4"
+    ],
+    "sha256": "4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0",
+    "stdout_stderr_directory": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/dispatch-logs"
+  },
+  "exclusive_output_rule": "Phase-C v1 and v2 use the same output paths; launch v2 only and never launch both.",
+  "frozen_runtime": {
+    "pipeline_source_sha256": "d9f73a0b31af92da22d90b823253aac10abd844156c74e345968c77f08446732",
+    "source_archive": "bench/broad_eval/freeze/phase-a-source-v3.tar.gz",
+    "source_archive_sha256": "b3317068aefecc7f15ad50e11dcd79d7cbbfef15ea6e940b25e0aae580b9237a",
+    "source_file_count": 29,
+    "source_manifest": "bench/broad_eval/freeze/phase-a-source-v3.json",
+    "source_manifest_sha256": "59fae4f0db9f37bcb2b79ef4bbfd6966f3ccc43538eb2bf08c95bbdaa50256b4"
+  },
+  "launch_deadline_utc": "2026-10-14T07:20:00+00:00",
+  "launched": false,
+  "optional": true,
+  "phase": "phase-c-replication-v2",
+  "prepared_at_utc": "2026-10-14T05:26:48.035372+00:00",
+  "provenance_correction": {
+    "actual_manifest_mismatch_ids": [
+      "sphinx-doc__sphinx-10325"
+    ],
+    "actual_phase_a_manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+    "all_ten_actual_runner_configs_match_registered_plan": true,
+    "amendment_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_02.md",
+    "audit_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/proposal-audit/pool-consistency.md",
+    "corrected_task": "sphinx-doc__sphinx-10325",
+    "method": "actual Phase-A run.json input references and hashes only; no attempt outcomes or patches read",
+    "other_nine_actual_manifests_match_registered_plan": true,
+    "v1_plan_sha256": "e80375bd60d3d75dd00aea7c530ae62e8f9a0c96934cb1e810de179a05f71a5f",
+    "v1_prelaunch_hashes_sha256": "1da7de36fff5c1e287f10a36ad7ffc1e8af5bb0561a9ccb625f849594763795b",
+    "v1_prelaunch_hashes_sidecar_sha256": "7002f6969ae6b0b7e7390919d341e38043f6249e82c3c728265a73a3623c431e",
+    "v1_registered_manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0"
+  },
+  "registered": true,
+  "registration_sources": [
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/PROTOCOL.md",
+      "sha256": "a82c41ede9e221d30d341419d9f528ab9b474e5a79c0d20c6a3e8964b6e395f9"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_01.md",
+      "sha256": "f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_02.md",
+      "sha256": "42a3fe9e4d4e051e5fd21f1d66e35323abbce84714e5c6316b81b61f2f9a3f04"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan.json",
+      "sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/proposal-audit/pool-consistency.md",
+      "sha256": "f0e4760c14e82c338ad66efd51c94d2c3c787f99be74f9cea3340dc88a342b9b"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/replication-plan.json",
+      "sha256": "e80375bd60d3d75dd00aea7c530ae62e8f9a0c96934cb1e810de179a05f71a5f"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/prelaunch-hashes.json",
+      "sha256": "1da7de36fff5c1e287f10a36ad7ffc1e8af5bb0561a9ccb625f849594763795b"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/prelaunch-hashes.sha256",
+      "sha256": "7002f6969ae6b0b7e7390919d341e38043f6249e82c3c728265a73a3623c431e"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/run.json",
+      "sha256": "9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/run.json",
+      "sha256": "098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/run.json",
+      "sha256": "b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/run.json",
+      "sha256": "d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/run.json",
+      "sha256": "e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/run.json",
+      "sha256": "e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/run.json",
+      "sha256": "ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/run.json",
+      "sha256": "325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/run.json",
+      "sha256": "8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/run.json",
+      "sha256": "3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683"
+    }
+  ],
+  "rotation": {
+    "advanced_by": 1,
+    "arms": [
+      "ordinary",
+      "greedy-structure",
+      "greedy-focus-global"
+    ],
+    "rule": "left-rotate each task original Phase-A arm list by one; identical to advancing its registered arm-order rotation by one"
+  },
+  "runtime_policy": {
+    "agent_wall_time_seconds": 240,
+    "model": "gpt-6-luna",
+    "pack_budget": 2000,
+    "reasoning_effort": "max",
+    "same_frozen_runtime_required": true,
+    "same_native_task_environment_required": true,
+    "workers_max": 4
+  },
+  "schema": "contextfish.broad-eval.phase-c-replication-plan.v2",
+  "selection": {
+    "eligible_roster_count": 29,
+    "phase_a_roster_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "rule": "first 10 entries with eligible=true in phase-a-plan.json tasks order; no attempt outcomes consulted",
+    "selected_task_count": 10,
+    "source_plan": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan.json",
+    "source_plan_sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a",
+    "task_ids_in_order": [
+      "django__django-10914",
+      "sympy__sympy-11400",
+      "sphinx-doc__sphinx-10325",
+      "django__django-10924",
+      "sympy__sympy-11870",
+      "django__django-11001",
+      "sympy__sympy-11897",
+      "sphinx-doc__sphinx-11445",
+      "django__django-11019",
+      "sympy__sympy-12171"
+    ]
+  },
+  "supersedes_for_launch_only": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/replication-plan.json",
+  "tasks": [
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-10914/71b4efdc837a3b37ba358214fbd0eedf6623b30be81f6ee7efc35fe46dad4f34/runner.json",
+      "config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "eligible": true,
+      "id": "django__django-10914",
+      "input_content_sha256": "71b4efdc837a3b37ba358214fbd0eedf6623b30be81f6ee7efc35fe46dad4f34",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-10914/71b4efdc837a3b37ba358214fbd0eedf6623b30be81f6ee7efc35fe46dad4f34/manifest.json",
+      "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+      "original_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/django__django-10914",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10914/4a36bf4fcd7b0e90/runner.json",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10914/4a36bf4fcd7b0e90/manifest.json",
+      "phase_a_actual_manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+      "phase_a_roster_index": 0,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/run.json",
+      "phase_a_run_json_sha256": "9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10914/4a36bf4fcd7b0e90/runner.json",
+      "registered_plan_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10914/4a36bf4fcd7b0e90/manifest.json",
+      "registered_plan_manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+      "replication_order_index": 0,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11400/6b99f811c83418be7e75a5bf7cf2e0816a2f3bae19a736a9a8856b7c49a33e12/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sympy__sympy-11400",
+      "input_content_sha256": "6b99f811c83418be7e75a5bf7cf2e0816a2f3bae19a736a9a8856b7c49a33e12",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11400/6b99f811c83418be7e75a5bf7cf2e0816a2f3bae19a736a9a8856b7c49a33e12/manifest.json",
+      "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+      "original_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sympy__sympy-11400",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/runner.json",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/manifest.json",
+      "phase_a_actual_manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+      "phase_a_roster_index": 1,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/run.json",
+      "phase_a_run_json_sha256": "098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/runner.json",
+      "registered_plan_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/manifest.json",
+      "registered_plan_manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+      "replication_order_index": 1,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": false,
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sphinx-doc__sphinx-10325/58aee96f914689f3a3b12b6de0135a06ce1c4d275148c3d4b3798782135d5c4f/runner.json",
+      "config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-10325",
+      "input_content_sha256": "58aee96f914689f3a3b12b6de0135a06ce1c4d275148c3d4b3798782135d5c4f",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sphinx-doc__sphinx-10325/58aee96f914689f3a3b12b6de0135a06ce1c4d275148c3d4b3798782135d5c4f/manifest.json",
+      "manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+      "original_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-10325",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/a184fa1869f7f2cf/runner.json",
+      "phase_a_actual_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/a184fa1869f7f2cf/manifest.json",
+      "phase_a_actual_manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+      "phase_a_roster_index": 2,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/run.json",
+      "phase_a_run_json_sha256": "b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/af408c16f275e0aa/runner.json",
+      "registered_plan_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/af408c16f275e0aa/manifest.json",
+      "registered_plan_manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0",
+      "replication_order_index": 2,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-10924/a8b870aec1ed829d20b0252d7315f714e72cfb3e04329c03a6b1d4f25425ed97/runner.json",
+      "config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "eligible": true,
+      "id": "django__django-10924",
+      "input_content_sha256": "a8b870aec1ed829d20b0252d7315f714e72cfb3e04329c03a6b1d4f25425ed97",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-10924/a8b870aec1ed829d20b0252d7315f714e72cfb3e04329c03a6b1d4f25425ed97/manifest.json",
+      "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+      "original_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/django__django-10924",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10924/8bb7da8d74b8100e/runner.json",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10924/8bb7da8d74b8100e/manifest.json",
+      "phase_a_actual_manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+      "phase_a_roster_index": 3,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/run.json",
+      "phase_a_run_json_sha256": "d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10924/8bb7da8d74b8100e/runner.json",
+      "registered_plan_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-10924/8bb7da8d74b8100e/manifest.json",
+      "registered_plan_manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+      "replication_order_index": 3,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11870/1fb91baf36f116b8c35a6c2d724059cd93d184ceac93cee9f4eeb6ab53730c4d/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sympy__sympy-11870",
+      "input_content_sha256": "1fb91baf36f116b8c35a6c2d724059cd93d184ceac93cee9f4eeb6ab53730c4d",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11870/1fb91baf36f116b8c35a6c2d724059cd93d184ceac93cee9f4eeb6ab53730c4d/manifest.json",
+      "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+      "original_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sympy__sympy-11870",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11870/2310a1bf9e2c65fd/runner.json",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11870/2310a1bf9e2c65fd/manifest.json",
+      "phase_a_actual_manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+      "phase_a_roster_index": 4,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/run.json",
+      "phase_a_run_json_sha256": "e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11870/2310a1bf9e2c65fd/runner.json",
+      "registered_plan_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11870/2310a1bf9e2c65fd/manifest.json",
+      "registered_plan_manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+      "replication_order_index": 4,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-11001/a97b430f8e8baec7719145eefa3d21f333f7da63008c79734001218073cdbb7f/runner.json",
+      "config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "eligible": true,
+      "id": "django__django-11001",
+      "input_content_sha256": "a97b430f8e8baec7719145eefa3d21f333f7da63008c79734001218073cdbb7f",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-11001/a97b430f8e8baec7719145eefa3d21f333f7da63008c79734001218073cdbb7f/manifest.json",
+      "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+      "original_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/django__django-11001",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11001/4b5cb995f4877477/runner.json",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11001/4b5cb995f4877477/manifest.json",
+      "phase_a_actual_manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+      "phase_a_roster_index": 6,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/run.json",
+      "phase_a_run_json_sha256": "e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11001/4b5cb995f4877477/runner.json",
+      "registered_plan_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11001/4b5cb995f4877477/manifest.json",
+      "registered_plan_manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+      "replication_order_index": 5,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11897/b7d114b1efee61fa0f58cc2244a976ddfe2cc67b3140abdb2a37b681af320af1/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sympy__sympy-11897",
+      "input_content_sha256": "b7d114b1efee61fa0f58cc2244a976ddfe2cc67b3140abdb2a37b681af320af1",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-11897/b7d114b1efee61fa0f58cc2244a976ddfe2cc67b3140abdb2a37b681af320af1/manifest.json",
+      "manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+      "original_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sympy__sympy-11897",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11897/9d26cd9413eb0c3c/runner.json",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11897/9d26cd9413eb0c3c/manifest.json",
+      "phase_a_actual_manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+      "phase_a_roster_index": 7,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/run.json",
+      "phase_a_run_json_sha256": "ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11897/9d26cd9413eb0c3c/runner.json",
+      "registered_plan_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11897/9d26cd9413eb0c3c/manifest.json",
+      "registered_plan_manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+      "replication_order_index": 6,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sphinx-doc__sphinx-11445/f01e8bc6cfbe28d8dccead9311e629df00b0144cd5786ec2ad50814b58209888/runner.json",
+      "config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-11445",
+      "input_content_sha256": "f01e8bc6cfbe28d8dccead9311e629df00b0144cd5786ec2ad50814b58209888",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sphinx-doc__sphinx-11445/f01e8bc6cfbe28d8dccead9311e629df00b0144cd5786ec2ad50814b58209888/manifest.json",
+      "manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+      "original_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-11445",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/runner.json",
+      "phase_a_actual_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/manifest.json",
+      "phase_a_actual_manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+      "phase_a_roster_index": 8,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/run.json",
+      "phase_a_run_json_sha256": "325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/runner.json",
+      "registered_plan_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/manifest.json",
+      "registered_plan_manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+      "replication_order_index": 7,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-11019/e7789c01d916a7e7d80ded7b87b9aff52b3ca0d77d8a17c77855b098c15396b0/runner.json",
+      "config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "eligible": true,
+      "id": "django__django-11019",
+      "input_content_sha256": "e7789c01d916a7e7d80ded7b87b9aff52b3ca0d77d8a17c77855b098c15396b0",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/django__django-11019/e7789c01d916a7e7d80ded7b87b9aff52b3ca0d77d8a17c77855b098c15396b0/manifest.json",
+      "manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921",
+      "original_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/django__django-11019",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11019/ed577b27f526e757/runner.json",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11019/ed577b27f526e757/manifest.json",
+      "phase_a_actual_manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921",
+      "phase_a_roster_index": 9,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/run.json",
+      "phase_a_run_json_sha256": "8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11019/ed577b27f526e757/runner.json",
+      "registered_plan_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/django__django-11019/ed577b27f526e757/manifest.json",
+      "registered_plan_manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921",
+      "replication_order_index": 8,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "attempt_count": 3,
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-12171/bdc95d3d864845827b52496660af2491271ad5945b48622e812e12c6140b1f7a/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sympy__sympy-12171",
+      "input_content_sha256": "bdc95d3d864845827b52496660af2491271ad5945b48622e812e12c6140b1f7a",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/input-snapshots/sympy__sympy-12171/bdc95d3d864845827b52496660af2491271ad5945b48622e812e12c6140b1f7a/manifest.json",
+      "manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9",
+      "original_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-c-replication/sympy__sympy-12171",
+      "phase_a_actual_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-12171/b77ff58dfa043bdd/runner.json",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-12171/b77ff58dfa043bdd/manifest.json",
+      "phase_a_actual_manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9",
+      "phase_a_roster_index": 10,
+      "phase_a_run_json_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/run.json",
+      "phase_a_run_json_sha256": "3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683",
+      "provenance_kind": "actual Phase-A run.json",
+      "registered_plan_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-12171/b77ff58dfa043bdd/runner.json",
+      "registered_plan_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "registered_plan_manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-12171/b77ff58dfa043bdd/manifest.json",
+      "registered_plan_manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9",
+      "replication_order_index": 9,
+      "rotation_advanced_by": 1,
+      "status": "registered_optional_replication_not_launched"
+    }
+  ]
+}

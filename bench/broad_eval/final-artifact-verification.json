@@ -1,0 +1,9 @@
+{
+  "checked_file_count": 4201,
+  "complete": true,
+  "failure_count": 0,
+  "failures": [],
+  "manifest_path": "bench/broad_eval/final_artifact_manifest.json",
+  "manifest_sha256": "07ad444f790a102b403258159863375908230d26a95b9dde114c854fa81ccf47",
+  "verified_at_utc": "2026-10-14T14:23:49.044495+00:00"
+}

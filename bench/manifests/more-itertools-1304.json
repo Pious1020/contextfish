@@ -1,0 +1,17 @@
+{
+  "schema": "contextfish.bench.v1",
+  "evaluation_kind": "real_issue_development_smoke_native",
+  "source_issue": "https://github.com/more-itertools/more-itertools/issues/1304",
+  "tasks": [
+    {
+      "id": "more-itertools-1304",
+      "git_url": "https://github.com/more-itertools/more-itertools.git",
+      "base_commit": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "split": "development-smoke",
+      "task": "ichunked is documented as a lazy counterpart of chunked, but their chunk-size boundary behavior differs. With n=0 and a nonempty source, ichunked raises an islice ValueError instead of producing no chunks. Zero is used to disable a streaming stage, so this should emit nothing without advancing the source. The existing zero-size test covers only an empty iterable. Negative n should consistently raise ValueError with the message 'n must be at least 0', including with empty sources, as chunked does. Fix these boundary cases while preserving positive-size lazy chunk behavior and existing tests.",
+      "test_command": ["python3", "{bench_dir}/grade_more_itertools_1304.py"],
+      "test_timeout_seconds": 90,
+      "protected_test_paths": ["tests", "pyproject.toml", "setup.cfg", "tox.ini"]
+    }
+  ]
+}

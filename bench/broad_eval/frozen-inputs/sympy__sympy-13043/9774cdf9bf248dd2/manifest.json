@@ -1,0 +1,59 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "a3389a25ec84d36f5cf04a4f2562d820f131db64",
+      "base_tree": "2f08aa52e933dcdf6a9402ec3c5640078108f7b3",
+      "baseline_wrapper_result_path": "/tmp/contextfish-broad-sympy-baseline/sympy__sympy-13043/wrapper-output.json",
+      "baseline_wrapper_result_sha256": "f2ef2f576565af9ebc6c88d212ee67cd5cf50627c3d1d314454d293968117579",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-sympy-py39/bin/python for all task arms; the task wrapper runs official SymPy selectors in a grader-only checkout.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 1,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 1,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sympy-py39/bin:/Users/piousvir/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "PYTHONPATH": "/private/tmp/contextfish-broad-sympy-py39/lib/python3.9/site-packages"
+      },
+      "environment_setup_commit": "ec9e3c0436fbff934fa84e22bf07f1b3ef5bfac3",
+      "grader_metadata_sha256": "4d97268140e357cf2d5eb9f28e94eb1ffbce4affe1bf2c544f20c95c48226058",
+      "grader_test_patch_sha256": "99da78005b1c8053e0e96d68da287864ed671bad554c14ca92a2b9137dd2de15",
+      "id": "sympy__sympy-13043",
+      "protected_test_paths": [
+        "sympy/integrals/tests/test_intpoly.py",
+        "sympy/utilities/runtests.py",
+        "sympy/utilities/pytest.py",
+        "bin/test"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sympy.git",
+      "runtime_file_sha256": {
+        "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+        "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+      },
+      "source_locator": "https://github.com/sympy/sympy.git",
+      "task": "decompose() function in intpoly returns a list of arbitrary order\nThe decompose() function, with separate=True, returns `list(poly_dict.values())`, which is ordered arbitrarily.  \r\n\r\nWhat is this used for? It should be sorted somehow, or returning a set (in which case, why not just use the returned dictionary and have the caller take the values). This is causing test failures for me after some changes to the core. \r\n\r\nCC @ArifAhmed1995 @certik \n",
+      "test_command": [
+        "/tmp/contextfish-broad-sympy-py39/bin/python",
+        "{bench_dir}/broad_eval/sympy/grade_task.py",
+        "--task",
+        "sympy__sympy-13043",
+        "--timeout",
+        "300"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

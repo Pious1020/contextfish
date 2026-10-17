@@ -1,0 +1,3677 @@
+{
+  "campaign_checks": {
+    "actual_attempt_count_from_task_summary_metadata_known": 175,
+    "actual_known_count_within_ceiling": true,
+    "actual_total_exact": true,
+    "actual_total_upper_bound_if_unknown_follow_plan": 175,
+    "actual_total_upper_bound_within_ceiling": true,
+    "all_observed_worker_starts_proven_before_cutoff": true,
+    "approximate_combined_worker_concurrency": {
+      "conservative_lower_peak_across_tested_lag_caps": 4,
+      "evidence_classification": "nominal_peak_exceeds_limit_but_actual_peak_is_unresolved_by_timer_bounds",
+      "interpretation": "The nominal value is approximate. A conditional possible peak above the limit does not establish an excess; the logger delay is unbounded by the stored timestamps. Dispatcher worker configuration is reported separately.",
+      "lag_sensitivity": [
+        {
+          "assumed_max_observation_lag_seconds": 0.1,
+          "maximum_concurrency_possible_under_bound": 5,
+          "maximum_peak_at_utc": "2026-10-14T04:56:38Z",
+          "minimum_concurrency_consistent_with_bound": 4,
+          "minimum_peak_at_utc": "2026-10-14T04:53:06Z",
+          "possible_peak_within_limit": false
+        },
+        {
+          "assumed_max_observation_lag_seconds": 1.0,
+          "maximum_concurrency_possible_under_bound": 6,
+          "maximum_peak_at_utc": "2026-10-14T06:09:19Z",
+          "minimum_concurrency_consistent_with_bound": 4,
+          "minimum_peak_at_utc": "2026-10-14T04:53:06Z",
+          "possible_peak_within_limit": false
+        },
+        {
+          "assumed_max_observation_lag_seconds": 5.0,
+          "maximum_concurrency_possible_under_bound": 6,
+          "maximum_peak_at_utc": "2026-10-14T05:40:56Z",
+          "minimum_concurrency_consistent_with_bound": 4,
+          "minimum_peak_at_utc": "2026-10-14T04:53:06Z",
+          "possible_peak_within_limit": false
+        },
+        {
+          "assumed_max_observation_lag_seconds": 30.0,
+          "maximum_concurrency_possible_under_bound": 7,
+          "maximum_peak_at_utc": "2026-10-14T05:40:31Z",
+          "minimum_concurrency_consistent_with_bound": 4,
+          "minimum_peak_at_utc": "2026-10-14T04:53:06Z",
+          "possible_peak_within_limit": false
+        }
+      ],
+      "nominal_peak_at_utc": "2026-10-14T04:56:39Z",
+      "nominal_peak_using_observation_as_end": 5,
+      "nominal_peak_within_limit": false,
+      "strict_within_limit_proven_from_logs": false,
+      "unconditional_log_only_upper_bound": null,
+      "worker_limit_for_approximate_check": 4
+    },
+    "combined_launch_cutoff_classifications_at_largest_lag_scenario": {
+      "before_deadline_from_recorded_elapsed": 68
+    },
+    "cross_dispatch_overlap_at_5s_observation_lag_cap": {
+      "assumed_max_observation_lag_seconds": 5.0,
+      "method": "Task-pair intersection across distinct registered dispatch JSONL streams; definite overlap is conditional on the lag cap.",
+      "pairs_by_dispatch_log": [
+        {
+          "definite_positive_pair_count": 0,
+          "dispatch_logs": [
+            "phase-a-plan-django.dispatch.jsonl",
+            "phase-a-plan-ready03.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": null,
+          "longest_definite_overlap_seconds": 0.0,
+          "longest_nominal_overlap_pair": null,
+          "longest_nominal_overlap_seconds": 0.0,
+          "nominal_positive_pair_count": 0,
+          "task_pair_count": 10
+        },
+        {
+          "definite_positive_pair_count": 2,
+          "dispatch_logs": [
+            "phase-a-plan-django.dispatch.jsonl",
+            "phase-a-plan-sphinx.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T05:08:36Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-10914",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-8474",
+            "start_utc": "2026-10-14T05:03:27Z"
+          },
+          "longest_definite_overlap_seconds": 309.536002,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T05:08:41Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-10914",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-8474",
+            "start_utc": "2026-10-14T05:03:27Z"
+          },
+          "longest_nominal_overlap_seconds": 314.536502,
+          "nominal_positive_pair_count": 2,
+          "task_pair_count": 80
+        },
+        {
+          "definite_positive_pair_count": 18,
+          "dispatch_logs": [
+            "phase-a-plan-django.dispatch.jsonl",
+            "phase-a-plan-sympy.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T05:09:51Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-10914",
+            "right_phase": "phase-a",
+            "right_task_id": "sympy__sympy-11870",
+            "start_utc": "2026-10-14T05:03:27Z"
+          },
+          "longest_definite_overlap_seconds": 383.9435,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T05:09:56Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-10914",
+            "right_phase": "phase-a",
+            "right_task_id": "sympy__sympy-11870",
+            "start_utc": "2026-10-14T05:03:27Z"
+          },
+          "longest_nominal_overlap_seconds": 388.944,
+          "nominal_positive_pair_count": 18,
+          "task_pair_count": 100
+        },
+        {
+          "definite_positive_pair_count": 42,
+          "dispatch_logs": [
+            "phase-a-plan-django.dispatch.jsonl",
+            "phase-b-plan.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T05:26:39Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-11019",
+            "right_phase": "phase-b",
+            "right_task_id": "sympy__sympy-11897",
+            "start_utc": "2026-10-14T05:21:35Z"
+          },
+          "longest_definite_overlap_seconds": 303.813448,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T05:26:44Z",
+            "left_phase": "phase-a",
+            "left_task_id": "django__django-11019",
+            "right_phase": "phase-b",
+            "right_task_id": "sympy__sympy-11897",
+            "start_utc": "2026-10-14T05:21:35Z"
+          },
+          "longest_nominal_overlap_seconds": 308.813948,
+          "nominal_positive_pair_count": 43,
+          "task_pair_count": 290
+        },
+        {
+          "definite_positive_pair_count": 3,
+          "dispatch_logs": [
+            "phase-a-plan-ready03.dispatch.jsonl",
+            "phase-a-plan-sphinx.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T04:55:35Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sphinx-doc__sphinx-11445",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-10325",
+            "start_utc": "2026-10-14T04:53:06Z"
+          },
+          "longest_definite_overlap_seconds": 149.330095,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T04:55:40Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sphinx-doc__sphinx-11445",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-10325",
+            "start_utc": "2026-10-14T04:53:06Z"
+          },
+          "longest_nominal_overlap_seconds": 154.330595,
+          "nominal_positive_pair_count": 3,
+          "task_pair_count": 8
+        },
+        {
+          "definite_positive_pair_count": 0,
+          "dispatch_logs": [
+            "phase-a-plan-ready03.dispatch.jsonl",
+            "phase-a-plan-sympy.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": null,
+          "longest_definite_overlap_seconds": 0.0,
+          "longest_nominal_overlap_pair": null,
+          "longest_nominal_overlap_seconds": 0.0,
+          "nominal_positive_pair_count": 0,
+          "task_pair_count": 10
+        },
+        {
+          "definite_positive_pair_count": 0,
+          "dispatch_logs": [
+            "phase-a-plan-ready03.dispatch.jsonl",
+            "phase-b-plan.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": null,
+          "longest_definite_overlap_seconds": 0.0,
+          "longest_nominal_overlap_pair": null,
+          "longest_nominal_overlap_seconds": 0.0,
+          "nominal_positive_pair_count": 0,
+          "task_pair_count": 29
+        },
+        {
+          "definite_positive_pair_count": 10,
+          "dispatch_logs": [
+            "phase-a-plan-sphinx.dispatch.jsonl",
+            "phase-a-plan-sympy.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T05:08:36Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sympy__sympy-11870",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-8474",
+            "start_utc": "2026-10-14T05:01:29Z"
+          },
+          "longest_definite_overlap_seconds": 427.8825,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T05:08:41Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sympy__sympy-11870",
+            "right_phase": "phase-a",
+            "right_task_id": "sphinx-doc__sphinx-8474",
+            "start_utc": "2026-10-14T05:01:29Z"
+          },
+          "longest_nominal_overlap_seconds": 432.883,
+          "nominal_positive_pair_count": 11,
+          "task_pair_count": 80
+        },
+        {
+          "definite_positive_pair_count": 0,
+          "dispatch_logs": [
+            "phase-a-plan-sphinx.dispatch.jsonl",
+            "phase-b-plan.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": null,
+          "longest_definite_overlap_seconds": 0.0,
+          "longest_nominal_overlap_pair": null,
+          "longest_nominal_overlap_seconds": 0.0,
+          "nominal_positive_pair_count": 0,
+          "task_pair_count": 232
+        },
+        {
+          "definite_positive_pair_count": 45,
+          "dispatch_logs": [
+            "phase-a-plan-sympy.dispatch.jsonl",
+            "phase-b-plan.dispatch.jsonl"
+          ],
+          "longest_definite_overlap_pair": {
+            "end_utc": "2026-10-14T05:28:16Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sympy__sympy-12236",
+            "right_phase": "phase-b",
+            "right_task_id": "sympy__sympy-11897",
+            "start_utc": "2026-10-14T05:21:35Z"
+          },
+          "longest_definite_overlap_seconds": 401.2275,
+          "longest_nominal_overlap_pair": {
+            "end_utc": "2026-10-14T05:28:21Z",
+            "left_phase": "phase-a",
+            "left_task_id": "sympy__sympy-12236",
+            "right_phase": "phase-b",
+            "right_task_id": "sympy__sympy-11897",
+            "start_utc": "2026-10-14T05:21:35Z"
+          },
+          "longest_nominal_overlap_seconds": 406.228,
+          "nominal_positive_pair_count": 45,
+          "task_pair_count": 290
+        }
+      ]
+    },
+    "launch_cutoff_assessment_basis": "Started-process intervals reconstructed from dispatcher observed UTC and elapsed duration; reports are sensitive to elapsed rounding and unknown logging delay.",
+    "launch_cutoff_source": "Phase-C v3 frozen plan launch_deadline_utc",
+    "launch_cutoff_utc": "2026-10-14T07:20:00Z",
+    "nominal_over_limit_worker_windows": [
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-11445"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7686"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7738"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7975"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.006311,
+        "end_utc": "2026-10-14T04:56:39Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T04:56:39Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-11445"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7686"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7975"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8273"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.004602,
+        "end_utc": "2026-10-14T04:58:22Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T04:58:22Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-11445"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7975"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8273"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8282"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.004635,
+        "end_utc": "2026-10-14T04:59:47Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T04:59:47Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7975"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8273"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8282"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11400"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.01827,
+        "end_utc": "2026-10-14T05:00:18Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:00:18Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-7975"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8273"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8282"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8435"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.010446,
+        "end_utc": "2026-10-14T05:00:37Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:00:37Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8273"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8282"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8435"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sphinx-doc__sphinx-8474"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.012321,
+        "end_utc": "2026-10-14T05:01:29Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:01:29Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11870"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.006435,
+        "end_utc": "2026-10-14T05:09:56Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:09:56Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11870"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.013259,
+        "end_utc": "2026-10-14T05:10:57Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:10:57Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11400"
+          }
+        ],
+        "duration_seconds": 0.01088,
+        "end_utc": "2026-10-14T05:11:50Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:11:50Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          }
+        ],
+        "duration_seconds": 0.003928,
+        "end_utc": "2026-10-14T05:13:08Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:13:08Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11001"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          }
+        ],
+        "duration_seconds": 0.005102,
+        "end_utc": "2026-10-14T05:14:05Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:14:05Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11001"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-10924"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.009997,
+        "end_utc": "2026-10-14T05:15:46Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:15:46Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12171"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.003759,
+        "end_utc": "2026-10-14T05:18:24Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:18:24Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12171"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11001"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-10325"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11870"
+          }
+        ],
+        "duration_seconds": 0.004362,
+        "end_utc": "2026-10-14T05:18:37Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:18:37Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12236"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-11445"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11897"
+          }
+        ],
+        "duration_seconds": 0.005604,
+        "end_utc": "2026-10-14T05:25:31Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:25:31Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12236"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11897"
+          }
+        ],
+        "duration_seconds": 0.002878,
+        "end_utc": "2026-10-14T05:26:44Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:26:44Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12236"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-11897"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-12171"
+          }
+        ],
+        "duration_seconds": 0.001011,
+        "end_utc": "2026-10-14T05:28:21Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:28:21Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12236"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7686"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-12171"
+          }
+        ],
+        "duration_seconds": 0.003361,
+        "end_utc": "2026-10-14T05:30:06Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:30:06Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12236"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7686"
+          }
+        ],
+        "duration_seconds": 0.001267,
+        "end_utc": "2026-10-14T05:30:23Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:30:23Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7686"
+          }
+        ],
+        "duration_seconds": 0.004106,
+        "end_utc": "2026-10-14T05:30:55Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:30:55Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11019"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7686"
+          }
+        ],
+        "duration_seconds": 0.000879,
+        "end_utc": "2026-10-14T05:32:16Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:32:16Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11039"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7738"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-12236"
+          }
+        ],
+        "duration_seconds": 0.000311,
+        "end_utc": "2026-10-14T05:35:02Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:35:02Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sphinx-doc__sphinx-7738"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-12236"
+          }
+        ],
+        "duration_seconds": 0.001253,
+        "end_utc": "2026-10-14T05:36:51Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:36:51Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-a",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12419"
+          },
+          {
+            "phase": "phase-a",
+            "task_id": "sympy__sympy-12454"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "django__django-11049"
+          },
+          {
+            "phase": "phase-b",
+            "task_id": "sympy__sympy-12236"
+          }
+        ],
+        "duration_seconds": 0.001153,
+        "end_utc": "2026-10-14T05:37:17Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T05:37:17Z"
+      },
+      {
+        "active_phase_task_ids": [
+          {
+            "phase": "phase-c-replication-v3",
+            "task_id": "django__django-10914"
+          },
+          {
+            "phase": "phase-c-replication-v3",
+            "task_id": "django__django-11001"
+          },
+          {
+            "phase": "phase-c-replication-v3",
+            "task_id": "sphinx-doc__sphinx-11445"
+          },
+          {
+            "phase": "phase-c-replication-v3",
+            "task_id": "sympy__sympy-11870"
+          },
+          {
+            "phase": "phase-c-replication-v3",
+            "task_id": "sympy__sympy-11897"
+          }
+        ],
+        "duration_seconds": 9.6e-05,
+        "end_utc": "2026-10-14T06:09:20Z",
+        "nominal_active_worker_count": 5,
+        "start_utc": "2026-10-14T06:09:20Z"
+      }
+    ],
+    "phase_a_b_registered_worker_task_count": 29,
+    "phase_a_b_task_ids_with_finished_worker_interval": 29,
+    "phase_a_b_worker_interval_coverage_complete": true,
+    "planned_attempt_limit_check": true,
+    "registered_attempt_ceiling": 180,
+    "registered_attempt_count_from_plans": 175,
+    "tasks_with_unknown_attempt_summary": 0
+  },
+  "compaction_io_context": {
+    "archive_intervals_overlapping_nominal_task_workers": 29,
+    "io_caveat": "Compaction/archive/prune operations may overlap task-worker process intervals and contribute shared disk I/O. They are reported separately and are never counted as workers.",
+    "operations": [
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:47:21Z",
+          "2026-10-14T05:53:09Z"
+        ],
+        "archive_status": "aborted_before_verification",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:django__django-11179",
+          "phase-a:django__django-11283",
+          "phase-a:sympy__sympy-13031",
+          "phase-b:sympy__sympy-12454",
+          "phase-b:sphinx-doc__sphinx-8273",
+          "phase-b:django__django-11133",
+          "phase-b:sympy__sympy-12481",
+          "phase-b:sphinx-doc__sphinx-8282",
+          "phase-b:django__django-11179",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:53:09Z",
+        "prune_interval_utc": null,
+        "prune_status": "not_run_archive_unverified",
+        "prune_worker_interval_overlap_ids_nominal": [],
+        "started_at_utc": "2026-10-14T05:47:21Z",
+        "worker_interval_overlap_count_nominal": 10,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:django__django-11179",
+          "phase-a:django__django-11283",
+          "phase-a:sympy__sympy-13031",
+          "phase-b:sympy__sympy-12454",
+          "phase-b:sphinx-doc__sphinx-8273",
+          "phase-b:django__django-11133",
+          "phase-b:sympy__sympy-12481",
+          "phase-b:sphinx-doc__sphinx-8282",
+          "phase-b:django__django-11179",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:55:09Z",
+          "2026-10-14T05:55:16Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:55:20Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:55:16Z",
+          "2026-10-14T05:55:20Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:55:09Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:55:20Z",
+          "2026-10-14T05:55:28Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:55:31Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:55:28Z",
+          "2026-10-14T05:55:31Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:55:20Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:55:31Z",
+          "2026-10-14T05:55:39Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:55:42Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:55:39Z",
+          "2026-10-14T05:55:42Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:55:31Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:55:42Z",
+          "2026-10-14T05:55:50Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:55:54Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:55:50Z",
+          "2026-10-14T05:55:54Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:55:42Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:55:54Z",
+          "2026-10-14T05:56:02Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:05Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:02Z",
+          "2026-10-14T05:56:05Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:55:54Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:05Z",
+          "2026-10-14T05:56:12Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:15Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:12Z",
+          "2026-10-14T05:56:15Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:56:05Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:15Z",
+          "2026-10-14T05:56:21Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:25Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:21Z",
+          "2026-10-14T05:56:25Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:56:15Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:25Z",
+          "2026-10-14T05:56:36Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:39Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:36Z",
+          "2026-10-14T05:56:39Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:56:25Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:39Z",
+          "2026-10-14T05:56:45Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:48Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:45Z",
+          "2026-10-14T05:56:48Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:56:39Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:48Z",
+          "2026-10-14T05:56:54Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "arm_label": "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+        "finished_at_utc": "2026-10-14T05:56:57Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:56:54Z",
+          "2026-10-14T05:56:57Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ],
+        "started_at_utc": "2026-10-14T05:56:48Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:56:57Z",
+          "2026-10-14T05:57:01Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:02Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:01Z",
+          "2026-10-14T05:57:02Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ],
+        "started_at_utc": "2026-10-14T05:56:57Z",
+        "worker_interval_overlap_count_nominal": 4,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sphinx-doc__sphinx-8435",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:02Z",
+          "2026-10-14T05:57:06Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:08Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:06Z",
+          "2026-10-14T05:57:08Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ],
+        "started_at_utc": "2026-10-14T05:57:02Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:08Z",
+          "2026-10-14T05:57:11Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:12Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:11Z",
+          "2026-10-14T05:57:12Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:08Z",
+        "worker_interval_overlap_count_nominal": 4,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:sympy__sympy-13031",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:12Z",
+          "2026-10-14T05:57:16Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:17Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:16Z",
+          "2026-10-14T05:57:17Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:12Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:17Z",
+          "2026-10-14T05:57:20Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:22Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:20Z",
+          "2026-10-14T05:57:22Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:17Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:22Z",
+          "2026-10-14T05:57:25Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:27Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:25Z",
+          "2026-10-14T05:57:27Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:22Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:27Z",
+          "2026-10-14T05:57:30Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:32Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:30Z",
+          "2026-10-14T05:57:32Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:27Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:32Z",
+          "2026-10-14T05:57:35Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:37Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:35Z",
+          "2026-10-14T05:57:37Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:32Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:37Z",
+          "2026-10-14T05:57:40Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:41Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:40Z",
+          "2026-10-14T05:57:41Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:37Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:41Z",
+          "2026-10-14T05:57:45Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:46Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:45Z",
+          "2026-10-14T05:57:46Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:41Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:46Z",
+          "2026-10-14T05:57:50Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:51Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:50Z",
+          "2026-10-14T05:57:51Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:46Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:51Z",
+          "2026-10-14T05:57:55Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:57:56Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:55Z",
+          "2026-10-14T05:57:56Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:51Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:57:56Z",
+          "2026-10-14T05:57:59Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:00Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:57:59Z",
+          "2026-10-14T05:58:00Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:57:56Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:58:00Z",
+          "2026-10-14T05:58:03Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:05Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:58:03Z",
+          "2026-10-14T05:58:05Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:58:00Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:58:05Z",
+          "2026-10-14T05:58:11Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:13Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:58:11Z",
+          "2026-10-14T05:58:13Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:58:05Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:58:13Z",
+          "2026-10-14T05:58:17Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:21Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:58:17Z",
+          "2026-10-14T05:58:21Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:58:13Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:58:21Z",
+          "2026-10-14T05:58:25Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:26Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:58:25Z",
+          "2026-10-14T05:58:26Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:58:21Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      },
+      {
+        "archive_interval_utc": [
+          "2026-10-14T05:58:26Z",
+          "2026-10-14T05:58:29Z"
+        ],
+        "archive_status": "archived_and_verified",
+        "archive_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "arm_label": "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary",
+        "finished_at_utc": "2026-10-14T05:58:30Z",
+        "prune_interval_utc": [
+          "2026-10-14T05:58:29Z",
+          "2026-10-14T05:58:30Z"
+        ],
+        "prune_status": "pruned_after_archive_verification",
+        "prune_worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ],
+        "started_at_utc": "2026-10-14T05:58:26Z",
+        "worker_interval_overlap_count_nominal": 3,
+        "worker_interval_overlap_ids_nominal": [
+          "phase-a:sympy__sympy-13043",
+          "phase-b:django__django-11283",
+          "phase-b:sympy__sympy-13043"
+        ]
+      }
+    ],
+    "operations_are_worker_counted": false,
+    "operations_count": 29,
+    "operations_overlapping_nominal_task_worker_intervals": 29,
+    "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/compaction-operations.json",
+    "prune_intervals_overlapping_nominal_task_workers": 28,
+    "sha256": "42e78f6d1d26cb87646098a28647679e1e7fc8cb147f5eafd028089f31ce4625",
+    "status": "available",
+    "top_level_finished_at_utc": "2026-10-14T05:58:30.949440+00:00",
+    "top_level_started_at_utc": "2026-10-14T05:47:21.386185+00:00"
+  },
+  "evidence_sha256": {
+    "bench/broad_eval/compaction-operations.json": {
+      "path": "bench/broad_eval/compaction-operations.json",
+      "sha256": "42e78f6d1d26cb87646098a28647679e1e7fc8cb147f5eafd028089f31ce4625"
+    },
+    "bench/broad_eval/dispatch_experimental.py": {
+      "path": "bench/broad_eval/dispatch_experimental.py",
+      "sha256": "2f9b1be236b2d2dd966ae32ebc2b92599e4a6cb4e1e484b8e7ebea7792c0b002"
+    },
+    "bench/broad_eval/phase-a-plan-django.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-a-plan-django.dispatch.jsonl",
+      "sha256": "19336921db5e0f4cf668284eeb1af9216ced895514927b1d3c4e17ad06d60dd9"
+    },
+    "bench/broad_eval/phase-a-plan-django.json": {
+      "path": "bench/broad_eval/phase-a-plan-django.json",
+      "sha256": "fe0cb62d340ad5191d89345be2c344fb31f245ebd78e0273e3ee0c4dba0dbd12"
+    },
+    "bench/broad_eval/phase-a-plan-ready03.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-a-plan-ready03.dispatch.jsonl",
+      "sha256": "482e18d5388dd1fb5a4750a0d52c5ba9f3c317b5f904f6a5179141074cc42354"
+    },
+    "bench/broad_eval/phase-a-plan-ready03.json": {
+      "path": "bench/broad_eval/phase-a-plan-ready03.json",
+      "sha256": "6710644be61bb46399d9eefc097df19b460a0c743b762b2198b0a7b750a83955"
+    },
+    "bench/broad_eval/phase-a-plan-sphinx.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-a-plan-sphinx.dispatch.jsonl",
+      "sha256": "1d685cc1545be159c4ad953eea4a83e6b48d115e26de5c72dcc38e7d48244d45"
+    },
+    "bench/broad_eval/phase-a-plan-sphinx.json": {
+      "path": "bench/broad_eval/phase-a-plan-sphinx.json",
+      "sha256": "c4bce2588489465bd152352376342d73e83d53569440766cbb8ed5b01245e535"
+    },
+    "bench/broad_eval/phase-a-plan-sympy.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-a-plan-sympy.dispatch.jsonl",
+      "sha256": "1d98725b3f83cc28a7afbc9f6dcb5d7422a4194de077dab5c9e3b168c7398f35"
+    },
+    "bench/broad_eval/phase-a-plan-sympy.json": {
+      "path": "bench/broad_eval/phase-a-plan-sympy.json",
+      "sha256": "628b96b67e6b2849d185a4dc2935aab2e495c03a247eea7a288da1ed16192311"
+    },
+    "bench/broad_eval/phase-a-plan.json": {
+      "path": "bench/broad_eval/phase-a-plan.json",
+      "sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a"
+    },
+    "bench/broad_eval/phase-b-plan.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-b-plan.dispatch.jsonl",
+      "sha256": "dab1a76b91666b630bbc3e995f0e56a23da7f5e14213f029fee45e5b0fd7108a"
+    },
+    "bench/broad_eval/phase-b-plan.json": {
+      "path": "bench/broad_eval/phase-b-plan.json",
+      "sha256": "b1b144b47cfdde0f969fd47b67bec4ec011778fcda76db39c57d7fe86035254d"
+    },
+    "bench/broad_eval/phase-c-replication-v3/replication-plan.dispatch.jsonl": {
+      "path": "bench/broad_eval/phase-c-replication-v3/replication-plan.dispatch.jsonl",
+      "sha256": "56037511c649fe503ab529c53a3da4fc99f6bac902bfe061bdb20e79067913a2"
+    },
+    "bench/broad_eval/phase-c-replication-v3/replication-plan.json": {
+      "path": "bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+      "sha256": "4ce30f364c8b02386b93edc70115893668620b32835cebcb6762400bcfa6c3e3"
+    },
+    "bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py": {
+      "path": "bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py",
+      "sha256": "4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0"
+    },
+    "bench/broad_eval/run_campaign.py": {
+      "path": "bench/broad_eval/run_campaign.py",
+      "sha256": "daad921ade42ad842608058be2b16d2fdcfe5172fb00e19778a3a640aa86b4a2"
+    },
+    "runs/broad-eval/phase-a/django__django-10914/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-10914/summary.json",
+      "sha256": "8025f910b9e54d555c63671d1caa9232c864b58e96d2fc54ac08b5c26f9f501b"
+    },
+    "runs/broad-eval/phase-a/django__django-10924/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-10924/summary.json",
+      "sha256": "dd52870177aac09d655454d068233e35f0174a08eedf4b856b4aba46e540a9d2"
+    },
+    "runs/broad-eval/phase-a/django__django-11001/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11001/summary.json",
+      "sha256": "e2d3836fea1874888dbaebc56b2ce94ec58c37325f1bbac10fe3aff7375884ef"
+    },
+    "runs/broad-eval/phase-a/django__django-11019/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11019/summary.json",
+      "sha256": "7411f712882326216aa1eba19ade86aa221aae5daf8f3376612ba64e848dca02"
+    },
+    "runs/broad-eval/phase-a/django__django-11039/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11039/summary.json",
+      "sha256": "033695f82f66177d3141d2b6560b10d2b931ebdaaf8ae268115394eb3d10b619"
+    },
+    "runs/broad-eval/phase-a/django__django-11049/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11049/summary.json",
+      "sha256": "4312a4604efc80c57c1bac4454288d084429ab8d501ee4dc2c523a9653c4314b"
+    },
+    "runs/broad-eval/phase-a/django__django-11099/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11099/summary.json",
+      "sha256": "a26fde5de4979537bbc8211e5b9aacef27937ca2bf52fb0d1c588f257cdee9c6"
+    },
+    "runs/broad-eval/phase-a/django__django-11133/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11133/summary.json",
+      "sha256": "16e27d372c0130b7bcd6556077271d5457b54971c6e17f6afdf21ccee541a3a0"
+    },
+    "runs/broad-eval/phase-a/django__django-11179/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11179/summary.json",
+      "sha256": "0d9f8dfd6c5dc2f33792c89948c825561c8e0c27c59967f89203bc491ca0ac10"
+    },
+    "runs/broad-eval/phase-a/django__django-11283/summary.json": {
+      "path": "runs/broad-eval/phase-a/django__django-11283/summary.json",
+      "sha256": "c201442a1fd336b2fb827806cfabc8b65093b40e61f365a462da3b1a2eee6326"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/summary.json",
+      "sha256": "85ce41d711950d262f3e6ddd3fd29a4a0715c870d41595145a0b8c0e8ad159a4"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/summary.json",
+      "sha256": "4127acb8226364ccab8a485a4d2b41c230f050191efca01b418ec5e3444ce5fe"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/summary.json",
+      "sha256": "c207d984d1be5eba1879d81c1144d1809f77ba52659ed76770043b307bc4fa30"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/summary.json",
+      "sha256": "c40252c88816fce44c96a143cab111b4a3dd0b74e238e18cb3b8750587020805"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/summary.json",
+      "sha256": "346e228039040ae5ede55f717961d01b161c0acefb06ab38906e4bf03be8c15b"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/summary.json",
+      "sha256": "c9f737ad52a4b60e9ad5b0f484273ac29ddb356faab48e740993266f5b7ecfc0"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/summary.json",
+      "sha256": "afc40d49edc028f3c15bf556ac44ca3c01a7a3a45078f4cd5900b583c38e0622"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/summary.json",
+      "sha256": "0d84f955af1374e733fb620eed0441c9351b32fdef34f6faa3f935d782521a90"
+    },
+    "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/summary.json": {
+      "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/summary.json",
+      "sha256": "c0f18e3b87cbee4b17f141613d0862b99d5b0f120eaa76ab20f3b4d5102195e3"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-11400/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-11400/summary.json",
+      "sha256": "74abd1f450a8e335ee445036ba786e23e66ff3022fce80f12d29a873638a696b"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-11870/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-11870/summary.json",
+      "sha256": "87ce5fda98b114e1a2bc46d78ff436c525ad8706c498f3e5ad759a0d92c87dbe"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-11897/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-11897/summary.json",
+      "sha256": "37d543d55fdec01b78282cf89593efddb0850c016a6101ba033d7d4c4a842d0d"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-12171/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-12171/summary.json",
+      "sha256": "e87b3c5d61c3cd3750a6fa0a83751beabc84b8294c6dc81654af087ec854524e"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-12236/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-12236/summary.json",
+      "sha256": "a6fe266ec0e0ffe1b858d80ad9c7be475b77ca47e6882786331e9a2e2e6c18b2"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-12419/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-12419/summary.json",
+      "sha256": "eec74b68c723ba768d7251f2fa62c08767e1c6b5d15cd6547ec6783f85531e30"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-12454/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-12454/summary.json",
+      "sha256": "d31bce385e12eb67cf3a6428c4a883c6d6a9982a237d88fa3355ea497a980d42"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-12481/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-12481/summary.json",
+      "sha256": "54ad27215755c262c8ee26e24d50906de98b1ec2d7b66765c8bb3fd50240cc5a"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-13031/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-13031/summary.json",
+      "sha256": "0464cb25516b645a29f7e42768ad3f99f677e7fef8a764d915b8a489fa017ab4"
+    },
+    "runs/broad-eval/phase-a/sympy__sympy-13043/summary.json": {
+      "path": "runs/broad-eval/phase-a/sympy__sympy-13043/summary.json",
+      "sha256": "d8d6aa19d68ff0f2661c78d6f4278acd12c420d2a8095a8464d1b30dea5a1e79"
+    },
+    "runs/broad-eval/phase-b/django__django-10914/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-10914/summary.json",
+      "sha256": "3a3ff0b82374d61909d3e121c2f3a6922388e5a9581da11a297c71e526e79f52"
+    },
+    "runs/broad-eval/phase-b/django__django-10924/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-10924/summary.json",
+      "sha256": "d6fa32c0d30097d244b382d02f408bdd24dbeda99cb2eae841b76c182f0d7160"
+    },
+    "runs/broad-eval/phase-b/django__django-11001/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11001/summary.json",
+      "sha256": "2d3bebc820eb76e1c95954c77db99ea403f3f33489b9b5285536e62676b0648e"
+    },
+    "runs/broad-eval/phase-b/django__django-11019/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11019/summary.json",
+      "sha256": "3682379b2a52fa53e7ff3421f30a5b2aa820cd1145412e901ccef5ac96cf6842"
+    },
+    "runs/broad-eval/phase-b/django__django-11039/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11039/summary.json",
+      "sha256": "08f73771b79a585e556fd7cd76860ad29585ce8ff2ada79d8b9a139482d3a2cc"
+    },
+    "runs/broad-eval/phase-b/django__django-11049/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11049/summary.json",
+      "sha256": "fb6659c0e58015ca725469eb6cf3c0699b31cefe0a5512e48a06d7b828103993"
+    },
+    "runs/broad-eval/phase-b/django__django-11099/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11099/summary.json",
+      "sha256": "6ed27ecdf380d7a09c25be9706e61ad65b3e55194a4ccb4dfb64ce145b44a7a7"
+    },
+    "runs/broad-eval/phase-b/django__django-11133/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11133/summary.json",
+      "sha256": "064239fb23e15bc1fcfdcb8d24a676622083dc807d7ee20062d2eec6534706b6"
+    },
+    "runs/broad-eval/phase-b/django__django-11179/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11179/summary.json",
+      "sha256": "715aaf599fbd1b5a0949ba1dd2e090d3b8cc5eac143c0ca7e58e918970532c9c"
+    },
+    "runs/broad-eval/phase-b/django__django-11283/summary.json": {
+      "path": "runs/broad-eval/phase-b/django__django-11283/summary.json",
+      "sha256": "5d2f72a5217f8bf95adc76db7032722e687fb9c1d9c5404cdfe6179290ffa42d"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/summary.json",
+      "sha256": "0db6b4f1df2e18485abb1930328a808a16e9e3d27d2978de3f1cb3e154862e4f"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-11445/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-11445/summary.json",
+      "sha256": "de5a90efb7d9be6a582d8abac24f2b6cada34317cfd074e2170a5ae8364b767c"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-7686/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7686/summary.json",
+      "sha256": "fcf3c61cc662ad8735695ada1f88130b6d689eaa92afaab99369510e0f853e72"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-7738/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7738/summary.json",
+      "sha256": "4543601fc7ed10b1413cdc9fce8e5e767a3f023a00e2e9ef6b88d91bbc47c846"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-7975/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7975/summary.json",
+      "sha256": "3433e4f6175385d97cc36881dc58fae9f7dcfbf1008cb76151e59cca8b544ac9"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-8273/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8273/summary.json",
+      "sha256": "d551a195fab7dc4eadadfcadc3cae895f5f202b5b8c8ca113907fb17ec04578c"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-8282/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8282/summary.json",
+      "sha256": "12731b0f680ccf63814837d5ad76c8649230e8119def5b5ebe7a152e7e73c034"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-8435/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8435/summary.json",
+      "sha256": "1e9045b0ecf7999010cba97a28ea922c1e18135333ccc4b27b2b0d52e7da54cd"
+    },
+    "runs/broad-eval/phase-b/sphinx-doc__sphinx-8474/summary.json": {
+      "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8474/summary.json",
+      "sha256": "c484d45fa60f435658ff3681b49b0e342aae3d918649f59ebdae088d8371ba32"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-11400/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-11400/summary.json",
+      "sha256": "9a8cf3c45710629ef5c7f50779ec43c425e31bd073b9bed0e6e6a5beaad25318"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-11870/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-11870/summary.json",
+      "sha256": "a0be0c75b5d49060ab05e0ef75c0eca6ad4d1743159b1be839940883cde73511"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-11897/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-11897/summary.json",
+      "sha256": "dec585f7c6fe95363836af21f5a4b824fe977aa0724f9d3b71aa5010b1894fef"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-12171/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-12171/summary.json",
+      "sha256": "53b251d55cc27e26541dd7217556f3eee37f8648f37b27258e987d0d61c1d53a"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-12236/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-12236/summary.json",
+      "sha256": "1fa823e1a27ea81fe9a0533dde5570e074623fc5d73bc03af273da99671f3878"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-12419/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-12419/summary.json",
+      "sha256": "7dcbcfa3b3c4582a0c81b04e0c0b960dbd7bfe1684e96510ff360945f6d9c0cd"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-12454/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-12454/summary.json",
+      "sha256": "b50b912fe9015f681e44b45befd115d0816483a4b37e47c4f2345554c342262a"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-12481/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-12481/summary.json",
+      "sha256": "df67e21e47a9a8f0bd18f950374bdb22f18eccd1c27020f054739e93e1c08c53"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-13031/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-13031/summary.json",
+      "sha256": "c571309e0e8a986c470ee5876a9bab4becbf5fe23bc6a91a58da6359e9d0210d"
+    },
+    "runs/broad-eval/phase-b/sympy__sympy-13043/summary.json": {
+      "path": "runs/broad-eval/phase-b/sympy__sympy-13043/summary.json",
+      "sha256": "19b677411ef9fb885a3e8162e16db1c699c591f8a2369bc2989d7af60900adad"
+    },
+    "runs/broad-eval/phase-c-replication/django__django-10914/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/django__django-10914/summary.json",
+      "sha256": "ef0ffede187ccf743f953d95c1e8e17cd700f8f4b8e062e6b95dd878a45eacb2"
+    },
+    "runs/broad-eval/phase-c-replication/django__django-10924/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/django__django-10924/summary.json",
+      "sha256": "4e3e2a00fb6c26c3e7fbaeb9fb5225ab628590524d20e24861294a6538f008f2"
+    },
+    "runs/broad-eval/phase-c-replication/django__django-11001/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/django__django-11001/summary.json",
+      "sha256": "bde35ad510e82795bf866686d8271a4964aa0f1d8b41b630100411e980a92eca"
+    },
+    "runs/broad-eval/phase-c-replication/django__django-11019/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/django__django-11019/summary.json",
+      "sha256": "33b3531cccf52e0599ff9052a7925615f4dd9bb5074fb8e303133664751fad31"
+    },
+    "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-10325/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-10325/summary.json",
+      "sha256": "6b303a60f3f57586a261029d149298dc1582477763dd6515444a84938869db3d"
+    },
+    "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-11445/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-11445/summary.json",
+      "sha256": "55d14f0e78b7d07c96a9fa070bb40b44055e3b878b0fb63468498232e4f03c98"
+    },
+    "runs/broad-eval/phase-c-replication/sympy__sympy-11400/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11400/summary.json",
+      "sha256": "2e024050dce44792bfc611aa11e1c8bdca3eec51f98ebe6b6b5730614aa9cf10"
+    },
+    "runs/broad-eval/phase-c-replication/sympy__sympy-11870/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11870/summary.json",
+      "sha256": "6f1ede624ef80a903f21edf48da26e0b5fa77d0098356167e6c55fe00d6ef600"
+    },
+    "runs/broad-eval/phase-c-replication/sympy__sympy-11897/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11897/summary.json",
+      "sha256": "a905058f422fdf6a9937210411569cc7d51768853923cec6a2a18e67da751385"
+    },
+    "runs/broad-eval/phase-c-replication/sympy__sympy-12171/summary.json": {
+      "path": "runs/broad-eval/phase-c-replication/sympy__sympy-12171/summary.json",
+      "sha256": "6162608336ed4297fec661b4899f6134f66770919c05a0c9df8f55cd7fb556cd"
+    }
+  },
+  "generated_at_utc": "2026-10-14T14:11:39Z",
+  "issues": [],
+  "phase_c_after_a_b_order_by_lag_scenario": {
+    "0.1": {
+      "assumed_max_observation_lag_seconds": 0.1,
+      "comparison_note": "A/B actual finishes precede their post-future observation timestamps; C starts are reconstructed from rounded monotonic elapsed plus its post-future observation timestamp.",
+      "earliest_phase_c_start_if_lag_cap_holds_utc": "2026-10-14T06:05:37Z",
+      "latest_earliest_phase_c_start_from_recorded_elapsed_utc": "2026-10-14T06:05:38Z",
+      "latest_phase_a_b_earliest_finish_utc": "2026-10-14T06:05:16Z",
+      "latest_phase_a_b_observed_finish_utc": "2026-10-14T06:05:16Z",
+      "status": "proven_after_all_phase_a_b_observed_finishes_under_lag_cap"
+    },
+    "1.0": {
+      "assumed_max_observation_lag_seconds": 1.0,
+      "comparison_note": "A/B actual finishes precede their post-future observation timestamps; C starts are reconstructed from rounded monotonic elapsed plus its post-future observation timestamp.",
+      "earliest_phase_c_start_if_lag_cap_holds_utc": "2026-10-14T06:05:37Z",
+      "latest_earliest_phase_c_start_from_recorded_elapsed_utc": "2026-10-14T06:05:38Z",
+      "latest_phase_a_b_earliest_finish_utc": "2026-10-14T06:05:15Z",
+      "latest_phase_a_b_observed_finish_utc": "2026-10-14T06:05:16Z",
+      "status": "proven_after_all_phase_a_b_observed_finishes_under_lag_cap"
+    },
+    "30.0": {
+      "assumed_max_observation_lag_seconds": 30.0,
+      "comparison_note": "A/B actual finishes precede their post-future observation timestamps; C starts are reconstructed from rounded monotonic elapsed plus its post-future observation timestamp.",
+      "earliest_phase_c_start_if_lag_cap_holds_utc": "2026-10-14T06:05:08Z",
+      "latest_earliest_phase_c_start_from_recorded_elapsed_utc": "2026-10-14T06:05:38Z",
+      "latest_phase_a_b_earliest_finish_utc": "2026-10-14T06:04:46Z",
+      "latest_phase_a_b_observed_finish_utc": "2026-10-14T06:05:16Z",
+      "status": "ordering_indeterminate_from_available_timer_bounds"
+    },
+    "5.0": {
+      "assumed_max_observation_lag_seconds": 5.0,
+      "comparison_note": "A/B actual finishes precede their post-future observation timestamps; C starts are reconstructed from rounded monotonic elapsed plus its post-future observation timestamp.",
+      "earliest_phase_c_start_if_lag_cap_holds_utc": "2026-10-14T06:05:33Z",
+      "latest_earliest_phase_c_start_from_recorded_elapsed_utc": "2026-10-14T06:05:38Z",
+      "latest_phase_a_b_earliest_finish_utc": "2026-10-14T06:05:11Z",
+      "latest_phase_a_b_observed_finish_utc": "2026-10-14T06:05:16Z",
+      "status": "proven_after_all_phase_a_b_observed_finishes_under_lag_cap"
+    }
+  },
+  "phases": {
+    "phase-a": {
+      "attempts": {
+        "attempts_above_registered_per_task": [],
+        "known_attempts_from_task_summary_metadata": 87,
+        "registered_attempts": 87,
+        "registered_task_count": 29,
+        "registered_upper_bound_if_unknown_tasks_follow_plan": 87,
+        "summary_status_not_complete": [],
+        "task_summaries": [
+          {
+            "id": "django__django-10914",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-10914/summary.json",
+            "registered_attempts": 3,
+            "sha256": "8025f910b9e54d555c63671d1caa9232c864b58e96d2fc54ac08b5c26f9f501b",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-10924",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-10924/summary.json",
+            "registered_attempts": 3,
+            "sha256": "dd52870177aac09d655454d068233e35f0174a08eedf4b856b4aba46e540a9d2",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11001",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11001/summary.json",
+            "registered_attempts": 3,
+            "sha256": "e2d3836fea1874888dbaebc56b2ce94ec58c37325f1bbac10fe3aff7375884ef",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11019",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11019/summary.json",
+            "registered_attempts": 3,
+            "sha256": "7411f712882326216aa1eba19ade86aa221aae5daf8f3376612ba64e848dca02",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11039",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11039/summary.json",
+            "registered_attempts": 3,
+            "sha256": "033695f82f66177d3141d2b6560b10d2b931ebdaaf8ae268115394eb3d10b619",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11049",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11049/summary.json",
+            "registered_attempts": 3,
+            "sha256": "4312a4604efc80c57c1bac4454288d084429ab8d501ee4dc2c523a9653c4314b",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11099",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11099/summary.json",
+            "registered_attempts": 3,
+            "sha256": "a26fde5de4979537bbc8211e5b9aacef27937ca2bf52fb0d1c588f257cdee9c6",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11133",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11133/summary.json",
+            "registered_attempts": 3,
+            "sha256": "16e27d372c0130b7bcd6556077271d5457b54971c6e17f6afdf21ccee541a3a0",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11179",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11179/summary.json",
+            "registered_attempts": 3,
+            "sha256": "0d9f8dfd6c5dc2f33792c89948c825561c8e0c27c59967f89203bc491ca0ac10",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11283",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/django__django-11283/summary.json",
+            "registered_attempts": 3,
+            "sha256": "c201442a1fd336b2fb827806cfabc8b65093b40e61f365a462da3b1a2eee6326",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-10325",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/summary.json",
+            "registered_attempts": 3,
+            "sha256": "85ce41d711950d262f3e6ddd3fd29a4a0715c870d41595145a0b8c0e8ad159a4",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-11445",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/summary.json",
+            "registered_attempts": 3,
+            "sha256": "4127acb8226364ccab8a485a4d2b41c230f050191efca01b418ec5e3444ce5fe",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7686",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/summary.json",
+            "registered_attempts": 3,
+            "sha256": "c207d984d1be5eba1879d81c1144d1809f77ba52659ed76770043b307bc4fa30",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7738",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/summary.json",
+            "registered_attempts": 3,
+            "sha256": "c40252c88816fce44c96a143cab111b4a3dd0b74e238e18cb3b8750587020805",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7975",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/summary.json",
+            "registered_attempts": 3,
+            "sha256": "346e228039040ae5ede55f717961d01b161c0acefb06ab38906e4bf03be8c15b",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8273",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/summary.json",
+            "registered_attempts": 3,
+            "sha256": "c9f737ad52a4b60e9ad5b0f484273ac29ddb356faab48e740993266f5b7ecfc0",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8282",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/summary.json",
+            "registered_attempts": 3,
+            "sha256": "afc40d49edc028f3c15bf556ac44ca3c01a7a3a45078f4cd5900b583c38e0622",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8435",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/summary.json",
+            "registered_attempts": 3,
+            "sha256": "0d84f955af1374e733fb620eed0441c9351b32fdef34f6faa3f935d782521a90",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8474",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/summary.json",
+            "registered_attempts": 3,
+            "sha256": "c0f18e3b87cbee4b17f141613d0862b99d5b0f120eaa76ab20f3b4d5102195e3",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11400",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-11400/summary.json",
+            "registered_attempts": 3,
+            "sha256": "74abd1f450a8e335ee445036ba786e23e66ff3022fce80f12d29a873638a696b",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11870",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-11870/summary.json",
+            "registered_attempts": 3,
+            "sha256": "87ce5fda98b114e1a2bc46d78ff436c525ad8706c498f3e5ad759a0d92c87dbe",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11897",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-11897/summary.json",
+            "registered_attempts": 3,
+            "sha256": "37d543d55fdec01b78282cf89593efddb0850c016a6101ba033d7d4c4a842d0d",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12171",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-12171/summary.json",
+            "registered_attempts": 3,
+            "sha256": "e87b3c5d61c3cd3750a6fa0a83751beabc84b8294c6dc81654af087ec854524e",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12236",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-12236/summary.json",
+            "registered_attempts": 3,
+            "sha256": "a6fe266ec0e0ffe1b858d80ad9c7be475b77ca47e6882786331e9a2e2e6c18b2",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12419",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-12419/summary.json",
+            "registered_attempts": 3,
+            "sha256": "eec74b68c723ba768d7251f2fa62c08767e1c6b5d15cd6547ec6783f85531e30",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12454",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-12454/summary.json",
+            "registered_attempts": 3,
+            "sha256": "d31bce385e12eb67cf3a6428c4a883c6d6a9982a237d88fa3355ea497a980d42",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12481",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-12481/summary.json",
+            "registered_attempts": 3,
+            "sha256": "54ad27215755c262c8ee26e24d50906de98b1ec2d7b66765c8bb3fd50240cc5a",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-13031",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-13031/summary.json",
+            "registered_attempts": 3,
+            "sha256": "0464cb25516b645a29f7e42768ad3f99f677e7fef8a764d915b8a489fa017ab4",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-13043",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-a/sympy__sympy-13043/summary.json",
+            "registered_attempts": 3,
+            "sha256": "d8d6aa19d68ff0f2661c78d6f4278acd12c420d2a8095a8464d1b30dea5a1e79",
+            "status": "complete"
+          }
+        ],
+        "unattempted_registered_headroom_for_incomplete_summaries": 0,
+        "unknown_task_summaries": []
+      },
+      "concurrency": {
+        "lag_sensitivity": [
+          {
+            "assumed_max_observation_lag_seconds": 0.1,
+            "maximum_concurrency_possible_under_bound": 5,
+            "maximum_peak_at_utc": "2026-10-14T04:56:38Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T04:53:06Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 1.0,
+            "maximum_concurrency_possible_under_bound": 5,
+            "maximum_peak_at_utc": "2026-10-14T04:56:38Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T04:53:06Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 5.0,
+            "maximum_concurrency_possible_under_bound": 5,
+            "maximum_peak_at_utc": "2026-10-14T04:56:34Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T04:53:06Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 30.0,
+            "maximum_concurrency_possible_under_bound": 6,
+            "maximum_peak_at_utc": "2026-10-14T05:00:07Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T04:53:06Z"
+          }
+        ],
+        "nominal_peak_at_utc": "2026-10-14T04:56:39Z",
+        "nominal_peak_using_observation_as_end": 5,
+        "unconditional_bound_note": "The dispatcher records UTC after a task future completes but does not measure a strict upper bound on that logging delay; finite-lag upper bounds are conditional sensitivity scenarios.",
+        "unconditional_log_only_upper_bound": null
+      },
+      "deadline": {
+        "assumed_max_observation_lag_seconds": 30.0,
+        "deadline_utc": "2026-10-14T07:20:00Z",
+        "dispatch_start_classification_counts": {
+          "before_deadline_from_recorded_elapsed": 29
+        },
+        "rows": [
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:02:57Z",
+            "id": "django__django-10914",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:03:27Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:09:26Z",
+            "id": "django__django-10924",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:09:56Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:13:35Z",
+            "id": "django__django-11001",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:14:05Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:17:24Z",
+            "id": "django__django-11019",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:17:54Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:26:14Z",
+            "id": "django__django-11039",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:26:44Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:30:25Z",
+            "id": "django__django-11049",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:30:55Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:37:12Z",
+            "id": "django__django-11099",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:37:42Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:40:28Z",
+            "id": "django__django-11133",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:40:58Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:44:47Z",
+            "id": "django__django-11179",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:45:17Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:48:22Z",
+            "id": "django__django-11283",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:48:52Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:56:05Z",
+            "id": "sympy__sympy-11400",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:56:35Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:59:48Z",
+            "id": "sympy__sympy-11870",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:00:18Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:10:27Z",
+            "id": "sympy__sympy-11897",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:10:57Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:17:54Z",
+            "id": "sympy__sympy-12171",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:18:24Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:20:55Z",
+            "id": "sympy__sympy-12236",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:21:25Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:29:53Z",
+            "id": "sympy__sympy-12419",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:30:23Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:36:47Z",
+            "id": "sympy__sympy-12454",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:37:17Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:39:24Z",
+            "id": "sympy__sympy-12481",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:39:54Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:44:25Z",
+            "id": "sympy__sympy-13031",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:44:55Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:52:56Z",
+            "id": "sympy__sympy-13043",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:53:26Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:52:36Z",
+            "id": "sphinx-doc__sphinx-7738",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:53:06Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:52:36Z",
+            "id": "sphinx-doc__sphinx-7686",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:53:06Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:52:36Z",
+            "id": "sphinx-doc__sphinx-11445",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:53:06Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:56:09Z",
+            "id": "sphinx-doc__sphinx-7975",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:56:39Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:57:52Z",
+            "id": "sphinx-doc__sphinx-8273",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:58:22Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:59:17Z",
+            "id": "sphinx-doc__sphinx-8282",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:59:47Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:00:07Z",
+            "id": "sphinx-doc__sphinx-8435",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:00:37Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:00:59Z",
+            "id": "sphinx-doc__sphinx-8474",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:01:29Z",
+            "phase": "phase-a"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T04:50:26Z",
+            "id": "sphinx-doc__sphinx-10325",
+            "latest_start_from_recorded_elapsed": "2026-10-14T04:50:56Z",
+            "phase": "phase-a"
+          }
+        ]
+      },
+      "dispatch": {
+        "any_registered_dispatch_log_present": true,
+        "dispatch_log_fingerprints": [
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan-django.dispatch.jsonl",
+            "sha256": "19336921db5e0f4cf668284eeb1af9216ced895514927b1d3c4e17ad06d60dd9"
+          },
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan-sympy.dispatch.jsonl",
+            "sha256": "1d98725b3f83cc28a7afbc9f6dcb5d7422a4194de077dab5c9e3b168c7398f35"
+          },
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan-sphinx.dispatch.jsonl",
+            "sha256": "1d685cc1545be159c4ad953eea4a83e6b48d115e26de5c72dcc38e7d48244d45"
+          },
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan-ready03.dispatch.jsonl",
+            "sha256": "482e18d5388dd1fb5a4750a0d52c5ba9f3c317b5f904f6a5179141074cc42354"
+          }
+        ],
+        "dispatch_row_count": 30,
+        "dispatch_status_counts": {
+          "existing_output_not_relaunched": 1,
+          "finished": 29
+        },
+        "duplicate_finished_task_ids": {},
+        "finished_worker_intervals": 29,
+        "missing_dispatch_rows_for_registered_tasks": []
+      },
+      "registered_attempt_count": 87,
+      "registered_campaign_accounting": null,
+      "registered_plan_path": "bench/broad_eval/phase-a-plan.json",
+      "registered_task_count": 29,
+      "status": "present",
+      "worker_configuration_from_dispatcher_source": {
+        "allowed_worker_range": [
+          1,
+          4
+        ],
+        "configuration_found": true,
+        "default_workers": 4,
+        "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/run_campaign.py",
+        "source_sha256": "daad921ade42ad842608058be2b16d2fdcfe5172fb00e19778a3a640aa86b4a2"
+      }
+    },
+    "phase-b": {
+      "attempts": {
+        "attempts_above_registered_per_task": [],
+        "known_attempts_from_task_summary_metadata": 58,
+        "registered_attempts": 58,
+        "registered_task_count": 29,
+        "registered_upper_bound_if_unknown_tasks_follow_plan": 58,
+        "summary_status_not_complete": [],
+        "task_summaries": [
+          {
+            "id": "django__django-10914",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-10914/summary.json",
+            "registered_attempts": 2,
+            "sha256": "3a3ff0b82374d61909d3e121c2f3a6922388e5a9581da11a297c71e526e79f52",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-10924",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-10924/summary.json",
+            "registered_attempts": 2,
+            "sha256": "d6fa32c0d30097d244b382d02f408bdd24dbeda99cb2eae841b76c182f0d7160",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11001",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11001/summary.json",
+            "registered_attempts": 2,
+            "sha256": "2d3bebc820eb76e1c95954c77db99ea403f3f33489b9b5285536e62676b0648e",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11019",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11019/summary.json",
+            "registered_attempts": 2,
+            "sha256": "3682379b2a52fa53e7ff3421f30a5b2aa820cd1145412e901ccef5ac96cf6842",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11039",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11039/summary.json",
+            "registered_attempts": 2,
+            "sha256": "08f73771b79a585e556fd7cd76860ad29585ce8ff2ada79d8b9a139482d3a2cc",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11049",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11049/summary.json",
+            "registered_attempts": 2,
+            "sha256": "fb6659c0e58015ca725469eb6cf3c0699b31cefe0a5512e48a06d7b828103993",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11099",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11099/summary.json",
+            "registered_attempts": 2,
+            "sha256": "6ed27ecdf380d7a09c25be9706e61ad65b3e55194a4ccb4dfb64ce145b44a7a7",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11133",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11133/summary.json",
+            "registered_attempts": 2,
+            "sha256": "064239fb23e15bc1fcfdcb8d24a676622083dc807d7ee20062d2eec6534706b6",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11179",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11179/summary.json",
+            "registered_attempts": 2,
+            "sha256": "715aaf599fbd1b5a0949ba1dd2e090d3b8cc5eac143c0ca7e58e918970532c9c",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11283",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/django__django-11283/summary.json",
+            "registered_attempts": 2,
+            "sha256": "5d2f72a5217f8bf95adc76db7032722e687fb9c1d9c5404cdfe6179290ffa42d",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-10325",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/summary.json",
+            "registered_attempts": 2,
+            "sha256": "0db6b4f1df2e18485abb1930328a808a16e9e3d27d2978de3f1cb3e154862e4f",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-11445",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-11445/summary.json",
+            "registered_attempts": 2,
+            "sha256": "de5a90efb7d9be6a582d8abac24f2b6cada34317cfd074e2170a5ae8364b767c",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7686",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7686/summary.json",
+            "registered_attempts": 2,
+            "sha256": "fcf3c61cc662ad8735695ada1f88130b6d689eaa92afaab99369510e0f853e72",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7738",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7738/summary.json",
+            "registered_attempts": 2,
+            "sha256": "4543601fc7ed10b1413cdc9fce8e5e767a3f023a00e2e9ef6b88d91bbc47c846",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-7975",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-7975/summary.json",
+            "registered_attempts": 2,
+            "sha256": "3433e4f6175385d97cc36881dc58fae9f7dcfbf1008cb76151e59cca8b544ac9",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8273",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8273/summary.json",
+            "registered_attempts": 2,
+            "sha256": "d551a195fab7dc4eadadfcadc3cae895f5f202b5b8c8ca113907fb17ec04578c",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8282",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8282/summary.json",
+            "registered_attempts": 2,
+            "sha256": "12731b0f680ccf63814837d5ad76c8649230e8119def5b5ebe7a152e7e73c034",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8435",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8435/summary.json",
+            "registered_attempts": 2,
+            "sha256": "1e9045b0ecf7999010cba97a28ea922c1e18135333ccc4b27b2b0d52e7da54cd",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-8474",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-8474/summary.json",
+            "registered_attempts": 2,
+            "sha256": "c484d45fa60f435658ff3681b49b0e342aae3d918649f59ebdae088d8371ba32",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11400",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-11400/summary.json",
+            "registered_attempts": 2,
+            "sha256": "9a8cf3c45710629ef5c7f50779ec43c425e31bd073b9bed0e6e6a5beaad25318",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11870",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-11870/summary.json",
+            "registered_attempts": 2,
+            "sha256": "a0be0c75b5d49060ab05e0ef75c0eca6ad4d1743159b1be839940883cde73511",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11897",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-11897/summary.json",
+            "registered_attempts": 2,
+            "sha256": "dec585f7c6fe95363836af21f5a4b824fe977aa0724f9d3b71aa5010b1894fef",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12171",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-12171/summary.json",
+            "registered_attempts": 2,
+            "sha256": "53b251d55cc27e26541dd7217556f3eee37f8648f37b27258e987d0d61c1d53a",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12236",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-12236/summary.json",
+            "registered_attempts": 2,
+            "sha256": "1fa823e1a27ea81fe9a0533dde5570e074623fc5d73bc03af273da99671f3878",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12419",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-12419/summary.json",
+            "registered_attempts": 2,
+            "sha256": "7dcbcfa3b3c4582a0c81b04e0c0b960dbd7bfe1684e96510ff360945f6d9c0cd",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12454",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-12454/summary.json",
+            "registered_attempts": 2,
+            "sha256": "b50b912fe9015f681e44b45befd115d0816483a4b37e47c4f2345554c342262a",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12481",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-12481/summary.json",
+            "registered_attempts": 2,
+            "sha256": "df67e21e47a9a8f0bd18f950374bdb22f18eccd1c27020f054739e93e1c08c53",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-13031",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-13031/summary.json",
+            "registered_attempts": 2,
+            "sha256": "c571309e0e8a986c470ee5876a9bab4becbf5fe23bc6a91a58da6359e9d0210d",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-13043",
+            "observed_attempts": 2,
+            "path": "runs/broad-eval/phase-b/sympy__sympy-13043/summary.json",
+            "registered_attempts": 2,
+            "sha256": "19b677411ef9fb885a3e8162e16db1c699c591f8a2369bc2989d7af60900adad",
+            "status": "complete"
+          }
+        ],
+        "unattempted_registered_headroom_for_incomplete_summaries": 0,
+        "unknown_task_summaries": []
+      },
+      "concurrency": {
+        "lag_sensitivity": [
+          {
+            "assumed_max_observation_lag_seconds": 0.1,
+            "maximum_concurrency_possible_under_bound": 3,
+            "maximum_peak_at_utc": "2026-10-14T05:11:50Z",
+            "minimum_concurrency_consistent_with_bound": 2,
+            "minimum_peak_at_utc": "2026-10-14T05:08:59Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 1.0,
+            "maximum_concurrency_possible_under_bound": 3,
+            "maximum_peak_at_utc": "2026-10-14T05:11:49Z",
+            "minimum_concurrency_consistent_with_bound": 2,
+            "minimum_peak_at_utc": "2026-10-14T05:08:59Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 5.0,
+            "maximum_concurrency_possible_under_bound": 3,
+            "maximum_peak_at_utc": "2026-10-14T05:11:45Z",
+            "minimum_concurrency_consistent_with_bound": 2,
+            "minimum_peak_at_utc": "2026-10-14T05:08:59Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 30.0,
+            "maximum_concurrency_possible_under_bound": 4,
+            "maximum_peak_at_utc": "2026-10-14T05:40:31Z",
+            "minimum_concurrency_consistent_with_bound": 2,
+            "minimum_peak_at_utc": "2026-10-14T05:08:59Z"
+          }
+        ],
+        "nominal_peak_at_utc": "2026-10-14T05:11:50Z",
+        "nominal_peak_using_observation_as_end": 3,
+        "unconditional_bound_note": "The dispatcher records UTC after a task future completes but does not measure a strict upper bound on that logging delay; finite-lag upper bounds are conditional sensitivity scenarios.",
+        "unconditional_log_only_upper_bound": null
+      },
+      "deadline": {
+        "assumed_max_observation_lag_seconds": 30.0,
+        "deadline_utc": "2026-10-14T07:20:00Z",
+        "dispatch_start_classification_counts": {
+          "before_deadline_from_recorded_elapsed": 29
+        },
+        "rows": [
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:08:29Z",
+            "id": "sympy__sympy-11400",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:08:59Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:08:29Z",
+            "id": "django__django-10914",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:08:59Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:12:38Z",
+            "id": "django__django-10924",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:13:08Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:11:20Z",
+            "id": "sphinx-doc__sphinx-10325",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:11:50Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:18:07Z",
+            "id": "django__django-11001",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:18:37Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:15:16Z",
+            "id": "sympy__sympy-11870",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:15:46Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:21:46Z",
+            "id": "sphinx-doc__sphinx-11445",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:22:16Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:21:05Z",
+            "id": "sympy__sympy-11897",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:21:35Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:27:51Z",
+            "id": "sympy__sympy-12171",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:28:21Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:25:01Z",
+            "id": "django__django-11019",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:25:31Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:29:36Z",
+            "id": "sphinx-doc__sphinx-7686",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:30:06Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:31:46Z",
+            "id": "django__django-11039",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:32:16Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:34:32Z",
+            "id": "sphinx-doc__sphinx-7738",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:35:02Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:36:21Z",
+            "id": "django__django-11049",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:36:51Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:33:52Z",
+            "id": "sympy__sympy-12236",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:34:22Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:40:31Z",
+            "id": "sphinx-doc__sphinx-7975",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:41:01Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:40:19Z",
+            "id": "sympy__sympy-12419",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:40:49Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:43:41Z",
+            "id": "django__django-11099",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:44:11Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:45:11Z",
+            "id": "sympy__sympy-12454",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:45:41Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:46:16Z",
+            "id": "sphinx-doc__sphinx-8273",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:46:46Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:47:05Z",
+            "id": "django__django-11133",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:47:35Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:48:46Z",
+            "id": "sympy__sympy-12481",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:49:16Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:49:55Z",
+            "id": "sphinx-doc__sphinx-8282",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:50:25Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:52:03Z",
+            "id": "django__django-11179",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:52:33Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:54:28Z",
+            "id": "sphinx-doc__sphinx-8435",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:54:58Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:52:17Z",
+            "id": "sympy__sympy-13031",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:52:47Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:56:28Z",
+            "id": "django__django-11283",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:56:58Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:56:42Z",
+            "id": "sympy__sympy-13043",
+            "latest_start_from_recorded_elapsed": "2026-10-14T05:57:12Z",
+            "phase": "phase-b"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T05:59:43Z",
+            "id": "sphinx-doc__sphinx-8474",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:00:13Z",
+            "phase": "phase-b"
+          }
+        ]
+      },
+      "dispatch": {
+        "any_registered_dispatch_log_present": true,
+        "dispatch_log_fingerprints": [
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-b-plan.dispatch.jsonl",
+            "sha256": "dab1a76b91666b630bbc3e995f0e56a23da7f5e14213f029fee45e5b0fd7108a"
+          }
+        ],
+        "dispatch_row_count": 29,
+        "dispatch_status_counts": {
+          "finished": 29
+        },
+        "duplicate_finished_task_ids": {},
+        "finished_worker_intervals": 29,
+        "missing_dispatch_rows_for_registered_tasks": []
+      },
+      "registered_attempt_count": 58,
+      "registered_campaign_accounting": null,
+      "registered_plan_path": "bench/broad_eval/phase-b-plan.json",
+      "registered_task_count": 29,
+      "status": "present",
+      "worker_configuration_from_dispatcher_source": {
+        "allowed_worker_range": [
+          1,
+          4
+        ],
+        "configuration_found": true,
+        "default_workers": 2,
+        "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/dispatch_experimental.py",
+        "source_sha256": "2f9b1be236b2d2dd966ae32ebc2b92599e4a6cb4e1e484b8e7ebea7792c0b002"
+      }
+    },
+    "phase-c-replication-v3": {
+      "attempts": {
+        "attempts_above_registered_per_task": [],
+        "known_attempts_from_task_summary_metadata": 30,
+        "registered_attempts": 30,
+        "registered_task_count": 10,
+        "registered_upper_bound_if_unknown_tasks_follow_plan": 30,
+        "summary_status_not_complete": [],
+        "task_summaries": [
+          {
+            "id": "django__django-10914",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/django__django-10914/summary.json",
+            "registered_attempts": 3,
+            "sha256": "ef0ffede187ccf743f953d95c1e8e17cd700f8f4b8e062e6b95dd878a45eacb2",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-10924",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/django__django-10924/summary.json",
+            "registered_attempts": 3,
+            "sha256": "4e3e2a00fb6c26c3e7fbaeb9fb5225ab628590524d20e24861294a6538f008f2",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11001",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/django__django-11001/summary.json",
+            "registered_attempts": 3,
+            "sha256": "bde35ad510e82795bf866686d8271a4964aa0f1d8b41b630100411e980a92eca",
+            "status": "complete"
+          },
+          {
+            "id": "django__django-11019",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/django__django-11019/summary.json",
+            "registered_attempts": 3,
+            "sha256": "33b3531cccf52e0599ff9052a7925615f4dd9bb5074fb8e303133664751fad31",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-10325",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-10325/summary.json",
+            "registered_attempts": 3,
+            "sha256": "6b303a60f3f57586a261029d149298dc1582477763dd6515444a84938869db3d",
+            "status": "complete"
+          },
+          {
+            "id": "sphinx-doc__sphinx-11445",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sphinx-doc__sphinx-11445/summary.json",
+            "registered_attempts": 3,
+            "sha256": "55d14f0e78b7d07c96a9fa070bb40b44055e3b878b0fb63468498232e4f03c98",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11400",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11400/summary.json",
+            "registered_attempts": 3,
+            "sha256": "2e024050dce44792bfc611aa11e1c8bdca3eec51f98ebe6b6b5730614aa9cf10",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11870",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11870/summary.json",
+            "registered_attempts": 3,
+            "sha256": "6f1ede624ef80a903f21edf48da26e0b5fa77d0098356167e6c55fe00d6ef600",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-11897",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sympy__sympy-11897/summary.json",
+            "registered_attempts": 3,
+            "sha256": "a905058f422fdf6a9937210411569cc7d51768853923cec6a2a18e67da751385",
+            "status": "complete"
+          },
+          {
+            "id": "sympy__sympy-12171",
+            "observed_attempts": 3,
+            "path": "runs/broad-eval/phase-c-replication/sympy__sympy-12171/summary.json",
+            "registered_attempts": 3,
+            "sha256": "6162608336ed4297fec661b4899f6134f66770919c05a0c9df8f55cd7fb556cd",
+            "status": "complete"
+          }
+        ],
+        "unattempted_registered_headroom_for_incomplete_summaries": 0,
+        "unknown_task_summaries": []
+      },
+      "concurrency": {
+        "lag_sensitivity": [
+          {
+            "assumed_max_observation_lag_seconds": 0.1,
+            "maximum_concurrency_possible_under_bound": 5,
+            "maximum_peak_at_utc": "2026-10-14T06:07:43Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T06:05:38Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 1.0,
+            "maximum_concurrency_possible_under_bound": 6,
+            "maximum_peak_at_utc": "2026-10-14T06:09:19Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T06:05:38Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 5.0,
+            "maximum_concurrency_possible_under_bound": 6,
+            "maximum_peak_at_utc": "2026-10-14T06:09:15Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T06:05:38Z"
+          },
+          {
+            "assumed_max_observation_lag_seconds": 30.0,
+            "maximum_concurrency_possible_under_bound": 6,
+            "maximum_peak_at_utc": "2026-10-14T06:07:30Z",
+            "minimum_concurrency_consistent_with_bound": 4,
+            "minimum_peak_at_utc": "2026-10-14T06:05:38Z"
+          }
+        ],
+        "nominal_peak_at_utc": "2026-10-14T06:09:20Z",
+        "nominal_peak_using_observation_as_end": 5,
+        "unconditional_bound_note": "The dispatcher records UTC after a task future completes but does not measure a strict upper bound on that logging delay; finite-lag upper bounds are conditional sensitivity scenarios.",
+        "unconditional_log_only_upper_bound": null
+      },
+      "deadline": {
+        "assumed_max_observation_lag_seconds": 30.0,
+        "deadline_utc": "2026-10-14T07:20:00Z",
+        "dispatch_start_classification_counts": {
+          "before_deadline_from_recorded_elapsed": 10
+        },
+        "rows": [
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:05:08Z",
+            "id": "sympy__sympy-11400",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:05:38Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:05:08Z",
+            "id": "sphinx-doc__sphinx-10325",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:05:38Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:05:08Z",
+            "id": "django__django-10924",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:05:38Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:05:08Z",
+            "id": "django__django-10914",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:05:38Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:08:50Z",
+            "id": "sphinx-doc__sphinx-11445",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:09:20Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:07:13Z",
+            "id": "sympy__sympy-11870",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:07:43Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:07:30Z",
+            "id": "django__django-11001",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:08:00Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:08:50Z",
+            "id": "sympy__sympy-11897",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:09:20Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:09:45Z",
+            "id": "sympy__sympy-12171",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:10:15Z",
+            "phase": "phase-c-replication-v3"
+          },
+          {
+            "classification": "before_deadline_from_recorded_elapsed",
+            "earliest_start_if_lag_cap_holds": "2026-10-14T06:09:44Z",
+            "id": "django__django-11019",
+            "latest_start_from_recorded_elapsed": "2026-10-14T06:10:14Z",
+            "phase": "phase-c-replication-v3"
+          }
+        ]
+      },
+      "dispatch": {
+        "any_registered_dispatch_log_present": true,
+        "dispatch_log_fingerprints": [
+          {
+            "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/replication-plan.dispatch.jsonl",
+            "sha256": "56037511c649fe503ab529c53a3da4fc99f6bac902bfe061bdb20e79067913a2"
+          }
+        ],
+        "dispatch_row_count": 10,
+        "dispatch_status_counts": {
+          "finished": 10
+        },
+        "duplicate_finished_task_ids": {},
+        "finished_worker_intervals": 10,
+        "missing_dispatch_rows_for_registered_tasks": []
+      },
+      "registered_attempt_count": 30,
+      "registered_campaign_accounting": {
+        "phase_a_planned_attempts": 87,
+        "phase_b_planned_attempts": 58,
+        "phase_c_replication_attempts": 30,
+        "projected_registered_total": 175,
+        "registered_attempt_ceiling": 180
+      },
+      "registered_plan_path": "bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+      "registered_task_count": 10,
+      "status": "present",
+      "worker_configuration_from_dispatcher_source": {
+        "allowed_worker_range": [
+          1,
+          4
+        ],
+        "configuration_found": true,
+        "default_workers": 4,
+        "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py",
+        "registered_planned_worker_count": 4,
+        "registered_runtime_workers_max": 4,
+        "source_sha256": "4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0"
+      }
+    }
+  },
+  "root": "/Users/piousvir/Developer/personal/playground/contextfish",
+  "schema": "contextfish.broad-eval.operational-timing-audit.v1",
+  "timing_method": {
+    "concurrency_definition": "Maximum overlap of half-open UTC intervals; a process observed finished at t is not counted concurrently with a process starting exactly at t.",
+    "controller_attested_invocation_provenance": {
+      "attestations": [
+        {
+          "command": "run_campaign.py --plan phase-a-plan-sympy.json --workers 1",
+          "phase": "phase-a",
+          "repo": "sympy",
+          "session_id": 2752,
+          "status": "controller-attested; argv not independently retained"
+        },
+        {
+          "command": "run_campaign.py --plan phase-a-plan-django.json --workers 1",
+          "phase": "phase-a",
+          "repo": "django",
+          "session_id": 60970,
+          "status": "controller-attested; argv not independently retained"
+        },
+        {
+          "command": null,
+          "phase": "phase-a",
+          "repo": "sphinx",
+          "session_id": 5841,
+          "status": "session noted by controller; actual argv and worker count unavailable; do not infer workers from the other A invocations",
+          "workers": null
+        },
+        {
+          "command": null,
+          "phase": "phase-a",
+          "repo": "sphinx-ready03",
+          "session_id": 38175,
+          "status": "controller-attested as a standalone run preceding Sphinx A; actual argv and worker count unavailable",
+          "workers": null
+        },
+        {
+          "command": "dispatch_experimental.py --plan phase-b-plan.json --workers 2",
+          "phase": "phase-b",
+          "repo": "mixed",
+          "session_id": 3835,
+          "status": "controller-attested; argv not independently retained"
+        },
+        {
+          "command": "registered Phase-C v3 command --workers 4",
+          "phase": "phase-c-replication-v3",
+          "repo": "mixed",
+          "session_id": 64631,
+          "status": "controller-attested; launched after A/B handle exit 0; argv not independently retained"
+        }
+      ],
+      "interpretation": "Attested commands supplement but do not replace retained logs. In particular, no Sphinx A worker count is established by this provenance.",
+      "source_note": "Session/command details below were supplied by the campaign controller in conversation; exact process argv was not independently retained in the audit artifacts."
+    },
+    "dispatcher_behavior": "Dispatcher records monotonic elapsed rounded to milliseconds; after the subprocess future completes, it reads UTC and appends the JSONL row.",
+    "elapsed_rounding_uncertainty_seconds": 0.0005,
+    "excluded_sources": [
+      "master aggregate plans as dispatch logs",
+      "Phase-C v1/v2",
+      "unlaunched or superseded plans",
+      "existing_output_not_relaunched rows"
+    ],
+    "observation_lag": "The time from actual subprocess finish to UTC observation/log write is not explicitly measured and has no strict bound in the dispatcher source.",
+    "phase_a_registration_rule": "Use Django/SymPy/Sphinx dispatch logs and the separate ready03 log. The duplicate Sphinx dispatcher row marked existing_output_not_relaunched contributes no worker interval; ready03 is the actual Sphinx 10325 run.",
+    "reported_time_precision": "Whole-second timestamps in reports; concurrency sensitivity is conditional on the stated observation-lag cap.",
+    "worker_interval_scope": "One dispatched task subprocess interval. This includes runner/setup/test work and is an envelope for coding-agent worker concurrency, not a direct per-model-call trace."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "d3fcdb72bfcbb560eb45264ac1c03f359436edef",
+      "base_tree": "eb0ec5b47753343a1171f38acdff1c44c62b8f0d",
+      "baseline_wrapper_result_path": "/tmp/contextfish-broad-sympy-baseline/sympy__sympy-12454/wrapper-output.json",
+      "baseline_wrapper_result_sha256": "e064a3309ec271b7151d53c33a704b50396d0358f780fe5c7279037e6e2cd8ca",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-sympy-py39/bin/python for all task arms; the task wrapper runs official SymPy selectors in a grader-only checkout.",
+      "eligibility": {
+        "baseline_regression": "source_exception",
+        "f2p_baseline_failures": 0,
+        "f2p_baseline_source_exceptions": 2,
+        "f2p_named_selectors": 2,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 134,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 134,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sympy-py39/bin:/Users/piousvir/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "PYTHONPATH": "/private/tmp/contextfish-broad-sympy-py39/lib/python3.9/site-packages"
+      },
+      "environment_setup_commit": "50b81f9f6be151014501ffac44e5dc6b2416938f",
+      "grader_metadata_sha256": "ad35da056d3a83016c74e43f51d83228fd7afe4c7e794e4a0b8c78bac17744ab",
+      "grader_test_patch_sha256": "53a2caaaf6eeee5e091fe08b54d88640ed78122e9c1d703b9c4f1457538e6426",
+      "id": "sympy__sympy-12454",
+      "protected_test_paths": [
+        "sympy/matrices/tests/test_matrices.py",
+        "sympy/utilities/runtests.py",
+        "sympy/utilities/pytest.py",
+        "bin/test"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sympy.git",
+      "runtime_file_sha256": {
+        "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+        "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+      },
+      "source_locator": "https://github.com/sympy/sympy.git",
+      "task": "is_upper() raises IndexError for tall matrices\nThe function Matrix.is_upper raises an IndexError for a 4x2 matrix of zeros.\r\n```\r\n>>> sympy.zeros(4,2).is_upper\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 1, in <module>\r\n  File \"sympy/matrices/matrices.py\", line 1112, in is_upper\r\n    for i in range(1, self.rows)\r\n  File \"sympy/matrices/matrices.py\", line 1113, in <genexpr>\r\n    for j in range(i))\r\n  File \"sympy/matrices/dense.py\", line 119, in __getitem__\r\n    return self.extract(i, j)\r\n  File \"sympy/matrices/matrices.py\", line 352, in extract\r\n    colsList = [a2idx(k, self.cols) for k in colsList]\r\n  File \"sympy/matrices/matrices.py\", line 5261, in a2idx\r\n    raise IndexError(\"Index out of range: a[%s]\" % (j,))\r\nIndexError: Index out of range: a[2]\r\n```\r\nThe code for is_upper() is\r\n```\r\n        return all(self[i, j].is_zero\r\n                   for i in range(1, self.rows)\r\n                   for j in range(i))\r\n```\r\nFor a 4x2 matrix, is_upper iterates over the indices:\r\n```\r\n>>> A = sympy.zeros(4, 2)\r\n>>> print tuple([i, j] for i in range(1, A.rows) for j in range(i))\r\n([1, 0], [2, 0], [2, 1], [3, 0], [3, 1], [3, 2])\r\n```\r\nThe attempt to index the (3,2) entry appears to be the source of the error. \n",
+      "test_command": [
+        "/tmp/contextfish-broad-sympy-py39/bin/python",
+        "{bench_dir}/broad_eval/sympy/grade_task.py",
+        "--task",
+        "sympy__sympy-12454",
+        "--timeout",
+        "300"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

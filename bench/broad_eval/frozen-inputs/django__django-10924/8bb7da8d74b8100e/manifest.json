@@ -1,0 +1,62 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "bceadd2788dc2dad53eba0caae172bd8522fd483",
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "TypeError",
+            "production_frames": [
+              "db/models/fields/__init__.py",
+              "forms/fields.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 1,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "418a17eede0c413fb5424bc202f1d1cd43d51ee67941370580e21b87be0550ce",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-10924",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "2bbbd4f11e9bc9f1f10a366c46b11770d81a84b4c36cddb39e8d38a4547d05a2",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "Allow FilePathField path to accept a callable.\nDescription\n\t\nI have a special case where I want to create a model containing the path to some local files on the server/dev machine. Seeing as the place where these files are stored is different on different machines I have the following:\nimport os\nfrom django.conf import settings\nfrom django.db import models\nclass LocalFiles(models.Model):\n\tname = models.CharField(max_length=255)\n\tfile = models.FilePathField(path=os.path.join(settings.LOCAL_FILE_DIR, 'example_dir'))\nNow when running manage.py makemigrations it will resolve the path based on the machine it is being run on. Eg: /home/<username>/server_files/example_dir\nI had to manually change the migration to include the os.path.join() part to not break this when running the migration on production/other machine.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-10924"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

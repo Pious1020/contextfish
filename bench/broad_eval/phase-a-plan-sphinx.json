@@ -1,0 +1,382 @@
+{
+  "phase": "phase-a",
+  "schema": "contextfish.broad-eval.plan.v1",
+  "task_count": 30,
+  "tasks": [
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-10914",
+      "roster_index": 0,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11400",
+      "roster_index": 1,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/af408c16f275e0aa/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-10325",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-10325/af408c16f275e0aa/manifest.json",
+      "manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325",
+      "roster_index": 2,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-10924",
+      "roster_index": 3,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11870",
+      "roster_index": 4,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "eligible": false,
+      "id": "sphinx-doc__sphinx-10451",
+      "roster_index": 5,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11001",
+      "roster_index": 6,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-11897",
+      "roster_index": 7,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-11445",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-11445/3e1abcfe7a65df00/manifest.json",
+      "manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445",
+      "roster_index": 8,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11019",
+      "roster_index": 9,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12171",
+      "roster_index": 10,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7686/a52b76487c8806b0/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-7686",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7686/a52b76487c8806b0/manifest.json",
+      "manifest_sha256": "623de6173d42341af72e80b19f2fa5e26b94899d9bbc25f156f905a9187d8efb",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686",
+      "roster_index": 11,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11039",
+      "roster_index": 12,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12236",
+      "roster_index": 13,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7738/5cf0fcf1d51d298f/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-7738",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7738/5cf0fcf1d51d298f/manifest.json",
+      "manifest_sha256": "a2ae120f28b6ff55d4333870538dd11c4cf32a85cc4cc58808e107983c88bebb",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738",
+      "roster_index": 14,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11049",
+      "roster_index": 15,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12419",
+      "roster_index": 16,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7975/6e31ccb24257d8e5/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-7975",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-7975/6e31ccb24257d8e5/manifest.json",
+      "manifest_sha256": "7737a3408c8d8016bc7b86314f7118fe237872b0ee83e2480abffd81a64e6974",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975",
+      "roster_index": 17,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11099",
+      "roster_index": 18,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12454",
+      "roster_index": 19,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8273/12c862cbe7d83a01/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-8273",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8273/12c862cbe7d83a01/manifest.json",
+      "manifest_sha256": "c9f40ddd99998eba6540119095b7156c21b1bd69f7177c6be55f9fd7b7b9bd47",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273",
+      "roster_index": 20,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11133",
+      "roster_index": 21,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-12481",
+      "roster_index": 22,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8282/9a6f7a72f149b8db/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-8282",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8282/9a6f7a72f149b8db/manifest.json",
+      "manifest_sha256": "d413fe836bf12e00989ab2a19c3d694cff0e1621bd23b65afa0c80b1d6693302",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282",
+      "roster_index": 23,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11179",
+      "roster_index": 24,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-13031",
+      "roster_index": 25,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8435/d66a83338299d6fa/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-8435",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8435/d66a83338299d6fa/manifest.json",
+      "manifest_sha256": "f1500a1bc8e4ebc28f9f64305c772f22f5c39fb57ff095e31b705f7bf47eb171",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435",
+      "roster_index": 26,
+      "status": "native_preflight_ready"
+    },
+    {
+      "arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "eligible": false,
+      "id": "django__django-11283",
+      "roster_index": 27,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "eligible": false,
+      "id": "sympy__sympy-13043",
+      "roster_index": 28,
+      "status": "not_admitted"
+    },
+    {
+      "arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8474/240ae114910d0c38/runner.json",
+      "config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "eligible": true,
+      "id": "sphinx-doc__sphinx-8474",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sphinx-doc__sphinx-8474/240ae114910d0c38/manifest.json",
+      "manifest_sha256": "28b64ddd2a1a12d361ac8078da8cfdd07471b122bbc8dff5d6b40031a3e76798",
+      "output_dir": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474",
+      "roster_index": 29,
+      "status": "native_preflight_ready"
+    }
+  ]
+}

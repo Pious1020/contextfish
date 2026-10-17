@@ -1,0 +1,181 @@
+{
+  "schema": "contextfish.span-evaluator-audit.v1",
+  "proposal": "experiments/evaluators-v3/spans/evaluator_spans.py",
+  "evaluator_version": "contextfish.evaluator.spans.v3-prototype.1",
+  "frozen_manifest": {
+    "path": "experiments/evaluators-v3/spans/artifacts/frozen-manifest.json",
+    "sha256": "363db4225e450306930a31cccb075245499135202dbc5051fb3c1a8845bb2865",
+    "evaluator_sha256": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+    "matches_requested_freeze": true,
+    "listed_files": {
+      "experiments/evaluators-v3/spans/evaluator_spans.py": {
+        "expected": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+        "actual": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+        "matches": true
+      },
+      "experiments/evaluators-v3/spans/run_dev.py": {
+        "expected": "5131361767471d9f4080d819ba1e36ad32fa40ed614cecc143c19de42dc4b44e",
+        "actual": "5131361767471d9f4080d819ba1e36ad32fa40ed614cecc143c19de42dc4b44e",
+        "matches": true
+      },
+      "experiments/evaluators-v3/spans/test_spans.py": {
+        "expected": "fec51f91f4ff13fedb85a7d28b1924dff41f5280508f9498ba658aa711769b97",
+        "actual": "fec51f91f4ff13fedb85a7d28b1924dff41f5280508f9498ba658aa711769b97",
+        "matches": true
+      },
+      "experiments/evaluators-v3/spans/README.md": {
+        "expected": "45bccb0b33049b7518ef1caec6019816890d1ef683b06cee5849b455170b4ee4",
+        "actual": "45bccb0b33049b7518ef1caec6019816890d1ef683b06cee5849b455170b4ee4",
+        "matches": true
+      },
+      "experiments/evaluators-v3/spans/artifacts/dev-screen.json": {
+        "expected": "4763728ececcf0b801db3ad8a65f899514266906afeffd1e257a9c19eb338d98",
+        "actual": "4763728ececcf0b801db3ad8a65f899514266906afeffd1e257a9c19eb338d98",
+        "matches": true
+      },
+      "docs/evidence/evaluator-loop/fresh-specs/development.cases.json": {
+        "expected": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+        "actual": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+        "matches": true
+      },
+      "docs/evidence/evaluator-loop/round2-specs/development.cases.json": {
+        "expected": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+        "actual": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+        "matches": true
+      },
+      "docs/EVALUATOR_LOOP_REPORT.md": {
+        "expected": "1d60e52cd077c91888beaf8e288ff486ecc9619fd235b485a3fe2e58833cafac",
+        "actual": "1d60e52cd077c91888beaf8e288ff486ecc9619fd235b485a3fe2e58833cafac",
+        "matches": true
+      },
+      "docs/evidence/selection-quality/candidate-diagnostic.json": {
+        "expected": "78df3f6992bcb75d8b60188caa494d5da733a8de16012f7e746c636380ccece1",
+        "actual": "78df3f6992bcb75d8b60188caa494d5da733a8de16012f7e746c636380ccece1",
+        "matches": true
+      }
+    }
+  },
+  "scope": {
+    "development_only": true,
+    "natural_benchmark_issue_data_consulted": false,
+    "current_campaign_outcomes_consulted": false,
+    "coding_models_launched": false,
+    "scope_note": "One broad recursive protocol-term search returned short excerpts from historical round-2 reports; the search was stopped, those reports were not opened or used, and no current campaign outcomes or natural issue/task data were consulted."
+  },
+  "tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:.:experiments/evaluators-v3/spans ./.venv/bin/python -m unittest discover -s experiments/evaluators-v3/spans -p 'test_spans.py'",
+    "tests_passed": 6,
+    "failures": 0,
+    "uses_existing_evaluation_validate": true
+  },
+  "contract": {
+    "fixed_pool_membership": "pass: _validate requires the same candidate ID set; evaluator deep-copies and loops over candidates without insertion/removal.",
+    "candidate_order": "pass: loop preserves order; adversarial test and DEV runner compare exact ordered IDs (the generic _validate checks set equality only).",
+    "candidate_source_and_cost": "pass: only value/covers/reasons are assigned; _validate rejects changes to other existing candidate fields; adversarial test and DEV runner check source/cost.",
+    "pins_and_conflicts": "pass: mandatory candidates are skipped; conflicts are not assigned; test and DEV runner compare pins/conflicts.",
+    "relationship_additions": "pass: new edges use allowlisted kind/confidence, pool-local distinct endpoints, non-mandatory non-partial endpoints, shape validation, direct evidence guard, per-endpoint degree cap 4, total cap 4096 and bounded bonuses; existing retrieved edges are retained and retrieval itself filters to trusted source links and pool endpoints.",
+    "source_execution": "pass: no file/process/dynamic execution in the evaluator; reused structure/focus helpers inspect serialized source (including Python AST parse) without importing or executing target source.",
+    "fixture_or_task_special_cases": "pass: no task/case IDs or fixture labels appear in evaluator logic; ranking uses query strings, serialized index and retrieved source candidates."
+  },
+  "reproduction": {
+    "path": "bench/broad_eval/proposal-audit/dev-screen-reproduced.json",
+    "sha256": "09263a6d293e45fefbb932ce42df26d97319f455894c729d9b9c40d76481e1b6",
+    "cases": 18,
+    "budget_scales": [
+      0.7,
+      1.0,
+      1.35
+    ],
+    "all_deterministic_case_selection_evidence_negative_relationship_and_pool_fields_match_frozen_screen": true,
+    "timings_expected_to_vary": true
+  },
+  "budget_1_00": {
+    "fresh-specs": {
+      "structure": {
+        "case_count": 12,
+        "positive_hits": 18,
+        "positive_requirements": 26,
+        "positive_recall": 0.6923076923076923,
+        "weighted_positive_recall": 0.6875,
+        "negative_hits": 9,
+        "negative_requirements": 12,
+        "negative_hit_rate": 0.75,
+        "mean_selected_context_tokens": 153.25,
+        "mean_evaluator_ms": 1.352187430408473,
+        "median_evaluator_ms": 0.7415629806928337,
+        "relationship_recall": 0.0
+      },
+      "spans": {
+        "case_count": 12,
+        "positive_hits": 19,
+        "positive_requirements": 26,
+        "positive_recall": 0.7307692307692307,
+        "weighted_positive_recall": 0.734375,
+        "negative_hits": 9,
+        "negative_requirements": 12,
+        "negative_hit_rate": 0.75,
+        "mean_selected_context_tokens": 312.25,
+        "mean_evaluator_ms": 3.0118750873953104,
+        "median_evaluator_ms": 2.084479492623359,
+        "relationship_recall": 0.0
+      },
+      "pairwise": {
+        "cases_positive_improved": 1,
+        "cases_positive_regressed": 0,
+        "cases_with_added_explicit_negative_hit": 0
+      }
+    },
+    "round2-specs": {
+      "structure": {
+        "case_count": 6,
+        "positive_hits": 12,
+        "positive_requirements": 15,
+        "positive_recall": 0.8,
+        "weighted_positive_recall": 0.7631578947368421,
+        "negative_hits": 7,
+        "negative_requirements": 8,
+        "negative_hit_rate": 0.875,
+        "mean_selected_context_tokens": 281.3333333333333,
+        "mean_evaluator_ms": 4.642527822094659,
+        "median_evaluator_ms": 2.1610624971799552,
+        "relationship_recall": 0.0
+      },
+      "spans": {
+        "case_count": 6,
+        "positive_hits": 12,
+        "positive_requirements": 15,
+        "positive_recall": 0.8,
+        "weighted_positive_recall": 0.7631578947368421,
+        "negative_hits": 7,
+        "negative_requirements": 8,
+        "negative_hit_rate": 0.875,
+        "mean_selected_context_tokens": 281.3333333333333,
+        "mean_evaluator_ms": 9.561770712025464,
+        "median_evaluator_ms": 4.862458037678152,
+        "relationship_recall": 1.0
+      },
+      "pairwise": {
+        "cases_positive_improved": 0,
+        "cases_positive_regressed": 0,
+        "cases_with_added_explicit_negative_hit": 0
+      }
+    }
+  },
+  "integration_note": {
+    "status": "adapter_condition",
+    "detail": "The frozen evaluator copies only the structure-scored candidate fields and leaves retrieved.scorer unchanged; run_dev.py labels the treatment directly, so its screen masks this provenance gap. Before a registry/agent run, the adapter must set scorer.version to the frozen span version and retain the retrieval version."
+  },
+  "admission": {
+    "recommendation": "provisionally_admit_subject_to_correct_scorer_metadata_adapter_and_comparison_with_other_frozen_proposals",
+    "cold_start": true,
+    "runnable": true,
+    "no_increase_in_explicit_decoy_selection_on_generated_dev": true,
+    "basis": "At 1.00 budget, one additional positive evidence requirement is recovered on fresh specs (19/26 vs 18/26), with no per-case positive regressions and no per-case added explicit-negative hits. Round2 positive and negative metrics are unchanged; one requested relation is recovered. The fresh-spec context average increases by 159 tokens/case and evaluator latency rises in both suites. This satisfies the protocol’s generated-positive-recall/no-added-decoy screen as a provisional candidate, but relative top-two ranking depends on the other frozen proposals."
+  },
+  "limits": [
+    "Generated development fixtures only; small samples and one case accounts for the fresh-spec recall delta.",
+    "Selected context is larger on fresh specs; no token savings or agent-usefulness claim.",
+    "Local evaluator timings are rough prototype measurements.",
+    "Do not admit as a Phase B registry evaluator until the adapter records correct scorer provenance."
+  ]
+}

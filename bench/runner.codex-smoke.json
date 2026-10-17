@@ -1,0 +1,14 @@
+{
+  "schema": "contextfish.runner.v1",
+  "adapter": "codex",
+  "codex_binary": "codex",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "sandbox": "workspace-write",
+  "ask_for_approval": "never",
+  "attempts": 1,
+  "arms": ["ordinary", "greedy", "beam"],
+  "pack_budget": 2500,
+  "wall_time_seconds": 90,
+  "test_timeout_seconds": 45
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "contextfish.semantic-model-manifest.v1",
+  "model_id": "NamanAgnih0tri/code-reranker-miniLM-staqc",
+  "revision": "9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+  "license_declared_by_model_card": "Apache-2.0",
+  "model_card_url": "https://huggingface.co/NamanAgnih0tri/code-reranker-miniLM-staqc/tree/9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "training_data_claimed_by_model_card": "StaQC SCA Python question-code pairs",
+  "runtime": "Transformers AutoModelForSequenceClassification, PyTorch CPU",
+  "trust_remote_code": false,
+  "inference_network_access": false,
+  "max_model_length": 512,
+  "max_inference_length": 384,
+  "files": {
+    "config.json": {"sha256": "e3210d88ec9538219084e2d22c929dff1be96656234869d360472948e4dc3b68", "size": 852},
+    "model.safetensors": {"sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff", "size": 90866412},
+    "special_tokens_map.json": {"sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3", "size": 125},
+    "tokenizer.json": {"sha256": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854", "size": 711649},
+    "tokenizer_config.json": {"sha256": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0", "size": 1272},
+    "vocab.txt": {"sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3", "size": 231508}
+  },
+  "license_note": "The Hub model card declares Apache-2.0. The model is third-party and fine-tuned on a dataset named in its card; this prototype preserves the author-provided provenance and does not claim an independent legal audit.",
+  "evaluation_note": "The card reports a 500-pair CoNaLa evaluation. Those self-reported numbers are not used as evidence for Contextfish performance."
+}

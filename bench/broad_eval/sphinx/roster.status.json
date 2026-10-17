@@ -1,0 +1,226 @@
+{
+  "schema": "contextfish.native-sphinx-roster-status.v1",
+  "provenance": "Fresh grader-only checkouts at exact frozen base trees; official test patch applied only by external grader wrapper; no solution patch/history accessed.",
+  "tasks": [
+    {
+      "id": "sphinx-doc__sphinx-10325",
+      "base_commit": "7bdc11e87c7d86dcc2a087eccb7a7c129a473415",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 5,
+          "passed": 5,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-10451",
+      "base_commit": "195e911f1dab04b8ddeacbe04b7d214aaf81bb0b",
+      "eligibility": {
+        "status": "ineligible",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 2,
+          "assertion_failures": 2,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "pytest_exit": 4,
+          "ran": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "reason": "Malformed/truncated official PASS_TO_PASS parameter selectors: pytest exited 4 and ran zero tests; strict grader rejects incomplete label execution. Kept in the roster but excluded from runnable tasks."
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-11445",
+      "base_commit": "71db08c05197545944949d5aa76cd340e7143627",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 2,
+          "assertion_failures": 2,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 8,
+          "passed": 8,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7686",
+      "base_commit": "752d3285d250bbaf673cff25e83f03f247502021",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 2,
+          "assertion_failures": 2,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 15,
+          "passed": 15,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7738",
+      "base_commit": "c087d717f6ed183dd422359bf91210dc59689d63",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 30,
+          "passed": 30,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-7975",
+      "base_commit": "4ec6cbe341fd84468c448e20082c778043bbea4b",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 7,
+          "passed": 7,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8273",
+      "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 3,
+          "passed": 3,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8282",
+      "base_commit": "2c2335bbb8af99fa132e1573bbf45dc91584d5a2",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 16,
+          "passed": 16,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8435",
+      "base_commit": "5d8d6275a54f2c5fb72b82383b5712c22d337634",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 1,
+          "assertion_failures": 1,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 16,
+          "passed": 16,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    },
+    {
+      "id": "sphinx-doc__sphinx-8474",
+      "base_commit": "3ea1ec84cc610f7a9f4f6b354e264565254923ff",
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "fail_to_pass": {
+          "selectors": 4,
+          "assertion_failures": 4,
+          "errors": 0,
+          "skipped": 0
+        },
+        "pass_to_pass": {
+          "selectors": 436,
+          "passed": 436,
+          "errors": 0,
+          "skipped": 0
+        },
+        "completeness": "JUnit test count equaled unique official selector count for both groups"
+      }
+    }
+  ]
+}

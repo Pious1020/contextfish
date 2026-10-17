@@ -1,0 +1,7 @@
+{
+  "name": "@opencode/cli-linux-arm64",
+  "version": "2.0.29",
+  "tarball": "https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.0.29.tgz",
+  "integrity": "sha512-EsCnvp5lMJNem0YoQJM9PkXY0KrkiugL55M9J2JlImQzKdQnZ4CKutrPAXOnsa889qHhY5tjRpAnD/ZYFzhkRA==",
+  "source": "Official OpenCode V2 installer resolves this NPM package; installer inspected before staging."
+}

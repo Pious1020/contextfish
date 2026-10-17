@@ -1,0 +1,34 @@
+{
+  "evaluators": [
+    {
+      "admission": "development_qualified_exploratory",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/spans/artifacts/frozen-manifest.json",
+      "manifest_sha256": "363db4225e450306930a31cccb075245499135202dbc5051fb3c1a8845bb2865",
+      "module_path": "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/spans/evaluator_spans.py",
+      "module_sha256": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+      "name": "spans_v3",
+      "version": "contextfish.evaluator.spans.v3-prototype.1"
+    },
+    {
+      "admission": "development_rejected_exploratory_negative_control",
+      "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/semantic/experiment-manifest.json",
+      "manifest_sha256": "06c22128c77638e447f74d18e66166629c18bc97e7aff0ce3f79876d42f49fce",
+      "module_path": "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/semantic/evaluator.py",
+      "module_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+      "name": "semantic_v3",
+      "runtime_assets_sha256": {
+        "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/semantic/model-manifest.json": "33777f998928a4983b9da1ccef45e91b14c61999fbc30de1f2f52341c65b52fd",
+        "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/semantic/requirements.lock.txt": "8aef165a2c711dbd83228a1053b64e54211a0c2e60456a1ca9305459eea3c21a",
+        "/Users/piousvir/Developer/personal/playground/contextfish/experiments/evaluators-v3/semantic/score_cli.py": "e1b8ab95d3201682419816a99755b88410df45fb0f7d5756a3deb286c7da13d1",
+        "/tmp/contextfish-semantic-v3/model/config.json": "e3210d88ec9538219084e2d22c929dff1be96656234869d360472948e4dc3b68",
+        "/tmp/contextfish-semantic-v3/model/model.safetensors": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+        "/tmp/contextfish-semantic-v3/model/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "/tmp/contextfish-semantic-v3/model/tokenizer.json": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+        "/tmp/contextfish-semantic-v3/model/tokenizer_config.json": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0",
+        "/tmp/contextfish-semantic-v3/model/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+      },
+      "version": "contextfish.evaluators-v3.semantic-hybrid.0.1.0"
+    }
+  ],
+  "schema": "contextfish.experimental-evaluators.v1"
+}

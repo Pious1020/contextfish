@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+      "base_tree": "a40bb59e08bec7f9c6358d078a7e3157760b7993",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 1,
+        "official_p2p_count": 40,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "82911ef505040e0688423dccb8f1556b97505a3ce227e71fa87985026f762282",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11179",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "0aa71badf7af7b8b4dd2cf39de7b68572d3fb1ae53f0edb4134db371686d1aa7",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "delete() on instances of models without any dependencies doesn't clear PKs.\nDescription\n\t\nDeleting any model with no dependencies not updates the PK on the model. It should be set to None after .delete() call.\nSee Django.db.models.deletion:276-281. Should update the model line 280.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11179"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

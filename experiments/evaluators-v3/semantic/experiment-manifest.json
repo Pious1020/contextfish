@@ -1,0 +1,116 @@
+{
+  "schema": "contextfish.semantic-v3-experiment-manifest.v1",
+  "status": "generated-development-only; real coding-agent evaluation is a separate parent-run experiment",
+  "runtime": {
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "project_python": "3.12.12",
+    "isolated_python": "/tmp/contextfish-semantic-v3/.venv/bin/python",
+    "isolated_python_version": {
+      "torch": "2.8.0",
+      "transformers": "4.57.3",
+      "tokenizers": "0.22.1",
+      "huggingface-hub": "0.34.4",
+      "safetensors": "0.6.2"
+    },
+    "isolated_environment_size_bytes": 467600043
+  },
+  "model_directories": {
+    "staqc": {
+      "path": "/tmp/contextfish-semantic-v3/model",
+      "size_bytes": 91812445
+    },
+    "msmarco_probe": {
+      "path": "/tmp/contextfish-semantic-v3/model-msmarco",
+      "size_bytes": 91816384
+    }
+  },
+  "approved_development_input_specs": {
+    "docs/evidence/evaluator-loop/fresh-specs/development.cases.json": {
+      "sha256": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+      "size": 40355
+    },
+    "docs/evidence/evaluator-loop/round2-specs/development.cases.json": {
+      "sha256": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+      "size": 31041
+    }
+  },
+  "experiment_files": {
+    "README.md": {
+      "sha256": "a859c1a2570d9b8d315274df34853fedad9409c39151770b3267fca8c79d61a3",
+      "size": 9490
+    },
+    "build_manifest.py": {
+      "sha256": "01a2d3e7e9535da7da157345a15a7e29dd46ef98ec7b4beb99544f163834bf80",
+      "size": 3495
+    },
+    "dev-screen-results.json": {
+      "sha256": "a47598f7408aa3d60b8c567cf187a9dbceacbab1c6c9c3501b8fd3655aef245f",
+      "size": 78525
+    },
+    "evaluator.py": {
+      "sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+      "size": 14331
+    },
+    "evaluator_variants.py": {
+      "sha256": "f453e36908043e4cbff1c864cd5f04a6a264012110f6d428215eb51a8c541ad6",
+      "size": 876
+    },
+    "fetch_model.py": {
+      "sha256": "4f2d06b7d6ee85fb43eb125c93651c99790847a433b14e3672ef0f91e26d08f6",
+      "size": 2409
+    },
+    "fetch_ms_marco_probe.py": {
+      "sha256": "6c62abd6c9b42b7fb58165bfe0048c8ca01e0d840989fe73a103058c0cf6aed2",
+      "size": 2814
+    },
+    "fusion-sweep-results.json": {
+      "sha256": "58b2f950d63f85b009e3590477b1a10b79b89255ee92817d5351f192d7b92417",
+      "size": 104800
+    },
+    "model-manifest.json": {
+      "sha256": "33777f998928a4983b9da1ccef45e91b14c61999fbc30de1f2f52341c65b52fd",
+      "size": 1816
+    },
+    "msmarco-probe-fusion-sweep-results.json": {
+      "sha256": "83ae887e0b354c8086cd0d8f778878b1df12f93fbacd2e3ea520c9de5c04ca6d",
+      "size": 104904
+    },
+    "msmarco-probe-manifest.json": {
+      "sha256": "90d9057469e6c6b9fe21a04b4270f47a4aec80b9fe3fc27b130e76ac99dce65d",
+      "size": 1626
+    },
+    "pack-dev-screen-results.json": {
+      "sha256": "b936b3a8c5f5f9bf7622edd5779486868734a378ae41c9dfca1289f7b497de45",
+      "size": 524655
+    },
+    "proposal-pack-dev-screen-results.json": {
+      "sha256": "e543447943d85bb8ae383b24ea7495b14998814fee6abb6b80e8c704c696496d",
+      "size": 791510
+    },
+    "requirements.lock.txt": {
+      "sha256": "8aef165a2c711dbd83228a1053b64e54211a0c2e60456a1ca9305459eea3c21a",
+      "size": 1690
+    },
+    "requirements.txt": {
+      "sha256": "1890c1136a98796dc67af9e62a89b6a9fdcac224574d4eaedc841ccf416ab41e",
+      "size": 177
+    },
+    "score_cli.py": {
+      "sha256": "e1b8ab95d3201682419816a99755b88410df45fb0f7d5756a3deb286c7da13d1",
+      "size": 5378
+    },
+    "screen_dev.py": {
+      "sha256": "ca60038eb9b87cf579a216f28922542b676d7935377c45b53b1a34b4c28c707b",
+      "size": 11895
+    },
+    "screen_pack_dev.py": {
+      "sha256": "f65e1b03d4db3ed8feeb421bcb9c6cd3da3ee84844b5b29c236ab215efeb3e30",
+      "size": 15396
+    },
+    "sweep_dev.py": {
+      "sha256": "d5342f476d2ee0c000242617aa48ee5c1da33023a12e96361396a800c2ee24a2",
+      "size": 11169
+    }
+  },
+  "provenance_note": "No confirmation, broad-eval, broad-run, or gold-patch data were read by this manifest builder."
+}

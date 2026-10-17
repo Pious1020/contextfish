@@ -1,0 +1,2285 @@
+{
+  "artifact_count": 244,
+  "authorized_development_specs": [
+    {
+      "bytes": 40355,
+      "path": "docs/evidence/evaluator-loop/fresh-specs/development.cases.json",
+      "sha256": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e"
+    },
+    {
+      "bytes": 31041,
+      "path": "docs/evidence/evaluator-loop/round2-specs/development.cases.json",
+      "sha256": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97"
+    }
+  ],
+  "authorized_result_indexes": [
+    {
+      "bytes": 228646,
+      "path": "runs/evaluator-loop/round1-combined-results.json",
+      "sha256": "bedbdb9b576f4d52631b9eed5c1ca38d9c21737973e2579c13d166b7e80ea306"
+    },
+    {
+      "bytes": 105745,
+      "path": "runs/evaluator-loop/round2-combined-results.json",
+      "sha256": "5f45b69ad35ed77cb0bb25d3f07c52351f4ae4a07d582f8cbf2a3d6731657300"
+    }
+  ],
+  "created_utc": "2026-10-14T04:46:04.519526+00:00",
+  "exact_referenced_completed_attempt_artifacts": [
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 16071,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "796ca947eee52092fe1148324e78e9b323374716bcb3c52fecdaeb4fc734f430",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 1907,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "cbaec290c45803af222e61c973a0bc906b7675f58c1ae4df4c23e46195605e08",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5774,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "6e402780c74b4ccc28e99e06a93c11902c63437b47a92f9691c989f7a5ccf2a8",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 16937,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "13b749ddb81d16ce33eff0076f6c7795741b380d790f421688a854bdb46ba8cd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 18754,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "6fb84c1a7e0035a1f45a8165bad29e27c7b3d7ad2de805a69ef4de7171d72991",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10286,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "d6281c87cc47dfba5cfc8a281d3b97987cac4a08067a5a63558cf8869d97f200",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 86138,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "02aadc73d7e96a5e4e8cccfc6ff82be44f7c029ec1cdb86b4f76bf9eb1ba3c74",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 16709,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/03-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "c612bd7509875c6d036da01b81cf204361050613bcbec70c20c7973224f1592e",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 17739,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/03-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "cb528fd96cb1bad41d91537f802ddd0bdbeef701903b3379f0c9a64b3fe00a35",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10655,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/03-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "eb4245f6625f6b1370dfe2609da99ae7069682ccaa71cdf962535d82f6e10a19",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 88668,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/03-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "8c7be36e24daf373ea3131415f6cb719fb648e2913753976e1e3def0e9675501",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 11953,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "3d45583c2c09dd5504a0c4b1187ec9e23777458aa26cb2ad2853d2a396c85fca",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 17894,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "95bdc2747bcd63fa0882cb8a79478c9123333fe2e2f97fe0955bdd0e58a3b6bd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13132,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5fa8b2a4c3c25da7679b44899d7ee7176c54c540f9adb8c9934a22ff2c894126",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 95088,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "3cfb03c6630331934520fa6f21a7ed250b8a703138baa998e3fc69b492324962",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 17552,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "1914cf485ddf7fd989328820d34fd92c75298e21dcba6bd21e4adcb7653a01f2",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 18751,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "c5d774eb5a0a0584c4203476d5ce60060f0f0ec69d58d224be2fdadd633242fd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10284,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5fd0504bdb949e89d4cf7736475ea2d5d1e5ac3787e4f3e395e56448f897c7f4",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 86135,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "7d5173e72fc25110f8f57cbb6a9921142d64baa408b46d12d83968c03d993216",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 23059,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "66909e84dd9ee817f6746c08938d3573315c536e97ba75c6f50642462716cf51",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 17739,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "828a7662ba3a5523405f680ae4fb143fbb682228f900451710e4180cfca6dcad",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10656,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "162c50942440b8cd1f7ea642cc3560b471e118ccfe343eef739e07cdc003b6cd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 88668,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "4dd5a762dc3ef152f1a8b37c9ba673f1a42065d311c9940786e3ed654eb68542",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 17278,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "5f5a3079ec4fdf14053117ef383cdd6bba9c6930e71e46ba0ab71c162f63372c",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 17892,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "bb12e363898b7bfd58a3d100711526d08f6b8d0b8c30b35a3cf3d479cdd3a64a",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 13137,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "dcdd1c55898360ed2d240e0a3da8eca1c8fe01125c7dfb6a83f4a67e51d67018",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 95086,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "0a527cfc815daae6d9dda41985f155cc3ea959757388a8d52aac7d2a68954f09",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 23316,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/04-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "1af1c928b4f9a67f3401879eaa3fc1bd1721d7fe99bf31ebd387d6115f2cc008",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 1907,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/04-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "b72df4c0e5b6013d748736dfb47de1b3936010da78cb9f610106eecb47d1617f",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5777,
+      "path": "runs/evaluator-loop/round1-coding/more-itertools/attempts/more-itertools-1304/attempt-002/04-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "51d2bfb2dde8d95e239937e82fdbfd14d8a4261fd39492b225fc08f18187d300",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 37502,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "0c18a77b404bca3e5c05cccb6f6cd0e6d925eeff799af203fa519541c75e6dae",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 2914,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "5a8d52bf0acb69964d69093deeb10564130a2604a1990e74fdce3cc3e438a366",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5740,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "545d2e62a2cf16b4507a6d0a5beeb521ee748f1adf16974c97c090d0d826a97c",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 40582,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "3f83d2fd93ecfca0bdc236c666a30da74343ff91b9d3ac4f2d228953867ceed5",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 20685,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "9a0ce880c53e538b15cef6d79de2a83bd88da45dfaa2050b2e6a68e6f05c6794",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10139,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "24a840166b4d60818a7d022519f71852efc8c6463d0e9dffd51e051490178280",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 176722,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "e8083b4f87c5ed7a199693fcb345a9dff16f6cfd44ac58b7f88369914bcb18b8",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 21404,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/03-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "731c5b23f9aafd29f2d96563f8dcadafadf21db0f8163f98993a8093c96ca05a",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 20581,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/03-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "c42a6a9b44dfcdb17c197b4db03cea7960995e35fb92769140a98194fa24ba9e",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10507,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/03-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "080684162cccd7f158a44e3f4fc53c740e4f0e203e6708b558eb30a0154cb1f7",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 147737,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/03-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "288e1d10cbb0ed179ed34f4379bf9fe752ab1bd9a55045c404266eb8a8780cc5",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 20753,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "352e57876a3edf187248bcfe21b04384519896d83926fe0aa8753167a7ef0873",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 21026,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "0935f2b6d54219774ad065088e2656384f3e18ee9b023e835f5f80b44f59e343",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 12989,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5902c129bfa53c5ec4677d1e5053496a533c3e8b73b912f486a65eab5af91c17",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 175988,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "4a9aa13fd8797353d93b75b606e17330c9a63089a70964f5a69a7cf5c57ec656",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 12627,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "d1b455dd2ac09cc83bb90b311f47a4f9dc8702818d45e1835301836ab868e71b",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 20684,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "9c97f5da7630d49a266415cad081a55461bd6cb8c76e55b8f9b2a70d1cd17ce0",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10128,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "68217eb6ec3fe124b41fb8d1d89120afb58400f96031ecd52d42511ad7e7c4de",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 176721,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "a62732311fc704598b617e5134bdc8f97b9dcd5405be7293d76d6535a92713d4",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 23004,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "36d074dd3d747e4b67c75bc6ac4903bc873ceebdaf8bceca3d18a35a452ba0c2",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 20581,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "6c8579faabd57d6935fdbb0551061e76d043342ec30b3feba864d8dec481a059",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10503,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "d5f4093c85cb9dd700cf5299caf785a7ac22bb59c6d15e1a78fc586f4d6c485f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 147737,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "053f34b00099925dc662937286b9d21551ee9be1319b11726d42fdb2538aae1b",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 29685,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "e453bc63ed027794f34dc5d429b993ab6a82f9605d1d64e307ebb80cd17b5064",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 21027,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "ac75f366a0e2fd996f1744b43a03f349173b6a6d4efd36b09c414228a86ad83b",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 12991,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "b87cd885ff67196f94e412abe2511d54bb181e02a3e5738695e325ec2cc15f74",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 175989,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "8991ce949caa13062468c6f3b43765d88237779d7f7ff5a9ed1fa06072267d44",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 29831,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/04-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "5b0b3b227ec31929499ffa654f22eb8102e57f65eba6413c845d9dcc035342c8",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 2914,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/04-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "195b1cab2efe9457cd3188f7f6c85ffea5f436f2aa3b1b426fe5d8fed0458d73",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5740,
+      "path": "runs/evaluator-loop/round1-coding/requests-2317/attempts/psf__requests-2317/attempt-002/04-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "801b54fc334bca8c45ea14b112287189b3c17a1b20c8d0c897b5e8c07a1bc936",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 80847,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "cadcc299236cff0d0d3668a2152d48c8796817d2787c999aa8269ab5825f17ee",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 1462,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "4621eae909f43cca12bea9f7237d62804caef5b4dead2b5fd057bf1fab2bd57c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5724,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "8a09caa02e9931d15f534553e98419e335255323062961c29830afea8295591c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 47966,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "ca5a16791b9eb06c1a527f35e5a002c7ef96b9815a8aebe35b6c87b13cd5b36b",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 18837,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "139d71b3b4ec9521026a1bdc1dc5d5132e60297504a38e33cbbb2a5c1603d685",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10121,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "64fd2b00085709396ed2c592088e820f01de677dd0a8b4accef37fab2c5613d6",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 151231,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "450a87badf25e5cc7faca9d65404559619bc93c2b8a98e01c471da950cdc48fb",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 51118,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/03-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "d80f050d1266558f96394132a4797edb03a28cff8bc289a453bc9fbcbcd13fbc",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 18763,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/03-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "714cdee2504dada4701f8cb86624679ce9d14360ae37409ebbcc0806f93f2d60",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10489,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/03-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "1b379ab8555d761da8b10a5342a5365ca20519ce2a4db7d587791c0b53138449",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 118576,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/03-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "47760e8bbe73ef458eff25393eff9ab74442ba980878b4c5f1e1469bce70ddbb",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 46044,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "4085f7c4494499c4cb1fff7644f99a4c94fbda316ad26738d532cefb0e932938",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 19201,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "6b0b8424cfc3c54e854f24ebf09f0877c23fc6ec1be64df3316fe08b815973a1",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 12971,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "54b631d2e25b92a7a8ca0689de903268d210fc9b309bcd6ea94d3fa3b1997d6f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 124154,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "5660b17cc945672c3c2227900bd7e3b3e290aceb446d3d67921443daa2d629bf",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 54341,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "2362b6310f49f2982c18f4b7cb4d011ebbce0ff5f287d0e592ff8691e4c6dd8b",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 18837,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "c28414239ccbf7cfeeb09d350935c20629396dca330138209825e96a5f2ab487",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10121,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "f328c4f495f8f4a9f4b81aaa2a15d3f0dc8847005fc816e0b7b7f5bbf77e540c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 151231,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "285c912323fc1171c18dd908b71534f4f52ed650e5b4a46721c7e43df71203c0",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 46770,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "be3f673ea66c46ffded328e02e22fd250e17a76b3a88286d8519c66b11ba9b01",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 18764,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "dc407b6bc0d397dd4428da191d1d2c8df93cb4310c450386fff1289b3d5da09c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10488,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "6458b1a2840bf94e6b055dada1d3aca2b5ae4f663b9ee230b1d0ae67cf03f5b4",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 118577,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "3fcf7d5635a2c4f98609fe99a5671d8208069f09c9a984ec00881ac4a03e8ed7",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 83213,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "668b046b718043c7d72332ef397d63190f8d517ee474d8a1c2c9ad40c609f80d",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 19202,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "0dcfee68f1716971ab257955114d28aa21aee07faaf20fc9fa0ac389cae868b5",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 12972,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5e5c68e77984785412415c8e18faf6dedd79d24f9fce3a01cc3a88083fa7625c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 124155,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "f7c18d2d2c03fa3092dcf68334e2c3dbfd194ea525b9f5c7a0868eb3e5c8223c",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 84753,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/04-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "0cb03ceb465e15eff1e93684095da82ffdeb934a8e9e3689a200e8e307d3736e",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 1462,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/04-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "e92eb6d8456a2549d6132e9c0f7658ff9e5d51165980a9609f7de3a21a4042b1",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5727,
+      "path": "runs/evaluator-loop/round1-coding/requests-1963/attempts/psf__requests-1963/attempt-002/04-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "41d885e9904f482daa8103b257eefc7985acf4860b94d9c2e46ace14f701d52d",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 18999,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "7ee7168dc67c3d263d2975659e24361bc73af06435b25bd66e93c6420f95743c",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 17744,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "3e92a0bcefecd8342f277375db5f0e5c2d10607d59827aa022c878ac6d830ac7",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10669,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "d486bb459ebe187f55b66d715040c1c7ec50d3b67afe25246ce81168ca44c5dd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 88668,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "4bd3d30382b3fbe432a2b8238d7882d094ca053604aa215c6ed387500deeb070",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 30054,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "3fe0cbbe98641a5b52e0f073ec122f6c5635f1222357a44604f0784a0f4b0dfe",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 17899,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "2c048e9d963d18a4e2e56f03c332d61e45832c6b89e79e5bdb301b5af60cbcb0",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13154,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "8b6eab4e007399940f07ca98b9e3c04bc883e9ea58e9be628b8f4f79d9d081bb",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 95088,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "3e08a1681be1b3c5028746a16059c4366f8bbf5d94edbb24cfa555fa30b00dc7",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 19857,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/03-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "e47a203ae06f9bdee878b786b24b581e2f290ef67d7cb182731ebb7680fd5267",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 1912,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/03-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "3b32020116c889f02e9401ee3f7e9aa77ef539f00b0b66e87513572234512b03",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5791,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/03-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "4d12ec46c05adaf7cc15caa20a3784c4e2f6779b97e3cd3f99eb7ec3e882b7fc",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 29548,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "542d7d50fcd3643050cd0f469ff164f081b11bf5c2d98602ec3d20e2874a1f93",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 18758,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "8968a574d5054c9f9b7ad9472589778c75b17446825f4b64d32552056270c2bd",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10299,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "1c8daccd1d92cc150c657344c5343392506ca52cf97b217181479794cd6a94fe",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 86137,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-001/04-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "da52ebb0c7101602516d9d4a1fce3d05fd6c6d74defac9d3e03149c0bfc2dd9a",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 17068,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "76022d4130c4d738ff457a358e5960806635e53efc0e4bd7f653f680201e2742",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 17898,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "5bb11ba88878ab95635bd3b52446307d8b54397441bec1dea9ba9768ff769b44",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 13153,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "57b167efdefce49827195bbefef6f9600f5735883d114833e93f9f51c98ff5ab",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 95087,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "f1dec98a2f5ba8c32f6c001c0dd2e8458389d3dbfa5677afeb43722ac65efc56",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 11913,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/02-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "0111e69230989546bf6dd0852368bca575752ba3d0fc0a3fbc2ed3a806929bb9",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 1912,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/02-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "a646fb6ee8ae3379fab08be362268b11c457b2a58119cfaeb51b9375b0193ea4",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5784,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/02-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "8dfeaf1343f3ff60b6c3713267aaee5a112c15377713c79443135434d4ff81b3",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 17334,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "ea643a8e14fb2a968470ef8d479be1bc760f8592406bf805987e9ab01c8f42be",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 18757,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "4889f5ee1ce4feff5b25edfd19732cdbb71d835d8d753792c7f9e62783b497d1",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10300,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "e30ac179ed8a1ca77d3caaed33f9bd22a905dbc838a3a3b320af0a9460252bee",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 86136,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/03-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "eb4b6770b9c60068d87a4b45ae7f0ed299a66af8f9f2c2590b2e2ae211f4349d",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 18014,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/04-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "9cb20c86270fd3c1b478aa0884da2d71f0c87ded79f5f89cdfd2d8a6da9ed075",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 17741,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/04-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "b87bd0c4686873a22e6d52e4c39dd53c3bbd0d177717d90955c9f55c95380296",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10668,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/04-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "23dedca7bc441254b4c7196dc294ad0283a2489fc6d612f9e342c5b5402033e2",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 88665,
+      "path": "runs/evaluator-loop/round1-replication/more-itertools/attempts/more-itertools-1304/attempt-002/04-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "331df6dc6757b5bff037447d9fed8e08efd74f2d00a2f6695c0e267d94feda56",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 66135,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "a5f161a7182f5dc88f64cb685b623158518e9c5b1aad3e27c7196c4c329d0172",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 20585,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "0123945c79bbbba29a7be81ecad11156ea38ff3600164240d8779353782a1a74",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10520,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "ff6f73759ca78a05933247daaac26ddd5e4d70606a5ad7463fcb2f2973145b8f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 147736,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "1977784582c99b5d21984dd86115a0478f616263999fa604e85d1e6de0fe595f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 27868,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "cde2d39221c097f6066aaffa598df4a33af14cde356ebe76cd77a8306a04a7b3",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 21030,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "1e0c9fa7fc77f780ffec3464fe755f4eb9c733f25691d2afb1010d2f7afb99f6",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13004,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "343c8becad4a649c4c398c715c9ab654a22295e2b4e9487818bd5b7be4d89abd",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 175987,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "d07d420fcb31ec07829c488895e94992d8a4dad0ad6855ecca29bc912913a295",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 32500,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/03-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "e94d7ea560ee9939187223bebc93c3eea0f5d1a6a676e2901499b5b66e2a7ae4",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 2919,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/03-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "4e3fbc23428c5e5d94a1beffcac0dd295b51c4da512d18830196bd2ec5690282",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5755,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/03-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "53f4736d7f5dd8d5db555bf3d4398531e9bf3438f4c13a5ac32109d9e4d26a40",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 60247,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "3ca7ad4bcfe244bf1502c2c5f39f13c5d509f91afd4b00fbb4494bd13b46e01f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 20690,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "b7d643879bf26f2a4e0e5b59675a418027237fa06915211229d1328d4a007727",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10155,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5c511800818b3c571cb0031211829b94d1e7af0ca7f924fcca23ed002746259f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 176722,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-001/04-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "b53a0ad5411c7c7bef11b4276320d811d89d4ba85ffa0295bedefed0b626bfae",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 14518,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "f60204dec81e25524276d2a99d37f046f6f8f5c3392ffd82e1e8a3b3f6673d38",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 21032,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "bf2bab9fb30d77f2a72230f1c811a766d6683f47350b4933fea7b173d6787bbb",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 12999,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "5adfa236093c1471a7317537f4fabbbdafcf5a5174db4f2e977e117c49c2112f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 175989,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "71bd5411d86643f10be3a62163f9a36e2de745571c88d9dc41cf0f1aa4ecb647",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 62927,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/02-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "80aa0582a19b7ac856dda4d3f29f68db2db9032ae3e98a8edf04ae33cc593140",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 2919,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/02-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "7222f4cc78fb3390ab1bf45e07e31b388e8e8c1ab65201a50c9c5bc46052202f",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5751,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/02-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "11e0c11e546bec2034cc1b04b673ec440e452f1383ab04ff42bb2ebee0ed2fde",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 31430,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "84c242a290ef8b4e6ea7bcc48ae4732c89e665e368dd1cc125c99792f4a99287",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 20690,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "ddde9ae94a36cfd875919823c862e35740d01b27fdc86c8707601132c15809b2",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10154,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "d8d0f7b839501e5db7a15b5a745a13b5e015cb829c72b21ac28bcb4d3715b19c",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 176722,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/03-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "095b3290629d60c98aefdae88eb47013c178fbb314ffa869f846ffd81fee80a5",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 35147,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/04-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "70edc29d1ba681b082be409fc6e0ad30cd3f8c40888192f72507c45530547c34",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 20587,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/04-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "a2d7938e33e11f342abe08333c8639b4b003ba97d9214353a7931c8e8275d756",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10523,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/04-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "d781e3703c001eec74c588bff085a7dfa7c420e592c56a3c86318b53502ce691",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 147738,
+      "path": "runs/evaluator-loop/round1-replication/requests-2317/attempts/psf__requests-2317/attempt-002/04-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "cc69a7c0c572a5e6d06b4faceb247c6077c093554c3d57767c308361960ece41",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 45119,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "be4efee4ce7c46703103615836a674f06c67c10fc61d680980bfbeeb1e5d7476",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 18768,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "1167b560afbade85d9318794e863fafdec63dc53760628067def2d0576d694b3",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 10500,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "666e04fbc09c7eef739e02fb9f053fe84d9c4b0e29e2e491c72918a16a784b18",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 1,
+      "bytes": 118576,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "2fd41f7c020365b400ea381e45591fee7d82654a14bd2e78272dfce80274a174",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 58914,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "b47d189320803cf94a3666c624d34c881d9f703cc01995e2da0c8cc142ade022",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 19207,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "9e9745ebcabf6dd7d55687d1a1208aa7faf884411c71047cd12137c0d86545ac",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 12987,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "3df2d944e51576ca4905792eb051f52b68ab7712fe254cf7915368f6508e2b12",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 124155,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "6bd724eea0c87e4bc45eb3902213b0033739509011f79fbe31b26ec2b0a952f5",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 92202,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/03-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "5db3b1a414946675a90bbe24deec653aad73c801f985177084a9f08878199641",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 1467,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/03-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "fd68acdf569e1650b4511981f0b0b57d2d0c2550b7afe385e6067db553fb17f5",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 1,
+      "bytes": 5739,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/03-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "3571f05c30f0e1064fa2d724b637d332684e9b153fe9ab93c594267b93eb882f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 62032,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "cc9311071bba88be735e5d17c7f4d81599f6c46f0a127f86c28ae124c1eec7dc",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 18841,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "d52948c8bdb069175b2d4099d49c3508b0ab4028eadb68d5f4233ca756d69814",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 10135,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "08b4be28461c2eb3a900e6e9391e00addf935c6dd31829c8ed72ca5d9e100557",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 1,
+      "bytes": 151230,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-001/04-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "014f20d3b74d930cafeb2a2d35e3c16c07a92c1408c92e5f843f76e7bc3b97a3",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 42277,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "d1eefa9e5f2f7befe093f98f15c558b6902d3f195bfa7c068b6faed9c746652f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 19205,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "e650e256dddeb4a6881a0a493b1e2eecbf63d226c235b0724ac752980ffaa818",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 12983,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "6426012108c5b98d309e90588f6ed3e3f03e388e57151504256a1704c1e50c5f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 124153,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "4e9fd554d54238f5878e3ac59079092ddedb9522070be83ce86e89988f58bcb4",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 82226,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/02-ordinary/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "f5930510be461e92f0ec94e5b2f8d57912166865de4911fbcca43a350d4b7a54",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 1467,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/02-ordinary/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "1292104eadc59dcd80941bfd09fb1785b1aac3c955fdc412c25235a8dd05ed9f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "ordinary",
+      "attempt": 2,
+      "bytes": 5739,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/02-ordinary/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "69c18665f1b027e9696b951087df03f0fe9011023046a8ec693fd17057b67b77",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 54340,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "26f6325d9106a6e77d98fb40002c90e8b4f3512f86fff140db599fc9bf311093",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 18842,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "1e9050233dd01b9c63a8b75b0b1b90b395eede2b6ce62e01b9b688a0e4046e01",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 10135,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "656cd7167af835e5dbe6105fc1521d36ea88cbf4edb7c7e292682c4c427c4c4d",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy",
+      "attempt": 2,
+      "bytes": 151231,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/03-greedy/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "d953ff8dad50de44908704e101dc5ffb0e683bafa5f0bd08f6b8872137dd6715",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 45556,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/04-greedy-bm25/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "035852a64ae12c3d388951169947066727349f6348108c5e3bd0b9c06d47aee0",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 18769,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/04-greedy-bm25/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "7f918fa97dd7168e882d56963b7e99267ba18147622c4cc313b53462f5ad9193",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 10505,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/04-greedy-bm25/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "97592c7fb603158534a9eada0fb7895a579762f4ad058b4e7e202672d2ee6fc9",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-bm25",
+      "attempt": 2,
+      "bytes": 118577,
+      "path": "runs/evaluator-loop/round1-replication/requests-1963/attempts/psf__requests-1963/attempt-002/04-greedy-bm25/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "249ef5003f415449b21631f3e774d171b450b7de87b84f29769da1a0a1e51c18",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 19189,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "55dd583635cda487e8e895a113184ef18ba27d5613997527b55ea87a4531be88",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 17940,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "6e82a3452d5a0fa1b1d3a33bc3c7ead4464fd6a479fa672a111f982c95dcc990",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13298,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "a49fc20967d29545822d4b3aacb7398771c9f99408a3998fac37f97bc9011d3f",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 95227,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "596e07ea63fdaef4caeb7fd053b68cd0cd2835459202a0f3679a2fb51747ac5c",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 14449,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "68673984032b25e5b2a114e07770e912deabe5f2744b10dfb366d2417f0610fe",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 17545,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "72aa3c50dc57f5495173ce25ab71ea3d1d8f7a751922b3342cdb840f725e1c4f",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 18276,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "1b5e00e83f862610010c37b1d3d93aa054caad053d79e52d5030e1ad196304ef",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 64925,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-001/02-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "ad4cb7f0fc8739d2195fbd004e4e0c7905cccde8bb2ff29f96112db26ba1b426",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 13586,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "da3399249004091576217fe9ac03d801c88416ce060ba66eb3b9a31e617c3628",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 17547,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "02cf5561748e2d56b84c11f973a3af0d9afd759f286cc66e3ad99b9c097c42ff",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 18269,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "29dfcb2c236c498ae6713622bbaf2b05bb0740df145bde3f35cd6df208557fea",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 64927,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/01-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "c88ab16d503db20f4e47b2384c4f924712864be54a6aaadb1364ca327e709c0e",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 19235,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "ad683c681333900dd9b2b676e2fe3e42ae6f0ed82b97cd22606d4f0c4c0ae63d",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 17941,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "03aaa3918b58c334a29159f83f32963a6e53045d99617be20cdafdd9e1887874",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 13299,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "0a6c7336f5a3c8e612515668e3e01406b19e7b6a0a0a442d7244353cf9940128",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 95228,
+      "path": "runs/evaluator-loop/round2-coding/more-itertools/attempts/more-itertools-1304/attempt-002/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "895e792859c9adf9058f920b5516ddfde5d190ef8e3c6da464bc6d992425687d",
+      "task_id": "more-itertools-1304"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 20196,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "b8e298586c036ed71c1b498bbdba60ce9ad8c123e432cca8567698e133b5df67",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 21073,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "037106ebcf8068a3c3b5d5259d6c1bf37b21bcbbfad857237bd434f1567ff56d",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13150,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "312cec2c51795a0f938504c07a5da466029d27e36d01337abcd6a680c284f2c1",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 176128,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "61781498ed1db4ffb429bf0ce4591a645840ed87fe18d6fc73ef203794d6ff60",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 21404,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "29f489e53f2330683d418cdf4d27f90880ced675e652cb983960b0ebee3edc28",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 22895,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "cdd5d176650871dd3ec20c743b70dec9e691983ae7fa7a75447550fd9a3b1420",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 18085,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "9b17f6b44629284f3a481ff9247d8b17064bd152c62aff31058481556fb3418c",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 76756,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-001/02-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "c7f92b88f4d3c8ed1445294fc9785439e3ecea7967b5c62b4aee35ff5d5fc3f5",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 23648,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "5a06819da52bb5f1c74d2ef6f9fd652b33da6b41c28be4ed7c22a7779a362982",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 22895,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "1f7deeac4ea131f614e00a3406c90fa607daae7d800eaa7cd6e50369eae7d983",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 18085,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "28dbecfef31bc16a051c63515c94611e8bd195d4cbff02f43065d922c2026d8b",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 76756,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/01-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "a82defe33c70b09bf59dc88cd0dce1962346da874d584fe2ce0ff8d047b903f8",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 15414,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "a4a3a9f34bb05f2482c26f0f52d038405f441164a44c19d63239a76dd50b90d4",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 21072,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "7be3197f3777791e2431d53897ff8d1e76543de9a56cea8859928942b05b6788",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 13149,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "4ad9c2a11d770212a46979d9cb64f8ef81926b5513eb37078b1c63733147fa60",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 176127,
+      "path": "runs/evaluator-loop/round2-coding/requests-2317/attempts/psf__requests-2317/attempt-002/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "e6da5a97e6eb7a3160203f8b20055b819a2381d770077839f6780c750735cf4d",
+      "task_id": "psf__requests-2317"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 57204,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "c834ffada6eca41f5ae3feca6e3072505ea5b40d76890e757d9ab38e9e71d6f8",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 19249,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "e5670c1bea02fcaeda1ff652a555bee58a09912c5ad9e0ed2f96c0327e340998",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13131,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "0c599f753edc61af6457535717d799d29f97caceb8869198f3e3ffe7c8d19c90",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 124295,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "aa6103d30734eb342352ec5b739889e57802d0dda36d28af3aeb62693d510311",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 62878,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "c6ba738eec429784f54f17802ef1c4b0517a67f0deb2a1567cc641259085bdfd",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 21424,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "d67349794d2d4e5b76c87f751f3096a7155acf3a68e692ce4fbde9c057d29173",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 18084,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "bb3a90dd32abc949e01dbe2dd82e23c48863a451fcf3d0e1cb35b56be6d08d70",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 84764,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-001/02-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "394b742a3b1ccbdd4b44abf8ea14a325d4b2b069f06bfb0472df8e197dedda25",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 58490,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "50500ddb485877aee599fa5a1b31a39ce5ed263266d5203a7ea8f7d8b6ee5224",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 21423,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "b1abdc824afc1d6b7a149da6b80c061dd106faaa22ed7400b5534a09706d9aa0",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 18083,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "7468460531f61464c98fe0b62a35d0d166571f8531b336504180f1a1d86fbbc7",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 2,
+      "bytes": 84763,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/01-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "ca2c76e8f4d2ad028c9c785f59feff8c3d741ea95828814772ab7c99c17d2c87",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 74556,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "96f0c5c280148168da62ee6318f27a37f6acb62901e6e030e2dfc349f35cb42f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 19250,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "0d45365b1bd866493349745df91718940f5917b0055a32015519e296a25a52f7",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 13133,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "94d1e48663c4595324d91122c929acdec4e16682c71e832fd87014f0cd79e289",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 2,
+      "bytes": 124296,
+      "path": "runs/evaluator-loop/round2-coding/requests-1963/attempts/psf__requests-1963/attempt-002/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "a37c08689332d438d10c6a4f27cf2216ac20829afb24f5b9d03bdeeb207e5b5f",
+      "task_id": "psf__requests-1963"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 31053,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/01-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "5252bd4bc1731f061beba28dc955a2e73b6762cec1cb1f27946ba37f5f05bc8a",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 19046,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/01-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "2158db4e2bd1a8564fc6a4f78e38e5ace39bcf80363c0cf1c7ae8df2dff8de87",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 13150,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/01-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "c4ec23034d947a918b9bf2ef9991b435ef9d1d8505b582185c0cbfb5fccd0465",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 172546,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/01-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "ba09023d7318d997b141535ad27adc6ec4df585190c20a784731426f3167624e",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 62061,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/02-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "2116fb8039d5c1373a699100d160e347bf6490204a9d2984b16a48c894c7ff53",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 23013,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/02-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "e4ed706907654c108e73e2d0d8cd4a6fc08070969e119680662f1bdd0869dfce",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 18120,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/02-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "77ca08c3ac359553acb22e841d2e3567d61f195a0acd909db87857ff43ac2125",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 95977,
+      "path": "runs/evaluator-loop/round2-coding/requests-2148/attempts/psf__requests-2148/attempt-001/02-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "1e2ac1734383ce07540cec7b45219800ab49daa06c3a8fec7a53b427e1295537",
+      "task_id": "psf__requests-2148"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 34776,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/01-greedy-focus-global/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "a966b92302267db6f62f946f3667185db440d44b306d16de371b92a480ae8c70",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 19674,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/01-greedy-focus-global/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "ff43eb7cdf41487df70a0bf4e1d7575b128152311632a344a34e10b62bb626b6",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 28728,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/01-greedy-focus-global/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "e60beaf067911e34a286c48fedceea82a9c194f88ab01c3079c7f3e441b70f97",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-focus-global",
+      "attempt": 1,
+      "bytes": 94065,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/01-greedy-focus-global/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "6d3ccfe3ee883f33c169a137f2e653d493c5f08f6d4b90a84fbb704e2c43eb92",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 29293,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/02-greedy-structure/runner.stdout.log",
+      "role": "completed_agent_tool_trajectory",
+      "sha256": "e271dfab71008dfdd592b3e1d5ffbba26045aca36d245071a29594f3d26c2a19",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 20109,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/02-greedy-structure/request.json",
+      "role": "completed_attempt_request",
+      "sha256": "b587450f56ed1c244c63116b955cc0f11b8b9cd106a7c5fc5d310ad4833b4939",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 23741,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/02-greedy-structure/record.json",
+      "role": "completed_attempt_record",
+      "sha256": "7e7fed472bf618fca538368232460b6727cef6a9b983d2fd32dc352668407254",
+      "task_id": "pytest-dev__pytest-11143"
+    },
+    {
+      "arm": "greedy-structure",
+      "attempt": 1,
+      "bytes": 94613,
+      "path": "runs/evaluator-loop/round2-coding/pytest-11143/attempts/pytest-dev__pytest-11143/attempt-001/02-greedy-structure/pack.json",
+      "role": "completed_attempt_pack_if_present",
+      "sha256": "16167809e632813acf64c22a5d982c3a8f6aead211f1a5a21693e3c409890330",
+      "task_id": "pytest-dev__pytest-11143"
+    }
+  ],
+  "notes": [
+    "Hashes cover only the two authorized result indexes, their exact referenced attempt artifacts, and two generated development spec files.",
+    "No confirmation or broad-heldout case file is used by this prototype or its screens.",
+    "File-level edits map to a candidate only when the pack contains a single selected candidate from that file."
+  ],
+  "prototype_files": [
+    {
+      "bytes": 12444,
+      "path": "experiments/evaluators-v3/utility/utility.py",
+      "sha256": "67fd08d350f630317c1b7d5a20d15f6f6b3a94792de5649c650b3c99c0bbc0cf"
+    },
+    {
+      "bytes": 11014,
+      "path": "experiments/evaluators-v3/utility/test_utility.py",
+      "sha256": "eb765c2cbde31cd7a2f1cd4a9b0c40021531642d16fa51bc5b5b645256b5884b"
+    },
+    {
+      "bytes": 9859,
+      "path": "experiments/evaluators-v3/utility/trajectory_audit.py",
+      "sha256": "5d6eb062209709581b1ff193394a573321c915dc64b29af2d27a64e362134e87"
+    },
+    {
+      "bytes": 108892,
+      "path": "experiments/evaluators-v3/utility/trajectory_audit.json",
+      "sha256": "6b643754b79866ed27c149942f51222e77ef4080a45388208af532e8e013650d"
+    },
+    {
+      "bytes": 5317,
+      "path": "experiments/evaluators-v3/utility/historical_replay.py",
+      "sha256": "d488629c359a41ab08d33b6524d1f4d3a4d6bef04e442ed55bb272b69a4dd1c0"
+    },
+    {
+      "bytes": 43644,
+      "path": "experiments/evaluators-v3/utility/historical_replay.json",
+      "sha256": "3d3cee08ae2473f84dbffafe85af04025124ef6aba9e2beb1453dcc1558b3e73"
+    },
+    {
+      "bytes": 6008,
+      "path": "experiments/evaluators-v3/utility/dev_screen.py",
+      "sha256": "525393127ac6ad442d42fdb4d339347c422fb79b1c092d0fca1a0ee0e5e497f5"
+    },
+    {
+      "bytes": 9339,
+      "path": "experiments/evaluators-v3/utility/dev_screen.json",
+      "sha256": "b9cf2464312992fa82332d7c08e53c08bec0aa732b0da2ecbd87b71566adea89"
+    },
+    {
+      "bytes": 10085,
+      "path": "experiments/evaluators-v3/utility/research.md",
+      "sha256": "52441059136e4fb021d074af14c2a532c3807e483143209bf9bfa01ca7c62cdc"
+    },
+    {
+      "bytes": 3344,
+      "path": "experiments/evaluators-v3/utility/build_manifest.py",
+      "sha256": "dcc0f03a710a8e645476c07715776f80f2010ddf911033be71e721dd14b276b4"
+    }
+  ],
+  "schema": "contextfish.utility.experiment-manifest.v1",
+  "scope": "experiments/evaluators-v3/utility"
+}

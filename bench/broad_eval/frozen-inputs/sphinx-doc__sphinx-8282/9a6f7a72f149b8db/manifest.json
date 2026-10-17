@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "2c2335bbb8af99fa132e1573bbf45dc91584d5a2",
+      "base_tree": "e6f5e1ead6126fbeed399c4eb3d5a41580412cbf",
+      "diagnostics": "Use the Python 3.9.6 executable at /tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8282/bin/python for local Python tests.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 16,
+          "selectors": 16,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8282/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "sphinx-doc__sphinx-8282",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "pyproject.toml"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sphinx.git",
+      "source_locator": "https://github.com/sphinx-doc/sphinx.git",
+      "split": "native-sphinx",
+      "task": "autodoc_typehints does not effect to overloaded callables\n**Describe the bug**\r\nautodoc_typehints does not effect to overloaded callables.\r\n\r\n**To Reproduce**\r\n\r\n```\r\n# in conf.py\r\nautodoc_typehints = 'none'\r\n```\r\n```\r\n# in index.rst\r\n.. automodule:: example\r\n   :members:\r\n   :undoc-members:\r\n```\r\n```\r\n# in example.py\r\nfrom typing import overload\r\n\r\n\r\n@overload\r\ndef foo(x: int) -> int:\r\n    ...\r\n\r\n\r\n@overload\r\ndef foo(x: float) -> float:\r\n    ...\r\n\r\n\r\ndef foo(x):\r\n    return x\r\n```\r\n\r\n**Expected behavior**\r\nAll typehints for overloaded callables are obeyed `autodoc_typehints` setting.\r\n\r\n**Your project**\r\nNo\r\n\r\n**Screenshots**\r\nNo\r\n\r\n**Environment info**\r\n- OS: Mac\r\n- Python version: 3.8.2\r\n- Sphinx version: 3.1.0dev\r\n- Sphinx extensions: sphinx.ext.autodoc\r\n- Extra tools: No\r\n\r\n**Additional context**\r\nNo\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8282/bin/python",
+        "{bench_dir}/broad_eval/sphinx/grade.py",
+        "--grader-context",
+        "sphinx-doc__sphinx-8282"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

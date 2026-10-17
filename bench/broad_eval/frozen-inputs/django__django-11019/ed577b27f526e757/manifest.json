@@ -1,0 +1,73 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "93e892bb645b16ebaf287beb5fe7f3ffe8d10408",
+      "base_tree": "f50e576e6bee48161d4cd39090f8ea39c088c100",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 11,
+          "assertion_failure_and_code_exception": 1,
+          "code_exception": 3,
+          "passed": 1
+        },
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure",
+          "assertion_failure_and_code_exception",
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [
+              "django.forms.widgets.Media.merge"
+            ],
+            "exception_class": "TypeError",
+            "production_frames": []
+          },
+          {
+            "callable_contracts": [],
+            "exception_class": "django.forms.widgets.MediaOrderConflictWarning",
+            "production_frames": [
+              "forms/widgets.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 6,
+        "official_f2p_count": 16,
+        "official_p2p_count": 58,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "d7e6fa1c9a87c8dd1308c4c6c0f6aa0a2e7b7391c8c8de1b305ea5a9d15643ca",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11019",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "caaea2cba02f5f0fecfc42f3769ba94539893514e9c5ddc9b5230f97977dabaa",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "Merging 3 or more media objects can throw unnecessary MediaOrderConflictWarnings\nDescription\n\t\nConsider the following form definition, where text-editor-extras.js depends on text-editor.js but all other JS files are independent:\nfrom django import forms\nclass ColorPicker(forms.Widget):\n\tclass Media:\n\t\tjs = ['color-picker.js']\nclass SimpleTextWidget(forms.Widget):\n\tclass Media:\n\t\tjs = ['text-editor.js']\nclass FancyTextWidget(forms.Widget):\n\tclass Media:\n\t\tjs = ['text-editor.js', 'text-editor-extras.js', 'color-picker.js']\nclass MyForm(forms.Form):\n\tbackground_color = forms.CharField(widget=ColorPicker())\n\tintro = forms.CharField(widget=SimpleTextWidget())\n\tbody = forms.CharField(widget=FancyTextWidget())\nDjango should be able to resolve the JS files for the final form into the order text-editor.js, text-editor-extras.js, color-picker.js. However, accessing MyForm().media results in:\n/projects/django/django/forms/widgets.py:145: MediaOrderConflictWarning: Detected duplicate Media files in an opposite order:\ntext-editor-extras.js\ntext-editor.js\n MediaOrderConflictWarning,\nMedia(css={}, js=['text-editor-extras.js', 'color-picker.js', 'text-editor.js'])\nThe MediaOrderConflictWarning is a result of the order that the additions happen in: ColorPicker().media + SimpleTextWidget().media produces Media(css={}, js=['color-picker.js', 'text-editor.js']), which (wrongly) imposes the constraint that color-picker.js must appear before text-editor.js.\nThe final result is particularly unintuitive here, as it's worse than the \"na\u00efve\" result produced by Django 1.11 before order-checking was added (color-picker.js, text-editor.js, text-editor-extras.js), and the pair of files reported in the warning message seems wrong too (aren't color-picker.js and text-editor.js the wrong-ordered ones?)\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11019"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

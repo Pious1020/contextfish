@@ -1,0 +1,2573 @@
+{
+  "schema": "contextfish.semantic-v3-dev-screen.v1",
+  "status": "development-only-ranking-screen; generated examples, not real heldout tasks",
+  "model": {
+    "schema": "contextfish.semantic-model-manifest.v1",
+    "model_id": "NamanAgnih0tri/code-reranker-miniLM-staqc",
+    "revision": "9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+    "license_declared_by_model_card": "Apache-2.0",
+    "model_card_url": "https://huggingface.co/NamanAgnih0tri/code-reranker-miniLM-staqc/tree/9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+    "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "training_data_claimed_by_model_card": "StaQC SCA Python question-code pairs",
+    "runtime": "Transformers AutoModelForSequenceClassification, PyTorch CPU",
+    "trust_remote_code": false,
+    "inference_network_access": false,
+    "max_model_length": 512,
+    "max_inference_length": 384,
+    "files": {
+      "config.json": {
+        "sha256": "e3210d88ec9538219084e2d22c929dff1be96656234869d360472948e4dc3b68",
+        "size": 852
+      },
+      "model.safetensors": {
+        "sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+        "size": 90866412
+      },
+      "special_tokens_map.json": {
+        "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "size": 125
+      },
+      "tokenizer.json": {
+        "sha256": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+        "size": 711649
+      },
+      "tokenizer_config.json": {
+        "sha256": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0",
+        "size": 1272
+      },
+      "vocab.txt": {
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "size": 231508
+      }
+    },
+    "license_note": "The Hub model card declares Apache-2.0. The model is third-party and fine-tuned on a dataset named in its card; this prototype preserves the author-provided provenance and does not claim an independent legal audit.",
+    "evaluation_note": "The card reports a 500-pair CoNaLa evaluation. Those self-reported numbers are not used as evidence for Contextfish performance."
+  },
+  "candidate_policies": "same baseline retrieval pool for all arms; source/cost/pin/conflict fields and order validated",
+  "ranking_metric": "weighted source-evidence recall@K where K=min(pool size,max(1,evidence requirement count)); no selector or token outcome",
+  "negative_metric": "weighted explicit-negative evidence capture within the same top-K",
+  "latency_method": "per-case wall time for evaluator API, including isolated process/model load; model load and inference are also reported separately",
+  "isolated_environment": {
+    "python": "3.12.12 (main, Feb  4 2026, 01:57:59) [Clang 21.1.4 ]",
+    "platform": "darwin",
+    "machine": "arm64",
+    "model_venv": "/tmp/contextfish-semantic-v3/.venv"
+  },
+  "development_specs": [
+    {
+      "spec_dir": "docs/evidence/evaluator-loop/fresh-specs",
+      "spec_sha256": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+      "case_ids": [
+        "exact_literal_body_vs_signature-dev-01",
+        "exact_literal_body_vs_signature-dev-02",
+        "misleading_documentation-dev-01",
+        "misleading_documentation-dev-02",
+        "cpp_caller_header_test_relations-dev-01",
+        "cpp_caller_header_test_relations-dev-02",
+        "dependency_test_complement-dev-01",
+        "dependency_test_complement-dev-02",
+        "partial_source_window-dev-01",
+        "partial_source_window-dev-02",
+        "indirect_behavior_description-dev-01",
+        "indirect_behavior_description-dev-02"
+      ]
+    },
+    {
+      "spec_dir": "docs/evidence/evaluator-loop/round2-specs",
+      "spec_sha256": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+      "case_ids": [
+        "r2-dev-01-partner-route",
+        "r2-dev-02-checkpoint-generation",
+        "r2-dev-03-grant-board-expiration",
+        "r2-dev-04-ledger-replay-window",
+        "r2-dev-05-object-key-normalization",
+        "r2-dev-06-wavemap-dependency"
+      ]
+    }
+  ],
+  "case_count": 18,
+  "aggregates": {
+    "baseline": {
+      "positive_weighted_recall_at_k_macro": 0.44186507936507935,
+      "positive_weighted_pool_availability_macro": 0.8293650793650794,
+      "negative_weighted_capture_at_k_macro": 0.3333333333333333,
+      "evaluation_seconds": {
+        "count": 18,
+        "median": 0.0,
+        "p95": 0.0,
+        "mean": 0.0
+      }
+    },
+    "structure": {
+      "positive_weighted_recall_at_k_macro": 0.7198412698412698,
+      "positive_weighted_pool_availability_macro": 0.8293650793650794,
+      "negative_weighted_capture_at_k_macro": 0.2222222222222222,
+      "evaluation_seconds": {
+        "count": 18,
+        "median": 0.0009377290261909366,
+        "p95": 0.007241333951242268,
+        "mean": 0.0021374258988847337
+      }
+    },
+    "focus": {
+      "positive_weighted_recall_at_k_macro": 0.7198412698412698,
+      "positive_weighted_pool_availability_macro": 0.8293650793650794,
+      "negative_weighted_capture_at_k_macro": 0.2222222222222222,
+      "evaluation_seconds": {
+        "count": 18,
+        "median": 0.0012818335089832544,
+        "p95": 0.007454708102159202,
+        "mean": 0.0024316642860261104
+      }
+    },
+    "semantic": {
+      "positive_weighted_recall_at_k_macro": 0.5505952380952381,
+      "positive_weighted_pool_availability_macro": 0.8293650793650794,
+      "negative_weighted_capture_at_k_macro": 0.3333333333333333,
+      "evaluation_seconds": {
+        "count": 18,
+        "median": 1.6135363965295255,
+        "p95": 1.6557744999881834,
+        "mean": 1.5222486389425791
+      },
+      "subprocess_wall_seconds": {
+        "count": 18,
+        "median": 1.6097511460538954,
+        "p95": 1.6538217500783503,
+        "mean": 1.5182008450178222
+      },
+      "model_load_seconds": {
+        "count": 18,
+        "median": 1.2989866874995641,
+        "p95": 1.3554667088901624,
+        "mean": 1.2383644051539402
+      },
+      "inference_seconds": {
+        "count": 18,
+        "median": 0.03730870847357437,
+        "p95": 0.0830730409361422,
+        "mean": 0.04388029623078182
+      }
+    }
+  },
+  "mandatory_pin_adversarial_check": {
+    "status": "passed",
+    "pinned_candidate_id": "s-2669254ad5412e8cb02254fa",
+    "candidate_pool_sha256": "adf96161420582f6a4d6e76b0c4cc2b0e13f940ce12f3692c8320219ac215c39"
+  },
+  "cases": [
+    {
+      "id": "exact_literal_body_vs_signature-dev-01",
+      "split": "development",
+      "archetype": "exact_literal_body_vs_signature",
+      "budget": 1050,
+      "retrieval_seconds": 0.029827791964635253,
+      "candidate_pool_sha256": "9318043c57b4f9636a7070df4206f49c54f97d847372575171e0b1dc0ff98385",
+      "candidate_count": 4,
+      "positive_evidence_count": 1,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0,
+          "top_k": 1,
+          "top_ids": [
+            "s-2669254ad5412e8cb02254fa"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0008312909631058574,
+          "top_k": 1,
+          "top_ids": [
+            "s-eb672975e527b813ce62f313"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0012511670356616378,
+          "top_k": 1,
+          "top_ids": [
+            "s-eb672975e527b813ce62f313"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 1.6557744999881834,
+          "top_k": 1,
+          "top_ids": [
+            "s-2669254ad5412e8cb02254fa"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6539382920600474,
+            "model_load": 1.3883705000625923,
+            "inference": 0.01765120809432119
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-2669254ad5412e8cb02254fa",
+          "path": "src/signature_catalog.py",
+          "kind": "function",
+          "value": 598,
+          "mandatory": false,
+          "covers": [
+            "catalog",
+            "fallback",
+            "reply",
+            "mosaic"
+          ]
+        },
+        {
+          "id": "s-f0b8db0cd13af9ccfc32794d",
+          "path": "src/signature_catalog.py",
+          "kind": "signature",
+          "value": 418,
+          "mandatory": false,
+          "covers": [
+            "catalog",
+            "fallback",
+            "reply",
+            "mosaic"
+          ]
+        },
+        {
+          "id": "s-eb672975e527b813ce62f313",
+          "path": "src/dispatch.py",
+          "kind": "function",
+          "value": 375,
+          "mandatory": false,
+          "covers": [
+            "mode",
+            "archive",
+            "mosaic"
+          ]
+        },
+        {
+          "id": "s-ffa9cde0707a895ff78220c4",
+          "path": "src/dispatch.py",
+          "kind": "signature",
+          "value": 26,
+          "mandatory": false,
+          "covers": [
+            "mode"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exact_literal_body_vs_signature-dev-02",
+      "split": "development",
+      "archetype": "exact_literal_body_vs_signature",
+      "budget": 1050,
+      "retrieval_seconds": 0.030792500008828938,
+      "candidate_pool_sha256": "a0f4eb8c754fee4f48005f07370d862876bb435677ca0871c3de05e1018b5808",
+      "candidate_count": 2,
+      "positive_evidence_count": 1,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0,
+          "top_k": 1,
+          "top_ids": [
+            "s-aafb522324ad6ccf47fbd127"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0004045419627800584,
+          "top_k": 1,
+          "top_ids": [
+            "s-74d53f9b403f1ffd49247622"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0006284170085564256,
+          "top_k": 1,
+          "top_ids": [
+            "s-74d53f9b403f1ffd49247622"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 1.5618014159845188,
+          "top_k": 1,
+          "top_ids": [
+            "s-74d53f9b403f1ffd49247622"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5606462090509012,
+            "model_load": 1.2997594160260633,
+            "inference": 0.011372833047062159
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-74d53f9b403f1ffd49247622",
+          "path": "src/dispatch.py",
+          "kind": "function",
+          "value": 602,
+          "mandatory": false,
+          "covers": [
+            "archive",
+            "tideline"
+          ]
+        },
+        {
+          "id": "s-aafb522324ad6ccf47fbd127",
+          "path": "docs/protocol.md",
+          "kind": "text",
+          "value": 16,
+          "mandatory": false,
+          "covers": [
+            "response"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "misleading_documentation-dev-01",
+      "split": "development",
+      "archetype": "misleading_documentation",
+      "budget": 1050,
+      "retrieval_seconds": 0.030158374924212694,
+      "candidate_pool_sha256": "3f25b601c424062bfe4aa508747b2395b58cbf4917a953b3441ecc385176abac",
+      "candidate_count": 6,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-b2c2e043083ac52f7c142670",
+            "s-bdb6cab4762099c1e63d21b9"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.000794833991676569,
+          "top_k": 2,
+          "top_ids": [
+            "s-f114faa579cb7e85bcd8ad50",
+            "s-b2c2e043083ac52f7c142670"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.0011101251002401114,
+          "top_k": 2,
+          "top_ids": [
+            "s-f114faa579cb7e85bcd8ad50",
+            "s-b2c2e043083ac52f7c142670"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.6,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 1.5894826669245958,
+          "top_k": 2,
+          "top_ids": [
+            "s-bdb6cab4762099c1e63d21b9",
+            "s-b2c2e043083ac52f7c142670"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5873979170573875,
+            "model_load": 1.3077649999177083,
+            "inference": 0.028981750016100705
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-bdb6cab4762099c1e63d21b9",
+          "path": "docs/alias-format.md",
+          "kind": "text",
+          "value": 479,
+          "mandatory": false,
+          "covers": [
+            "guide",
+            "spaces"
+          ]
+        },
+        {
+          "id": "s-b2c2e043083ac52f7c142670",
+          "path": "src/aliases.py",
+          "kind": "function",
+          "value": 400,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-f114faa579cb7e85bcd8ad50",
+          "path": "tests/test_aliases.py",
+          "kind": "function",
+          "value": 347,
+          "mandatory": false,
+          "covers": [
+            "amber"
+          ]
+        },
+        {
+          "id": "s-19b203d8c2bee6a2187229fb",
+          "path": "src/aliases.py",
+          "kind": "signature",
+          "value": 284,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-320833d664f27caf096291e2",
+          "path": "tests/test_aliases.py",
+          "kind": "signature",
+          "value": 100,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-f0d62898a75f3edd17ce0636",
+          "path": "tests/test_aliases.py",
+          "kind": "import",
+          "value": 36,
+          "mandatory": false,
+          "covers": [
+            "aliases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "misleading_documentation-dev-02",
+      "split": "development",
+      "archetype": "misleading_documentation",
+      "budget": 1050,
+      "retrieval_seconds": 0.030246041947975755,
+      "candidate_pool_sha256": "033e3e3a36f1777854577cc31fe3934ac18af5a034bfedf73ad11498ecdbd978",
+      "candidate_count": 5,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-d81c1d92b4db231de73a5345",
+            "s-61287131924782c2bcedbde6"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.0006891250377520919,
+          "top_k": 2,
+          "top_ids": [
+            "s-fbd89999916a9cd216767987",
+            "s-d81c1d92b4db231de73a5345"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.0009029170032590628,
+          "top_k": 2,
+          "top_ids": [
+            "s-fbd89999916a9cd216767987",
+            "s-d81c1d92b4db231de73a5345"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 1.603016166947782,
+          "top_k": 2,
+          "top_ids": [
+            "s-d81c1d92b4db231de73a5345",
+            "s-fbd89999916a9cd216767987"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.601107458001934,
+            "model_load": 1.3102641670266166,
+            "inference": 0.023990334011614323
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-d81c1d92b4db231de73a5345",
+          "path": "docs/alias-format.md",
+          "kind": "text",
+          "value": 463,
+          "mandatory": false,
+          "covers": [
+            "guide"
+          ]
+        },
+        {
+          "id": "s-fbd89999916a9cd216767987",
+          "path": "tests/test_aliases.py",
+          "kind": "function",
+          "value": 459,
+          "mandatory": false,
+          "covers": [
+            "birch",
+            "normalize"
+          ]
+        },
+        {
+          "id": "s-9bc7d58ddc0658a49033bd13",
+          "path": "src/aliases.py",
+          "kind": "function",
+          "value": 246,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-d5aaa88924123657af428fad",
+          "path": "src/aliases.py",
+          "kind": "signature",
+          "value": 124,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-61287131924782c2bcedbde6",
+          "path": "tests/test_aliases.py",
+          "kind": "import",
+          "value": 18,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "cpp_caller_header_test_relations-dev-01",
+      "split": "development",
+      "archetype": "cpp_caller_header_test_relations",
+      "budget": 1050,
+      "retrieval_seconds": 0.03393441601656377,
+      "candidate_pool_sha256": "2a5b8645b317c9dad2980ea04c7ad034aa4d0f849f2de0588a3f55294fa1d7b9",
+      "candidate_count": 7,
+      "positive_evidence_count": 3,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.2857142857142857,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0,
+          "top_k": 3,
+          "top_ids": [
+            "s-afba9c81338c9b4c4a31d1ae",
+            "s-b92df48aa664e6c16ef2d754",
+            "s-4e77b15fb8ceccb03b4a19ed"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0007726249750703573,
+          "top_k": 3,
+          "top_ids": [
+            "s-ba0f6bce5148a05758116f81",
+            "s-afba9c81338c9b4c4a31d1ae",
+            "s-b92df48aa664e6c16ef2d754"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0009620829951018095,
+          "top_k": 3,
+          "top_ids": [
+            "s-ba0f6bce5148a05758116f81",
+            "s-afba9c81338c9b4c4a31d1ae",
+            "s-b92df48aa664e6c16ef2d754"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 1.6448811669833958,
+          "top_k": 3,
+          "top_ids": [
+            "s-afba9c81338c9b4c4a31d1ae",
+            "s-ba0f6bce5148a05758116f81",
+            "s-ba4b07f9f0c1161ec148d62f"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6425265829311684,
+            "model_load": 1.3554667088901624,
+            "inference": 0.033624582923948765
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-afba9c81338c9b4c4a31d1ae",
+          "path": "docs/delta-writer.md",
+          "kind": "text",
+          "value": 527,
+          "mandatory": false,
+          "covers": [
+            "active",
+            "declaration",
+            "forward",
+            "status"
+          ]
+        },
+        {
+          "id": "s-ba0f6bce5148a05758116f81",
+          "path": "src/delta_writer.cpp",
+          "kind": "function",
+          "value": 487,
+          "mandatory": false,
+          "covers": [
+            "append",
+            "flush"
+          ]
+        },
+        {
+          "id": "s-ba4b07f9f0c1161ec148d62f",
+          "path": "src/delta_writer.cpp",
+          "kind": "namespace",
+          "value": 367,
+          "mandatory": false,
+          "covers": [
+            "append"
+          ]
+        },
+        {
+          "id": "s-b92df48aa664e6c16ef2d754",
+          "path": "include/delta_types.hpp",
+          "kind": "declaration",
+          "value": 286,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-4e77b15fb8ceccb03b4a19ed",
+          "path": "include/delta_types.hpp",
+          "kind": "namespace",
+          "value": 216,
+          "mandatory": false,
+          "covers": [
+            "sequence"
+          ]
+        },
+        {
+          "id": "s-2870886e96085f7a54e4fbbc",
+          "path": "tests/delta_writer_test.cpp",
+          "kind": "function",
+          "value": 96,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-9e40674d05e31ef6a3020791",
+          "path": "include/delta_types.hpp",
+          "kind": "class",
+          "value": 64,
+          "mandatory": false,
+          "covers": [
+            "sequence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cpp_caller_header_test_relations-dev-02",
+      "split": "development",
+      "archetype": "cpp_caller_header_test_relations",
+      "budget": 1050,
+      "retrieval_seconds": 0.03256079100538045,
+      "candidate_pool_sha256": "2554a397e346ae8c00d1ea8b1535c3fbc8b036adb69ad631e0f310ec522ae30b",
+      "candidate_count": 7,
+      "positive_evidence_count": 3,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0,
+          "top_k": 3,
+          "top_ids": [
+            "s-76f842fee115559d8b93858e",
+            "s-85f6def8744e04107e6af315",
+            "s-1b6247028b91eb325cb08d7b"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.000751167070120573,
+          "top_k": 3,
+          "top_ids": [
+            "s-6a3622e00a994f6ec4cd40cb",
+            "s-76f842fee115559d8b93858e",
+            "s-85f6def8744e04107e6af315"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0009260830702260137,
+          "top_k": 3,
+          "top_ids": [
+            "s-6a3622e00a994f6ec4cd40cb",
+            "s-76f842fee115559d8b93858e",
+            "s-85f6def8744e04107e6af315"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 1.6185558330034837,
+          "top_k": 3,
+          "top_ids": [
+            "s-76f842fee115559d8b93858e",
+            "s-6a3622e00a994f6ec4cd40cb",
+            "s-1b6247028b91eb325cb08d7b"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6162105420371518,
+            "model_load": 1.3239861669717357,
+            "inference": 0.03572341694962233
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-76f842fee115559d8b93858e",
+          "path": "docs/delta-writer.md",
+          "kind": "text",
+          "value": 527,
+          "mandatory": false,
+          "covers": [
+            "active",
+            "declaration",
+            "forward",
+            "status"
+          ]
+        },
+        {
+          "id": "s-6a3622e00a994f6ec4cd40cb",
+          "path": "src/delta_writer.cpp",
+          "kind": "function",
+          "value": 487,
+          "mandatory": false,
+          "covers": [
+            "append",
+            "flush"
+          ]
+        },
+        {
+          "id": "s-1b6247028b91eb325cb08d7b",
+          "path": "src/delta_writer.cpp",
+          "kind": "namespace",
+          "value": 367,
+          "mandatory": false,
+          "covers": [
+            "append"
+          ]
+        },
+        {
+          "id": "s-7cf6efe59b377ef723081717",
+          "path": "tests/delta_writer_test.cpp",
+          "kind": "function",
+          "value": 246,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-910a4ad28ab3c82968bc57a3",
+          "path": "include/delta_types.hpp",
+          "kind": "namespace",
+          "value": 216,
+          "mandatory": false,
+          "covers": [
+            "sequence"
+          ]
+        },
+        {
+          "id": "s-85f6def8744e04107e6af315",
+          "path": "include/delta_types.hpp",
+          "kind": "declaration",
+          "value": 136,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-e02d26ed505cc5b06e402223",
+          "path": "include/delta_types.hpp",
+          "kind": "class",
+          "value": 64,
+          "mandatory": false,
+          "covers": [
+            "sequence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dependency_test_complement-dev-01",
+      "split": "development",
+      "archetype": "dependency_test_complement",
+      "budget": 1050,
+      "retrieval_seconds": 0.03125462494790554,
+      "candidate_pool_sha256": "e2942487c1447c36d0b0148adca7d2aa5a703194c248dd8633acf9bfd82fd1db",
+      "candidate_count": 7,
+      "positive_evidence_count": 3,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0,
+          "top_k": 3,
+          "top_ids": [
+            "s-b278456c825f252ba62758a4",
+            "s-b2a3994be601be55b06c3654",
+            "s-c806a2b9dbed99e2f1f2f39d"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0010441670892760158,
+          "top_k": 3,
+          "top_ids": [
+            "s-b278456c825f252ba62758a4",
+            "s-b2a3994be601be55b06c3654",
+            "s-c806a2b9dbed99e2f1f2f39d"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.001312499982304871,
+          "top_k": 3,
+          "top_ids": [
+            "s-b278456c825f252ba62758a4",
+            "s-b2a3994be601be55b06c3654",
+            "s-c806a2b9dbed99e2f1f2f39d"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 1.6292375420453027,
+          "top_k": 3,
+          "top_ids": [
+            "s-b278456c825f252ba62758a4",
+            "s-66f78f485ae73c24105ab6c3",
+            "s-b2a3994be601be55b06c3654"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6263387079816312,
+            "model_load": 1.3194527920568362,
+            "inference": 0.039936791989021
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-b278456c825f252ba62758a4",
+          "path": "tests/test_decoder.py",
+          "kind": "function",
+          "value": 702,
+          "mandatory": false,
+          "covers": [
+            "bad",
+            "record",
+            "trailer",
+            "valueerror",
+            "value"
+          ]
+        },
+        {
+          "id": "s-66f78f485ae73c24105ab6c3",
+          "path": "tests/test_decoder.py",
+          "kind": "signature",
+          "value": 449,
+          "mandatory": false,
+          "covers": [
+            "bad",
+            "trailer"
+          ]
+        },
+        {
+          "id": "s-b2a3994be601be55b06c3654",
+          "path": "src/decoder.py",
+          "kind": "function",
+          "value": 395,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-f22604ad460d893a53e5cb66",
+          "path": "src/decoder.py",
+          "kind": "signature",
+          "value": 254,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-b1e93584a6fb229e2869cc98",
+          "path": "src/decoder.py",
+          "kind": "import",
+          "value": 205,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-c806a2b9dbed99e2f1f2f39d",
+          "path": "tests/test_decoder.py",
+          "kind": "import",
+          "value": 135,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-b25a833873d06c388b04aa44",
+          "path": "README.md",
+          "kind": "text",
+          "value": 8,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "dependency_test_complement-dev-02",
+      "split": "development",
+      "archetype": "dependency_test_complement",
+      "budget": 1050,
+      "retrieval_seconds": 0.03567245800513774,
+      "candidate_pool_sha256": "8364a270008b0af33e32075a3bd16685dac100c8f7813c165ef1751183d57523",
+      "candidate_count": 7,
+      "positive_evidence_count": 3,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0,
+          "top_k": 3,
+          "top_ids": [
+            "s-f937fcfd7f9fc4aa98d568b5",
+            "s-c1ea5d7ef638ce6445a0bd1b",
+            "s-3e9d3a06b209aafbff5dc856"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0010571670718491077,
+          "top_k": 3,
+          "top_ids": [
+            "s-f937fcfd7f9fc4aa98d568b5",
+            "s-c1ea5d7ef638ce6445a0bd1b",
+            "s-3e9d3a06b209aafbff5dc856"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 0.0013469159603118896,
+          "top_k": 3,
+          "top_ids": [
+            "s-f937fcfd7f9fc4aa98d568b5",
+            "s-c1ea5d7ef638ce6445a0bd1b",
+            "s-3e9d3a06b209aafbff5dc856"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "positive_weighted_pool_availability": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 7,
+          "evaluation_seconds": 1.6089768341043964,
+          "top_k": 3,
+          "top_ids": [
+            "s-f937fcfd7f9fc4aa98d568b5",
+            "s-db4e66cd428015724e15f8b9",
+            "s-c1ea5d7ef638ce6445a0bd1b"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6063075840938836,
+            "model_load": 1.3186790000181645,
+            "inference": 0.03889399999752641
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-f937fcfd7f9fc4aa98d568b5",
+          "path": "tests/test_decoder.py",
+          "kind": "function",
+          "value": 702,
+          "mandatory": false,
+          "covers": [
+            "bad",
+            "record",
+            "trailer",
+            "valueerror",
+            "value"
+          ]
+        },
+        {
+          "id": "s-db4e66cd428015724e15f8b9",
+          "path": "tests/test_decoder.py",
+          "kind": "signature",
+          "value": 449,
+          "mandatory": false,
+          "covers": [
+            "bad",
+            "trailer"
+          ]
+        },
+        {
+          "id": "s-c1ea5d7ef638ce6445a0bd1b",
+          "path": "src/decoder.py",
+          "kind": "function",
+          "value": 395,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-583cd08d95dcf56f3d6dc0f3",
+          "path": "src/decoder.py",
+          "kind": "signature",
+          "value": 254,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-fc2d0cf0a393c2809d5f506e",
+          "path": "src/decoder.py",
+          "kind": "import",
+          "value": 205,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-3e9d3a06b209aafbff5dc856",
+          "path": "tests/test_decoder.py",
+          "kind": "import",
+          "value": 135,
+          "mandatory": false,
+          "covers": [
+            "record"
+          ]
+        },
+        {
+          "id": "s-1e33930a8a61ea0076eaf0fa",
+          "path": "README.md",
+          "kind": "text",
+          "value": 8,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "partial_source_window-dev-01",
+      "split": "development",
+      "archetype": "partial_source_window",
+      "budget": 2400,
+      "retrieval_seconds": 0.03619954106397927,
+      "candidate_pool_sha256": "e707f15fe4ec5bef21ede7c8bc7e3cb8841a5619036414f233e5e7bf5fd9228d",
+      "candidate_count": 4,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-8e3b6272c4abe8585be51d2d",
+            "s-ca00b6d5f54d1f7cb048fef0"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0007052919827401638,
+          "top_k": 2,
+          "top_ids": [
+            "s-8e3b6272c4abe8585be51d2d",
+            "s-32d8820f982d97b8edf5cbb4"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 0.0009343329584226012,
+          "top_k": 2,
+          "top_ids": [
+            "s-8e3b6272c4abe8585be51d2d",
+            "s-32d8820f982d97b8edf5cbb4"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 4,
+          "evaluation_seconds": 1.5714815419632941,
+          "top_k": 2,
+          "top_ids": [
+            "s-8e3b6272c4abe8585be51d2d",
+            "s-ca00b6d5f54d1f7cb048fef0"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5691780840279534,
+            "model_load": 1.2953651249408722,
+            "inference": 0.02306908299215138
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-8e3b6272c4abe8585be51d2d",
+          "path": "tests/test_lease_window.py",
+          "kind": "function",
+          "value": 568,
+          "mandatory": false,
+          "covers": [
+            "snapshot",
+            "zero",
+            "lease"
+          ]
+        },
+        {
+          "id": "s-ca00b6d5f54d1f7cb048fef0",
+          "path": "tests/test_lease_window.py",
+          "kind": "signature",
+          "value": 337,
+          "mandatory": false,
+          "covers": [
+            "snapshot",
+            "zero"
+          ]
+        },
+        {
+          "id": "s-32d8820f982d97b8edf5cbb4",
+          "path": "docs/lease-window.md",
+          "kind": "text",
+          "value": 165,
+          "mandatory": false,
+          "covers": [
+            "zero"
+          ]
+        },
+        {
+          "id": "s-9e7d5e9acc968f68475316bf",
+          "path": "src/lease_window.py",
+          "kind": "signature",
+          "value": 9,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "partial_source_window-dev-02",
+      "split": "development",
+      "archetype": "partial_source_window",
+      "budget": 2400,
+      "retrieval_seconds": 0.036896832985803485,
+      "candidate_pool_sha256": "a81bab44a8a68f75ccf37ec32b0380d4cd5ba97f705d146d7579636484c736c9",
+      "candidate_count": 5,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-509829de3c43203859eebbea",
+            "s-85fd343a6b6a46b660cc8db9"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.007241333951242268,
+          "top_k": 2,
+          "top_ids": [
+            "s-72b8b11fa538937016a05003",
+            "s-85fd343a6b6a46b660cc8db9"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 0.007454708102159202,
+          "top_k": 2,
+          "top_ids": [
+            "s-72b8b11fa538937016a05003",
+            "s-85fd343a6b6a46b660cc8db9"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 5,
+          "evaluation_seconds": 1.6322822499787435,
+          "top_k": 2,
+          "top_ids": [
+            "s-72b8b11fa538937016a05003",
+            "s-ef8e2d4545a7c8fd006d94e0"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.621683125034906,
+            "model_load": 1.292890208074823,
+            "inference": 0.0830730409361422
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-72b8b11fa538937016a05003",
+          "path": "tests/test_lease_window.py",
+          "kind": "function",
+          "value": 628,
+          "mandatory": false,
+          "covers": [
+            "now",
+            "release",
+            "schedule",
+            "zero"
+          ]
+        },
+        {
+          "id": "s-ef8e2d4545a7c8fd006d94e0",
+          "path": "docs/lease-window.md",
+          "kind": "text",
+          "value": 370,
+          "mandatory": false,
+          "covers": [
+            "creation",
+            "timestamp",
+            "zero"
+          ]
+        },
+        {
+          "id": "s-85fd343a6b6a46b660cc8db9",
+          "path": "src/lease_window.py",
+          "kind": "function",
+          "value": 336,
+          "mandatory": false,
+          "covers": [
+            "now",
+            "release",
+            "schedule",
+            "waiting"
+          ]
+        },
+        {
+          "id": "s-509829de3c43203859eebbea",
+          "path": "src/lease_window.py",
+          "kind": "signature",
+          "value": 154,
+          "mandatory": false,
+          "covers": [
+            "now",
+            "release",
+            "schedule"
+          ]
+        },
+        {
+          "id": "s-1113aa4289c6f6dfb12db4fe",
+          "path": "tests/test_lease_window.py",
+          "kind": "signature",
+          "value": 129,
+          "mandatory": false,
+          "covers": [
+            "zero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect_behavior_description-dev-01",
+      "split": "development",
+      "archetype": "indirect_behavior_description",
+      "budget": 1050,
+      "retrieval_seconds": 0.031386249931529164,
+      "candidate_pool_sha256": "834b705db859ae8359d687d99fdcd5ac4e6eb78b669b794364b96879febb1f6e",
+      "candidate_count": 2,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-ede2dfee687a3759b772006b",
+            "s-fa3da6482933472c15c934fe"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0005009579472243786,
+          "top_k": 2,
+          "top_ids": [
+            "s-ede2dfee687a3759b772006b",
+            "s-fa3da6482933472c15c934fe"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 0.0007495830068364739,
+          "top_k": 2,
+          "top_ids": [
+            "s-ede2dfee687a3759b772006b",
+            "s-fa3da6482933472c15c934fe"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 2,
+          "evaluation_seconds": 1.543857290991582,
+          "top_k": 2,
+          "top_ids": [
+            "s-ede2dfee687a3759b772006b",
+            "s-fa3da6482933472c15c934fe"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5425210000248626,
+            "model_load": 1.2945201660040766,
+            "inference": 0.013252458069473505
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-ede2dfee687a3759b772006b",
+          "path": "tests/test_grant_export.py",
+          "kind": "signature",
+          "value": 491,
+          "mandatory": false,
+          "covers": [
+            "zero"
+          ]
+        },
+        {
+          "id": "s-fa3da6482933472c15c934fe",
+          "path": "tests/test_grant_export.py",
+          "kind": "function",
+          "value": 56,
+          "mandatory": false,
+          "covers": [
+            "zero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirect_behavior_description-dev-02",
+      "split": "development",
+      "archetype": "indirect_behavior_description",
+      "budget": 1050,
+      "retrieval_seconds": 0.03213545901235193,
+      "candidate_pool_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "candidate_count": 0,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 0,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": []
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 0,
+          "evaluation_seconds": 0.0001056670444086194,
+          "top_k": 2,
+          "top_ids": []
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 0,
+          "evaluation_seconds": 0.00025454198475927114,
+          "top_k": 2,
+          "top_ids": []
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.0,
+          "positive_weighted_pool_availability": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 0,
+          "evaluation_seconds": 0.00039616692811250687,
+          "top_k": 2,
+          "top_ids": [],
+          "model_latency_seconds": {
+            "subprocess_wall": 0.0,
+            "model_load": 0.0,
+            "inference": 0.0
+          }
+        }
+      },
+      "semantic_ranked_candidates": []
+    },
+    {
+      "id": "r2-dev-01-partner-route",
+      "split": "development",
+      "archetype": "stub_default_vs_runtime_branch",
+      "budget": 1050,
+      "retrieval_seconds": 0.030337166041135788,
+      "candidate_pool_sha256": "c57ea1947416f3e6438e45b183ba4bbb4a59a9b44cdee9229ac8c7f31b67af69",
+      "candidate_count": 16,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 2,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 16,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-b6af0a2bab60757e5230df2e",
+            "s-f47fea380fe6b1fe3521d8e9"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 16,
+          "evaluation_seconds": 0.00238995801191777,
+          "top_k": 2,
+          "top_ids": [
+            "s-b6af0a2bab60757e5230df2e",
+            "s-e8ef389db2198350723722be"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 16,
+          "evaluation_seconds": 0.0027357079088687897,
+          "top_k": 2,
+          "top_ids": [
+            "s-b6af0a2bab60757e5230df2e",
+            "s-e8ef389db2198350723722be"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 16,
+          "evaluation_seconds": 1.6180959589546546,
+          "top_k": 2,
+          "top_ids": [
+            "s-e8ef389db2198350723722be",
+            "s-b6af0a2bab60757e5230df2e"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.613194708013907,
+            "model_load": 1.298213958973065,
+            "inference": 0.08099641604349017
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-e8ef389db2198350723722be",
+          "path": "src/intake_routes.py",
+          "kind": "function",
+          "value": 643,
+          "mandatory": false,
+          "covers": [
+            "partner",
+            "review",
+            "sftp",
+            "vault"
+          ]
+        },
+        {
+          "id": "s-b6af0a2bab60757e5230df2e",
+          "path": "tests/test_intake_routes.py",
+          "kind": "function",
+          "value": 639,
+          "mandatory": false,
+          "covers": [
+            "intake",
+            "partner",
+            "sftp",
+            "vault"
+          ]
+        },
+        {
+          "id": "s-0431ab115b5d79f4a8bc65e6",
+          "path": "src/intake_routes.pyi",
+          "kind": "function",
+          "value": 474,
+          "mandatory": false,
+          "covers": [
+            "default"
+          ]
+        },
+        {
+          "id": "s-b98be299bffd862dab93dac7",
+          "path": "src/intake_routes.pyi",
+          "kind": "signature",
+          "value": 464,
+          "mandatory": false,
+          "covers": [
+            "default"
+          ]
+        },
+        {
+          "id": "s-f47fea380fe6b1fe3521d8e9",
+          "path": "tests/test_intake_routes.py",
+          "kind": "signature",
+          "value": 376,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-056fbf33d4f7537fcdd60ec0",
+          "path": "tests/test_intake_routes.py",
+          "kind": "function",
+          "value": 351,
+          "mandatory": false,
+          "covers": [
+            "intake"
+          ]
+        },
+        {
+          "id": "s-61a2172375b4be3c3f293c37",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "value": 316,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-0284300d22196587f62122be",
+          "path": "docs/intake-routing.md",
+          "kind": "text",
+          "value": 305,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-2df91122a6dc69118b7a1ba7",
+          "path": "tests/test_intake_routes.py",
+          "kind": "import",
+          "value": 245,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-d927486d224b71cb38cbfcb9",
+          "path": "tests/test_intake_routes.py",
+          "kind": "signature",
+          "value": 191,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-502f568e9b9fb69cb16d6fe3",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "value": 190,
+          "mandatory": false,
+          "covers": [
+            "lane"
+          ]
+        },
+        {
+          "id": "s-ed4b4a033ea9dea4d241ce14",
+          "path": "src/intake_routes.py",
+          "kind": "function",
+          "value": 177,
+          "mandatory": false,
+          "covers": [
+            "lane"
+          ]
+        },
+        {
+          "id": "s-ee46da796b2af1a31b5f421d",
+          "path": "src/intake_routes.pyi",
+          "kind": "signature",
+          "value": 103,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-a0ff0374227aba8a366891fe",
+          "path": "src/intake_routes.py",
+          "kind": "class",
+          "value": 81,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-8c1553c4c18ad5df83cdac72",
+          "path": "src/intake_routes.pyi",
+          "kind": "class",
+          "value": 52,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-fdd610ea87ce84da89be9dd0",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "value": 13,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-02-checkpoint-generation",
+      "split": "development",
+      "archetype": "diagnostic_line_and_expression",
+      "budget": 1050,
+      "retrieval_seconds": 0.03313254099339247,
+      "candidate_pool_sha256": "7c84fadbdfb837b18c80432eb35f88432f4791bfbaedc5378f3dfe191d7ec444",
+      "candidate_count": 10,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 2,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-d4cb919b3316b0846b52982f",
+            "s-1d52ff67f1b486d30b5a5520"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.0023625410394743085,
+          "top_k": 2,
+          "top_ids": [
+            "s-d4cb919b3316b0846b52982f",
+            "s-1d52ff67f1b486d30b5a5520"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.0030025000451132655,
+          "top_k": 2,
+          "top_ids": [
+            "s-d4cb919b3316b0846b52982f",
+            "s-1d52ff67f1b486d30b5a5520"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 1.6401067500701174,
+          "top_k": 2,
+          "top_ids": [
+            "s-d4cb919b3316b0846b52982f",
+            "s-1d52ff67f1b486d30b5a5520"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6356746669625863,
+            "model_load": 1.2947837499668822,
+            "inference": 0.08069404202979058
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-d4cb919b3316b0846b52982f",
+          "path": "src/checkpoint_label.py",
+          "kind": "function",
+          "value": 1000,
+          "mandatory": false,
+          "covers": [
+            "decode",
+            "decode_checkpoint_generation",
+            "checkpoint",
+            "decimal",
+            "generation",
+            "label",
+            "must",
+            "value"
+          ]
+        },
+        {
+          "id": "s-1d52ff67f1b486d30b5a5520",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "function",
+          "value": 920,
+          "mandatory": false,
+          "covers": [
+            "decode",
+            "decode_checkpoint_generation",
+            "checkpoint",
+            "generation",
+            "must",
+            "segment",
+            "value"
+          ]
+        },
+        {
+          "id": "s-83dad194296be4a3e7e4da2a",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "import",
+          "value": 621,
+          "mandatory": false,
+          "covers": [
+            "checkpoint_label",
+            "decode",
+            "decode_checkpoint_generation",
+            "checkpoint",
+            "generation",
+            "label",
+            "src"
+          ]
+        },
+        {
+          "id": "s-69541ff9807c04edf53dca52",
+          "path": "src/checkpoint_label.py",
+          "kind": "signature",
+          "value": 477,
+          "mandatory": false,
+          "covers": [
+            "decode",
+            "decode_checkpoint_generation"
+          ]
+        },
+        {
+          "id": "s-80c41222b4c75655aef6869c",
+          "path": "src/retry_settings.py",
+          "kind": "function",
+          "value": 335,
+          "mandatory": false,
+          "covers": [
+            "decimal",
+            "must",
+            "value"
+          ]
+        },
+        {
+          "id": "s-828ee4a05a6718a6add6a31a",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "signature",
+          "value": 313,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-45e597fcb8419148626bf47e",
+          "path": "docs/checkpoint-labels.md",
+          "kind": "text",
+          "value": 269,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-b350fb794fbd0dbd02e0e466",
+          "path": "src/clock_math.py",
+          "kind": "signature",
+          "value": 166,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-f3c7078a2777286fb029699c",
+          "path": "src/retry_settings.py",
+          "kind": "signature",
+          "value": 111,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-afe55b47b3777431a2c72da7",
+          "path": "src/clock_math.py",
+          "kind": "function",
+          "value": 28,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-03-grant-board-expiration",
+      "split": "development",
+      "archetype": "indirect_filter_behavior",
+      "budget": 1250,
+      "retrieval_seconds": 0.03166520898230374,
+      "candidate_pool_sha256": "e1e2ee1c6cda4fb030387ad15603707baa58232b2f1561f4b76424fd7c8c3dfe",
+      "candidate_count": 10,
+      "positive_evidence_count": 3,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.625,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.0,
+          "top_k": 3,
+          "top_ids": [
+            "s-64ee75993572f56e0ee74d18",
+            "s-f9c73115d1bb84b200a2978d",
+            "s-6bf751a41ed6ddf6d8e9ac79"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.0015987909864634275,
+          "top_k": 3,
+          "top_ids": [
+            "s-64ee75993572f56e0ee74d18",
+            "s-f9c73115d1bb84b200a2978d",
+            "s-653fb42835601df7fcf102de"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 0.002033500000834465,
+          "top_k": 3,
+          "top_ids": [
+            "s-64ee75993572f56e0ee74d18",
+            "s-f9c73115d1bb84b200a2978d",
+            "s-653fb42835601df7fcf102de"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.625,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 10,
+          "evaluation_seconds": 1.6001450410112739,
+          "top_k": 3,
+          "top_ids": [
+            "s-64ee75993572f56e0ee74d18",
+            "s-f9c73115d1bb84b200a2978d",
+            "s-ec6bffd982005480788580dd"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5967187080532312,
+            "model_load": 1.2936907499097288,
+            "inference": 0.05893595807719976
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-64ee75993572f56e0ee74d18",
+          "path": "tests/test_access_board.py",
+          "kind": "function",
+          "value": 678,
+          "mandatory": false,
+          "covers": [
+            "clock",
+            "expires",
+            "grant",
+            "refresh",
+            "access",
+            "board"
+          ]
+        },
+        {
+          "id": "s-f9c73115d1bb84b200a2978d",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "value": 534,
+          "mandatory": false,
+          "covers": [
+            "grant",
+            "refresh"
+          ]
+        },
+        {
+          "id": "s-ec6bffd982005480788580dd",
+          "path": "tests/test_access_board.py",
+          "kind": "signature",
+          "value": 462,
+          "mandatory": false,
+          "covers": [
+            "clock",
+            "grant",
+            "refresh"
+          ]
+        },
+        {
+          "id": "s-653fb42835601df7fcf102de",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "value": 442,
+          "mandatory": false,
+          "covers": [
+            "expires",
+            "grant"
+          ]
+        },
+        {
+          "id": "s-6bf751a41ed6ddf6d8e9ac79",
+          "path": "tests/test_access_board.py",
+          "kind": "import",
+          "value": 298,
+          "mandatory": false,
+          "covers": [
+            "refresh"
+          ]
+        },
+        {
+          "id": "s-db73ef0789e8cdfe9ffce480",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "value": 286,
+          "mandatory": false,
+          "covers": [
+            "refresh"
+          ]
+        },
+        {
+          "id": "s-c4cfab0dc8847efee7455f7e",
+          "path": "docs/access-board.md",
+          "kind": "text",
+          "value": 175,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-92d50a477d5fb4e2cf128dc9",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "value": 172,
+          "mandatory": false,
+          "covers": [
+            "access"
+          ]
+        },
+        {
+          "id": "s-acd99f80bb4d45febfe4fa5c",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "value": 131,
+          "mandatory": false,
+          "covers": [
+            "grant"
+          ]
+        },
+        {
+          "id": "s-fb439e6ee50e0a182623fa6d",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "value": 65,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-04-ledger-replay-window",
+      "split": "development",
+      "archetype": "bounded_partial_function_window",
+      "budget": 3200,
+      "retrieval_seconds": 0.040908333961851895,
+      "candidate_pool_sha256": "f2b87a4f739f3d4adf736d68009dbe6fc87b6bda362e606ac459bcb4d5af4213",
+      "candidate_count": 6,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-e9a9feb3c63eafa3c8e9e22e",
+            "s-af62588e8d0642a59d5aa41a"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.014187125023454428,
+          "top_k": 2,
+          "top_ids": [
+            "s-e9a9feb3c63eafa3c8e9e22e",
+            "s-01a813a53f545af7a99f550f"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 0.014377458021044731,
+          "top_k": 2,
+          "top_ids": [
+            "s-e9a9feb3c63eafa3c8e9e22e",
+            "s-01a813a53f545af7a99f550f"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 1.0,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 6,
+          "evaluation_seconds": 1.6752550840610638,
+          "top_k": 2,
+          "top_ids": [
+            "s-e9a9feb3c63eafa3c8e9e22e",
+            "s-01a813a53f545af7a99f550f"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6538217500783503,
+            "model_load": 1.3068999170791358,
+            "inference": 0.10020683298353106
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-e9a9feb3c63eafa3c8e9e22e",
+          "path": "tests/test_import_recovery.py",
+          "kind": "function",
+          "value": 659,
+          "mandatory": false,
+          "covers": [
+            "ledger",
+            "replay",
+            "settled"
+          ]
+        },
+        {
+          "id": "s-01a813a53f545af7a99f550f",
+          "path": "src/import_recovery.py",
+          "kind": "function",
+          "value": 468,
+          "mandatory": false,
+          "covers": [
+            "ledger",
+            "settled"
+          ]
+        },
+        {
+          "id": "s-e94cf606b2fcf5659a24e4ee",
+          "path": "tests/test_import_recovery.py",
+          "kind": "signature",
+          "value": 326,
+          "mandatory": false,
+          "covers": [
+            "replay"
+          ]
+        },
+        {
+          "id": "s-79f10460894b27e34b956983",
+          "path": "docs/import-recovery.md",
+          "kind": "text",
+          "value": 217,
+          "mandatory": false,
+          "covers": [
+            "replay"
+          ]
+        },
+        {
+          "id": "s-af62588e8d0642a59d5aa41a",
+          "path": "src/import_recovery.py",
+          "kind": "signature",
+          "value": 168,
+          "mandatory": false,
+          "covers": [
+            "ledger"
+          ]
+        },
+        {
+          "id": "s-3fe73f5d25a2917eecf4a567",
+          "path": "tests/test_import_recovery.py",
+          "kind": "import",
+          "value": 65,
+          "mandatory": false,
+          "covers": [
+            "ledger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-05-object-key-normalization",
+      "split": "development",
+      "archetype": "implementation_and_behavior_test",
+      "budget": 1050,
+      "retrieval_seconds": 0.0328240409726277,
+      "candidate_pool_sha256": "0f024b08a9e4a99d019184b348bfd6ecaa1f2d6f17dc44d2a8002e02e1cbf2b3",
+      "candidate_count": 11,
+      "positive_evidence_count": 2,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "candidate_count": 11,
+          "evaluation_seconds": 0.0,
+          "top_k": 2,
+          "top_ids": [
+            "s-039143bc2f6b555d5c4d45fa",
+            "s-725442771e55b5ac919ee641"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 11,
+          "evaluation_seconds": 0.001738040940836072,
+          "top_k": 2,
+          "top_ids": [
+            "s-092bdf420d94f5c15290ca64",
+            "s-f9a14cbb170744d07c215bfc"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 11,
+          "evaluation_seconds": 0.0022363329771906137,
+          "top_k": 2,
+          "top_ids": [
+            "s-092bdf420d94f5c15290ca64",
+            "s-f9a14cbb170744d07c215bfc"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 11,
+          "evaluation_seconds": 1.6262055829865858,
+          "top_k": 2,
+          "top_ids": [
+            "s-092bdf420d94f5c15290ca64",
+            "s-abdde2fa273e834618fe0c7f"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.6224584579467773,
+            "model_load": 1.2958782919449732,
+            "inference": 0.07188745902385563
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-092bdf420d94f5c15290ca64",
+          "path": "tests/test_blob_paths.py",
+          "kind": "function",
+          "value": 607,
+          "mandatory": false,
+          "covers": [
+            "2026",
+            "orders"
+          ]
+        },
+        {
+          "id": "s-abdde2fa273e834618fe0c7f",
+          "path": "src/blob_paths.py",
+          "kind": "signature",
+          "value": 458,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-af2f06f82d02c0214ab5637d",
+          "path": "src/legacy_blob_paths.py",
+          "kind": "signature",
+          "value": 412,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-725442771e55b5ac919ee641",
+          "path": "src/legacy_blob_paths.py",
+          "kind": "function",
+          "value": 396,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-007c7dd2b427f39c3bd37eea",
+          "path": "tests/test_blob_paths.py",
+          "kind": "import",
+          "value": 320,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-039143bc2f6b555d5c4d45fa",
+          "path": "src/blob_paths.py",
+          "kind": "function",
+          "value": 312,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-88ee01934fa155ffa4d54021",
+          "path": "tests/test_blob_paths.py",
+          "kind": "signature",
+          "value": 201,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-f9a14cbb170744d07c215bfc",
+          "path": "src/archive_listing.py",
+          "kind": "function",
+          "value": 154,
+          "mandatory": false,
+          "covers": [
+            "key"
+          ]
+        },
+        {
+          "id": "s-d71b5ec3eaf9da567c26e465",
+          "path": "docs/blob-layout.md",
+          "kind": "text",
+          "value": 143,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-3b4eb1bcd383ce5a05bcd82d",
+          "path": "src/blob_paths.py",
+          "kind": "signature",
+          "value": 115,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-19de3dd41a436777e1aad7e7",
+          "path": "src/blob_paths.py",
+          "kind": "function",
+          "value": 90,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-06-wavemap-dependency",
+      "split": "development",
+      "archetype": "runtime_package_dependency_and_test",
+      "budget": 1450,
+      "retrieval_seconds": 0.03274749999400228,
+      "candidate_pool_sha256": "1989ed34a77b316bb066a69833844ef18e58d6212e217538f4101899008e8f09",
+      "candidate_count": 9,
+      "positive_evidence_count": 4,
+      "negative_evidence_count": 1,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.5,
+          "positive_weighted_pool_availability": 0.7,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 9,
+          "evaluation_seconds": 0.0,
+          "top_k": 4,
+          "top_ids": [
+            "s-73d909876fac171b0ff6578c",
+            "s-7acb1826a1b7e467761c9c13",
+            "s-d8eae9201619dde434a4fa8c",
+            "s-6bde05add0831415bccc126e"
+          ]
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.5,
+          "positive_weighted_pool_availability": 0.7,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 9,
+          "evaluation_seconds": 0.0012990410905331373,
+          "top_k": 4,
+          "top_ids": [
+            "s-d8eae9201619dde434a4fa8c",
+            "s-73d909876fac171b0ff6578c",
+            "s-7acb1826a1b7e467761c9c13",
+            "s-6bde05add0831415bccc126e"
+          ]
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.5,
+          "positive_weighted_pool_availability": 0.7,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 9,
+          "evaluation_seconds": 0.0015510839875787497,
+          "top_k": 4,
+          "top_ids": [
+            "s-d8eae9201619dde434a4fa8c",
+            "s-73d909876fac171b0ff6578c",
+            "s-7acb1826a1b7e467761c9c13",
+            "s-6bde05add0831415bccc126e"
+          ]
+        },
+        "semantic": {
+          "positive_weighted_recall_at_k": 0.4,
+          "positive_weighted_pool_availability": 0.7,
+          "negative_weighted_capture_at_k": 0.0,
+          "candidate_count": 9,
+          "evaluation_seconds": 1.580923708039336,
+          "top_k": 4,
+          "top_ids": [
+            "s-d8eae9201619dde434a4fa8c",
+            "s-6bde05add0831415bccc126e",
+            "s-73d909876fac171b0ff6578c",
+            "s-85e64fc3201655845a522ec9"
+          ],
+          "model_latency_seconds": {
+            "subprocess_wall": 1.5778914169641212,
+            "model_load": 1.2945733749074861,
+            "inference": 0.04755512496922165
+          }
+        }
+      },
+      "semantic_ranked_candidates": [
+        {
+          "id": "s-d8eae9201619dde434a4fa8c",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "function",
+          "value": 586,
+          "mandatory": false,
+          "covers": [
+            "header",
+            "riff",
+            "waveform"
+          ]
+        },
+        {
+          "id": "s-6bde05add0831415bccc126e",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "signature",
+          "value": 542,
+          "mandatory": false,
+          "covers": [
+            "header",
+            "riff"
+          ]
+        },
+        {
+          "id": "s-73d909876fac171b0ff6578c",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "import",
+          "value": 485,
+          "mandatory": false,
+          "covers": [
+            "header",
+            "import",
+            "riff"
+          ]
+        },
+        {
+          "id": "s-85e64fc3201655845a522ec9",
+          "path": "src/waveform_reader.py",
+          "kind": "import",
+          "value": 303,
+          "mandatory": false,
+          "covers": [
+            "import"
+          ]
+        },
+        {
+          "id": "s-d5c64f7a10e7426e880b4f77",
+          "path": "README.md",
+          "kind": "text",
+          "value": 289,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-7acb1826a1b7e467761c9c13",
+          "path": "src/waveform_reader.py",
+          "kind": "function",
+          "value": 207,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-a0dfbe2e16c72a14a470e49e",
+          "path": "src/waveform_reader.py",
+          "kind": "signature",
+          "value": 200,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-7f9edc5897cff9acbd354e5b",
+          "path": "src/waveform_reader.py",
+          "kind": "signature",
+          "value": 76,
+          "mandatory": false,
+          "covers": []
+        },
+        {
+          "id": "s-875bffd5a095fd9e86cca3f8",
+          "path": "src/waveform_reader.py",
+          "kind": "function",
+          "value": 34,
+          "mandatory": false,
+          "covers": []
+        }
+      ]
+    }
+  ]
+}

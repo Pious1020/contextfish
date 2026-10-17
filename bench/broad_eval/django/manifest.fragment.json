@@ -1,0 +1,503 @@
+{
+  "schema": "contextfish.bench.v1",
+  "provenance": {
+    "candidate_manifest": "bench/manifests/pilot.issue-only.json",
+    "grader_metadata": "bench/broad_eval/dataset/heldout-django.json (grader-only selective export)",
+    "grader_metadata_sha256": "42a2b328e15aa96cdca3b767187aa90fc4ce837723e0f8a1e81d4d1c334f1594",
+    "source": "https://github.com/django/django.git",
+    "source_snapshot": "exact frozen base trees and git archives recorded per task; no future implementation history inspected",
+    "environment_requirements": "Django 3.0 tests/requirements/py3.txt from each exact base commit; SHA-256 recorded per task",
+    "wrapper_sha256": "634118ceff35fe7412e3d5117e03c57865b247fa4667d59e860cd448e40412b5",
+    "setup_python": "/tmp/contextfish-broad-django-env/bin/python",
+    "setup_python_version": "Python 3.9.6",
+    "all_baselines": "ten exact-base runs valid; all official F2P/P2P labels resolved; all P2P passed"
+  },
+  "tasks": [
+    {
+      "id": "django__django-10914",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "e7fd69d051eaa67cb17f172a39b57253e9cb831a",
+      "base_tree": "7960b600c1fec82ce32532778f23bb2fb8924cde",
+      "source_archive_sha256": "6fdf93f330f4c3c13d8972009ebd474a1c1e1e4e103b3a62bf17e78b69ba3a33",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Set default FILE_UPLOAD_PERMISSION to 0o644.\nDescription\n\t\nHello,\nAs far as I can see, the ​File Uploads documentation page does not mention any permission issues.\nWhat I would like to see is a warning that in absence of explicitly configured FILE_UPLOAD_PERMISSIONS, the permissions for a file uploaded to FileSystemStorage might not be consistent depending on whether a MemoryUploadedFile or a TemporaryUploadedFile was used for temporary storage of the uploaded data (which, with the default FILE_UPLOAD_HANDLERS, in turn depends on the uploaded data size).\nThe tempfile.NamedTemporaryFile + os.rename sequence causes the resulting file permissions to be 0o0600 on some systems (I experience it here on CentOS 7.4.1708 and Python 3.6.5). In all probability, the implementation of Python's built-in tempfile module explicitly sets such permissions for temporary files due to security considerations.\nI found mentions of this issue ​on GitHub, but did not manage to find any existing bug report in Django's bug tracker.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-10914"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 98,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 1,
+        "test_patch_sha256": "58af3cab9d01bde8c00120b60fcea3818dc08040de117ce84726635dffdd9a8e",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-10924",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "bceadd2788dc2dad53eba0caae172bd8522fd483",
+      "base_tree": "7efb2d995f2a78b9b6a596303807d300a64febbf",
+      "source_archive_sha256": "2bbbd4f11e9bc9f1f10a366c46b11770d81a84b4c36cddb39e8d38a4547d05a2",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Allow FilePathField path to accept a callable.\nDescription\n\t\nI have a special case where I want to create a model containing the path to some local files on the server/dev machine. Seeing as the place where these files are stored is different on different machines I have the following:\nimport os\nfrom django.conf import settings\nfrom django.db import models\nclass LocalFiles(models.Model):\n\tname = models.CharField(max_length=255)\n\tfile = models.FilePathField(path=os.path.join(settings.LOCAL_FILE_DIR, 'example_dir'))\nNow when running manage.py makemigrations it will resolve the path based on the machine it is being run on. Eg: /home/<username>/server_files/example_dir\nI had to manually change the migration to include the os.path.join() part to not break this when running the migration on production/other machine.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-10924"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 1,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "418a17eede0c413fb5424bc202f1d1cd43d51ee67941370580e21b87be0550ce",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": [
+          {
+            "exception_class": "TypeError",
+            "production_frames": [
+              "db/models/fields/__init__.py",
+              "forms/fields.py"
+            ],
+            "callable_contracts": []
+          }
+        ]
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11001",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "ef082ebb84f00e38af4e8880d04e8365c2766d34",
+      "base_tree": "1b6d22c787dafd5cd06615511a724216fad221bf",
+      "source_archive_sha256": "5008ba438dd8812be325d4d7b49d1b85b70b29e69c26485755264686246cec0c",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Incorrect removal of order_by clause created as multiline RawSQL\nDescription\n\t\nHi.\nThe SQLCompiler is ripping off one of my \"order by\" clause, because he \"thinks\" the clause was already \"seen\" (in SQLCompiler.get_order_by()). I'm using expressions written as multiline RawSQLs, which are similar but not the same. \nThe bug is located in SQLCompiler.get_order_by(), somewhere around line computing part of SQL query without ordering:\nwithout_ordering = self.ordering_parts.search(sql).group(1)\nThe sql variable contains multiline sql. As a result, the self.ordering_parts regular expression is returning just a line containing ASC or DESC words. This line is added to seen set, and because my raw queries have identical last lines, only the first clasue is returing from SQLCompiler.get_order_by().\nAs a quick/temporal fix I can suggest making sql variable clean of newline characters, like this:\nsql_oneline = ' '.join(sql.split('\\n'))\nwithout_ordering = self.ordering_parts.search(sql_oneline).group(1)\nNote: beware of unicode (Py2.x u'') and EOL dragons (\\r).\nExample of my query:\n\treturn MyModel.objects.all().order_by(\n\t\tRawSQL('''\n\t\t\tcase when status in ('accepted', 'verification')\n\t\t\t\t then 2 else 1 end''', []).desc(),\n\t\tRawSQL('''\n\t\t\tcase when status in ('accepted', 'verification')\n\t\t\t\t then (accepted_datetime, preferred_datetime)\n\t\t\t\t else null end''', []).asc(),\n\t\tRawSQL('''\n\t\t\tcase when status not in ('accepted', 'verification')\n\t\t\t\t then (accepted_datetime, preferred_datetime, created_at)\n\t\t\t\t else null end''', []).desc())\nThe ordering_parts.search is returing accordingly:\n'\t\t\t\t then 2 else 1 end)'\n'\t\t\t\t else null end'\n'\t\t\t\t else null end'\nSecond RawSQL with a\t\t\t\t else null end part is removed from query.\nThe fun thing is that the issue can be solved by workaround by adding a space or any other char to the last line. \nSo in case of RawSQL I can just say, that current implementation of avoiding duplicates in order by clause works only for special/rare cases (or does not work in all cases). \nThe bug filed here is about wrong identification of duplicates (because it compares only last line of SQL passed to order by clause).\nHope my notes will help you fixing the issue. Sorry for my english.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11001"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure_and_code_exception"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure_and_code_exception": 1,
+          "passed": 1
+        },
+        "official_f2p_count": 2,
+        "official_p2p_count": 118,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 1,
+        "test_patch_sha256": "77691e7ec1c8244184431810e9cd8ea1cdff612626677b7ae9f74259ee112a7a",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": [
+          {
+            "exception_class": "django.db.utils.OperationalError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ],
+            "callable_contracts": []
+          }
+        ]
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11019",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "93e892bb645b16ebaf287beb5fe7f3ffe8d10408",
+      "base_tree": "f50e576e6bee48161d4cd39090f8ea39c088c100",
+      "source_archive_sha256": "caaea2cba02f5f0fecfc42f3769ba94539893514e9c5ddc9b5230f97977dabaa",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Merging 3 or more media objects can throw unnecessary MediaOrderConflictWarnings\nDescription\n\t\nConsider the following form definition, where text-editor-extras.js depends on text-editor.js but all other JS files are independent:\nfrom django import forms\nclass ColorPicker(forms.Widget):\n\tclass Media:\n\t\tjs = ['color-picker.js']\nclass SimpleTextWidget(forms.Widget):\n\tclass Media:\n\t\tjs = ['text-editor.js']\nclass FancyTextWidget(forms.Widget):\n\tclass Media:\n\t\tjs = ['text-editor.js', 'text-editor-extras.js', 'color-picker.js']\nclass MyForm(forms.Form):\n\tbackground_color = forms.CharField(widget=ColorPicker())\n\tintro = forms.CharField(widget=SimpleTextWidget())\n\tbody = forms.CharField(widget=FancyTextWidget())\nDjango should be able to resolve the JS files for the final form into the order text-editor.js, text-editor-extras.js, color-picker.js. However, accessing MyForm().media results in:\n/projects/django/django/forms/widgets.py:145: MediaOrderConflictWarning: Detected duplicate Media files in an opposite order:\ntext-editor-extras.js\ntext-editor.js\n MediaOrderConflictWarning,\nMedia(css={}, js=['text-editor-extras.js', 'color-picker.js', 'text-editor.js'])\nThe MediaOrderConflictWarning is a result of the order that the additions happen in: ColorPicker().media + SimpleTextWidget().media produces Media(css={}, js=['color-picker.js', 'text-editor.js']), which (wrongly) imposes the constraint that color-picker.js must appear before text-editor.js.\nThe final result is particularly unintuitive here, as it's worse than the \"naïve\" result produced by Django 1.11 before order-checking was added (color-picker.js, text-editor.js, text-editor-extras.js), and the pair of files reported in the warning message seems wrong too (aren't color-picker.js and text-editor.js the wrong-ordered ones?)\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11019"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure",
+          "assertion_failure_and_code_exception",
+          "code_exception"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 11,
+          "assertion_failure_and_code_exception": 1,
+          "code_exception": 3,
+          "passed": 1
+        },
+        "official_f2p_count": 16,
+        "official_p2p_count": 58,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 6,
+        "test_patch_sha256": "d7e6fa1c9a87c8dd1308c4c6c0f6aa0a2e7b7391c8c8de1b305ea5a9d15643ca",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": [
+          {
+            "exception_class": "TypeError",
+            "production_frames": [],
+            "callable_contracts": [
+              "django.forms.widgets.Media.merge"
+            ]
+          },
+          {
+            "exception_class": "django.forms.widgets.MediaOrderConflictWarning",
+            "production_frames": [
+              "forms/widgets.py"
+            ],
+            "callable_contracts": []
+          }
+        ]
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11039",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "d5276398046ce4a102776a1e67dcac2884d80dfe",
+      "base_tree": "99ec65f48c68bc545c666f9787ada81952c5ec5f",
+      "source_archive_sha256": "9d94958ca2c0922870f5deeb45e82e2ca341c191443792f6e68f86dd6a6be17e",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "sqlmigrate wraps it's outpout in BEGIN/COMMIT even if the database doesn't support transactional DDL\nDescription\n\t \n\t\t(last modified by Simon Charette)\n\t \nThe migration executor only adds the outer BEGIN/COMMIT ​if the migration is atomic and ​the schema editor can rollback DDL but the current sqlmigrate logic only takes migration.atomic into consideration.\nThe issue can be addressed by\nChanging sqlmigrate ​assignment of self.output_transaction to consider connection.features.can_rollback_ddl as well.\nAdding a test in tests/migrations/test_commands.py based on ​an existing test for non-atomic migrations that mocks connection.features.can_rollback_ddl to False instead of overdidding MIGRATION_MODULES to point to a non-atomic migration.\nI marked the ticket as easy picking because I included the above guidelines but feel free to uncheck it if you deem it inappropriate.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11039"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 88,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "93935e3cf4926f4b87d62dadfe6f3eba8273181a879b18bd726c211a4b73ce82",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11049",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "17455e924e243e7a55e8a38f45966d8cbb27c273",
+      "base_tree": "0e0ab1ad1e2975e927574e61226f3d4cafa76381",
+      "source_archive_sha256": "93b301882343b38d4c8cbc574cd19bbc8bf806615ef3f9757078c9398a1b8c1e",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Correct expected format in invalid DurationField error message\nDescription\n\t\nIf you enter a duration \"14:00\" into a duration field, it translates to \"00:14:00\" which is 14 minutes.\nThe current error message for invalid DurationField says that this should be the format of durations: \"[DD] [HH:[MM:]]ss[.uuuuuu]\". But according to the actual behaviour, it should be: \"[DD] [[HH:]MM:]ss[.uuuuuu]\", because seconds are mandatory, minutes are optional, and hours are optional if minutes are provided.\nThis seems to be a mistake in all Django versions that support the DurationField.\nAlso the duration fields could have a default help_text with the requested format, because the syntax is not self-explanatory.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11049"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 8,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "98cceb887d3def0a5ddaa960f6a7300a20618bfc37077cc7627969f8b76234b9",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11099",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "base_tree": "cb08383bf787f14b91e82664ebedf84c92748e51",
+      "source_archive_sha256": "26357f46d580b4b7ec50e5331a1b23e11c301b2c1f5c5e1dd4ffcf6110aa0d5d",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "UsernameValidator allows trailing newline in usernames\nDescription\n\t\nASCIIUsernameValidator and UnicodeUsernameValidator use the regex \nr'^[\\w.@+-]+$'\nThe intent is to only allow alphanumeric characters as well as ., @, +, and -. However, a little known quirk of Python regexes is that $ will also match a trailing newline. Therefore, the user name validators will accept usernames which end with a newline. You can avoid this behavior by instead using \\A and \\Z to terminate regexes. For example, the validator regex could be changed to\nr'\\A[\\w.@+-]+\\Z'\nin order to reject usernames that end with a newline.\nI am not sure how to officially post a patch, but the required change is trivial - using the regex above in the two validators in contrib.auth.validators.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11099"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 2,
+          "passed": 1
+        },
+        "official_f2p_count": 3,
+        "official_p2p_count": 19,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "04959a592788c803778193589f239dfcc5f7caa80597363dca6f2504debfb238",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11133",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "879cc3da6249e920b8d54518a0ae06de835d7373",
+      "base_tree": "6e92992b42db253dea0da238b89e1897c702f217",
+      "source_archive_sha256": "f0d52731c844f2ec06a1071a3d69acd5bc59d24108360172c97a95a13b126625",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "HttpResponse doesn't handle memoryview objects\nDescription\n\t\nI am trying to write a BinaryField retrieved from the database into a HttpResponse. When the database is Sqlite this works correctly, but Postgresql returns the contents of the field as a memoryview object and it seems like current Django doesn't like this combination:\nfrom django.http import HttpResponse\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# String content\nresponse = HttpResponse(\"My Content\")\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\nresponse.content\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# Out: b'My Content'\n# This is correct\n# Bytes content\nresponse = HttpResponse(b\"My Content\")\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \nresponse.content\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# Out: b'My Content'\n# This is also correct\n# memoryview content\nresponse = HttpResponse(memoryview(b\"My Content\"))\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \nresponse.content\n# Out: b'<memory at 0x7fcc47ab2648>'\n# This is not correct, I am expecting b'My Content'\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11133"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 64,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "ef28eb84141ad909c3732fc7473368f1c6a22510e9ed51190401876db8e003f9",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11179",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+      "base_tree": "a40bb59e08bec7f9c6358d078a7e3157760b7993",
+      "source_archive_sha256": "0aa71badf7af7b8b4dd2cf39de7b68572d3fb1ae53f0edb4134db371686d1aa7",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "delete() on instances of models without any dependencies doesn't clear PKs.\nDescription\n\t\nDeleting any model with no dependencies not updates the PK on the model. It should be set to None after .delete() call.\nSee Django.db.models.deletion:276-281. Should update the model line 280.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11179"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 40,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 1,
+        "test_patch_sha256": "82911ef505040e0688423dccb8f1556b97505a3ce227e71fa87985026f762282",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": []
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    },
+    {
+      "id": "django__django-11283",
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "base_commit": "08a4ee06510ae45562c228eefbdcaac84bd38c7a",
+      "base_tree": "71d15fdb784d9ded9ba1d49f3a39f1cf39590674",
+      "source_archive_sha256": "08a134f0917acab859584405ea4ab77ce9730b90a3a11fdb3d45090d71489b0f",
+      "source_locator": "https://github.com/django/django.git",
+      "task": "Migration auth.0011_update_proxy_permissions fails for models recreated as a proxy.\nDescription\n\t \n\t\t(last modified by Mariusz Felisiak)\n\t \nI am trying to update my project to Django 2.2. When I launch python manage.py migrate, I get this error message when migration auth.0011_update_proxy_permissions is applying (full stacktrace is available ​here):\ndjango.db.utils.IntegrityError: duplicate key value violates unique constraint \"idx_18141_auth_permission_content_type_id_01ab375a_uniq\" DETAIL: Key (co.ntent_type_id, codename)=(12, add_agency) already exists.\nIt looks like the migration is trying to re-create already existing entries in the auth_permission table. At first I though it cloud because we recently renamed a model. But after digging and deleting the entries associated with the renamed model from our database in the auth_permission table, the problem still occurs with other proxy models.\nI tried to update directly from 2.0.13 and 2.1.8. The issues appeared each time. I also deleted my venv and recreated it without an effect.\nI searched for a ticket about this on the bug tracker but found nothing. I also posted this on ​django-users and was asked to report this here.\n",
+      "split": "heldout",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11283"
+      ],
+      "eligibility": {
+        "status": "ready",
+        "native_python": "3.9.6",
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "official_f2p_count": 1,
+        "official_p2p_count": 8,
+        "upstream_sanity": "passed",
+        "nonrequired_skipped_tests": 0,
+        "test_patch_sha256": "34aaaab59cfc18988a26db4e7c28d0e413e4961e1e796bd1c7bc6411dfd5dbff",
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "exception_evidence": [
+          {
+            "exception_class": "django.db.utils.IntegrityError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "contrib/auth/migrations/0011_update_proxy_permissions.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ],
+            "callable_contracts": []
+          }
+        ]
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration."
+    }
+  ]
+}

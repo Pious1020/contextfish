@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "d5276398046ce4a102776a1e67dcac2884d80dfe",
+      "base_tree": "99ec65f48c68bc545c666f9787ada81952c5ec5f",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 88,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "93935e3cf4926f4b87d62dadfe6f3eba8273181a879b18bd726c211a4b73ce82",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11039",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "9d94958ca2c0922870f5deeb45e82e2ca341c191443792f6e68f86dd6a6be17e",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "sqlmigrate wraps it's outpout in BEGIN/COMMIT even if the database doesn't support transactional DDL\nDescription\n\t \n\t\t(last modified by Simon Charette)\n\t \nThe migration executor only adds the outer BEGIN/COMMIT \u200bif the migration is atomic and \u200bthe schema editor can rollback DDL but the current sqlmigrate logic only takes migration.atomic into consideration.\nThe issue can be addressed by\nChanging sqlmigrate \u200bassignment of self.output_transaction to consider connection.features.can_rollback_ddl as well.\nAdding a test in tests/migrations/test_commands.py based on \u200ban existing test for non-atomic migrations that mocks connection.features.can_rollback_ddl to False instead of overdidding MIGRATION_MODULES to point to a non-atomic migration.\nI marked the ticket as easy picking because I included the above guidelines but feel free to uncheck it if you deem it inappropriate.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11039"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

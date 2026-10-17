@@ -1,0 +1,301 @@
+{
+  "amendment_01_sha256": "f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3",
+  "amendment_02_sha256": "42a3fe9e4d4e051e5fd21f1d66e35323abbce84714e5c6316b81b61f2f9a3f04",
+  "amendment_03_sha256": "9960f6f0eb92f543fd0e82628b1a51bae856c062bffa705ca871577595c39d35",
+  "created_at_utc": "2026-10-14T05:29:17+00:00",
+  "dispatcher_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/dispatch-4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0.py",
+  "dispatcher_sha256": "4904cfd89819bc38b7374881d694ad25cebe01e7e5ca7d690c7d17f57d7ca9b0",
+  "phase_a_actual_run_json_records": [
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/run.json",
+      "sha256": "9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/run.json",
+      "sha256": "098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/run.json",
+      "sha256": "b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/run.json",
+      "sha256": "d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/run.json",
+      "sha256": "e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/run.json",
+      "sha256": "e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/run.json",
+      "sha256": "ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/run.json",
+      "sha256": "325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/run.json",
+      "sha256": "8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9"
+    },
+    {
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/run.json",
+      "sha256": "3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683"
+    }
+  ],
+  "phase_a_frozen_pipeline_source_sha256": "d9f73a0b31af92da22d90b823253aac10abd844156c74e345968c77f08446732",
+  "phase_a_plan_sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a",
+  "phase_a_source_archive_sha256": "b3317068aefecc7f15ad50e11dcd79d7cbbfef15ea6e940b25e0aae580b9237a",
+  "phase_a_source_manifest_sha256": "59fae4f0db9f37bcb2b79ef4bbfd6966f3ccc43538eb2bf08c95bbdaa50256b4",
+  "phase_c_v1_plan_sha256": "e80375bd60d3d75dd00aea7c530ae62e8f9a0c96934cb1e810de179a05f71a5f",
+  "phase_c_v1_prelaunch_hashes_sha256": "1da7de36fff5c1e287f10a36ad7ffc1e8af5bb0561a9ccb625f849594763795b",
+  "phase_c_v1_prelaunch_hashes_sidecar_sha256": "7002f6969ae6b0b7e7390919d341e38043f6249e82c3c728265a73a3623c431e",
+  "phase_c_v2_plan_sha256": "b4dfaee4317a85e100a2011107cbb990fcfe8314a80c8752dd6d740587dd301c",
+  "phase_c_v2_prelaunch_hashes_sha256": "5a8a6beca6cfb95830db5a77a5edf01dabd92c23917828608a038ae38fac4d5f",
+  "phase_c_v2_prelaunch_hashes_sidecar_sha256": "b52f18ea12541ad0311007b9b815a54916f33910a9cdc28384c29ab4d5b05088",
+  "pool_consistency_audit_sha256": "0cbc979b64d783496b141493bbc9c04c1c1cb30be6ab41c941a943373b94c385",
+  "protocol_sha256": "a82c41ede9e221d30d341419d9f528ab9b474e5a79c0d20c6a3e8964b6e395f9",
+  "registration_snapshots": [
+    {
+      "name": "protocol",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/protocol/a82c41ede9e221d30d341419d9f528ab9b474e5a79c0d20c6a3e8964b6e395f9/PROTOCOL.md",
+      "sha256": "a82c41ede9e221d30d341419d9f528ab9b474e5a79c0d20c6a3e8964b6e395f9",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/PROTOCOL.md"
+    },
+    {
+      "name": "amendment_01",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/amendment_01/f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3/AMENDMENT_01.md",
+      "sha256": "f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_01.md"
+    },
+    {
+      "name": "amendment_02",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/amendment_02/42a3fe9e4d4e051e5fd21f1d66e35323abbce84714e5c6316b81b61f2f9a3f04/AMENDMENT_02.md",
+      "sha256": "42a3fe9e4d4e051e5fd21f1d66e35323abbce84714e5c6316b81b61f2f9a3f04",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_02.md"
+    },
+    {
+      "name": "amendment_03",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/amendment_03/9960f6f0eb92f543fd0e82628b1a51bae856c062bffa705ca871577595c39d35/AMENDMENT_03.md",
+      "sha256": "9960f6f0eb92f543fd0e82628b1a51bae856c062bffa705ca871577595c39d35",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/AMENDMENT_03.md"
+    },
+    {
+      "name": "phase_a_plan",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_plan/dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a/phase-a-plan.json",
+      "sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-a-plan.json"
+    },
+    {
+      "name": "pool_consistency_audit",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/pool_consistency_audit/0cbc979b64d783496b141493bbc9c04c1c1cb30be6ab41c941a943373b94c385/pool-consistency.md",
+      "sha256": "0cbc979b64d783496b141493bbc9c04c1c1cb30be6ab41c941a943373b94c385",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/proposal-audit/pool-consistency.md"
+    },
+    {
+      "name": "phase_c_v1_plan",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v1_plan/e80375bd60d3d75dd00aea7c530ae62e8f9a0c96934cb1e810de179a05f71a5f/replication-plan.json",
+      "sha256": "e80375bd60d3d75dd00aea7c530ae62e8f9a0c96934cb1e810de179a05f71a5f",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/replication-plan.json"
+    },
+    {
+      "name": "phase_c_v1_prelaunch_hashes",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v1_prelaunch_hashes/1da7de36fff5c1e287f10a36ad7ffc1e8af5bb0561a9ccb625f849594763795b/prelaunch-hashes.json",
+      "sha256": "1da7de36fff5c1e287f10a36ad7ffc1e8af5bb0561a9ccb625f849594763795b",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/prelaunch-hashes.json"
+    },
+    {
+      "name": "phase_c_v1_prelaunch_hashes_sidecar",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v1_prelaunch_hashes_sidecar/7002f6969ae6b0b7e7390919d341e38043f6249e82c3c728265a73a3623c431e/prelaunch-hashes.sha256",
+      "sha256": "7002f6969ae6b0b7e7390919d341e38043f6249e82c3c728265a73a3623c431e",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication/prelaunch-hashes.sha256"
+    },
+    {
+      "name": "phase_c_v2_plan",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v2_plan/b4dfaee4317a85e100a2011107cbb990fcfe8314a80c8752dd6d740587dd301c/replication-plan.json",
+      "sha256": "b4dfaee4317a85e100a2011107cbb990fcfe8314a80c8752dd6d740587dd301c",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/replication-plan.json"
+    },
+    {
+      "name": "phase_c_v2_prelaunch_hashes",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v2_prelaunch_hashes/5a8a6beca6cfb95830db5a77a5edf01dabd92c23917828608a038ae38fac4d5f/prelaunch-hashes.json",
+      "sha256": "5a8a6beca6cfb95830db5a77a5edf01dabd92c23917828608a038ae38fac4d5f",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/prelaunch-hashes.json"
+    },
+    {
+      "name": "phase_c_v2_prelaunch_hashes_sidecar",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_c_v2_prelaunch_hashes_sidecar/b52f18ea12541ad0311007b9b815a54916f33910a9cdc28384c29ab4d5b05088/prelaunch-hashes.sha256",
+      "sha256": "b52f18ea12541ad0311007b9b815a54916f33910a9cdc28384c29ab4d5b05088",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v2/prelaunch-hashes.sha256"
+    },
+    {
+      "name": "phase_a_run_django__django-10914",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_django__django-10914/9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e/run.json",
+      "sha256": "9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/run.json"
+    },
+    {
+      "name": "phase_a_run_sympy__sympy-11400",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sympy__sympy-11400/098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977/run.json",
+      "sha256": "098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/run.json"
+    },
+    {
+      "name": "phase_a_run_sphinx-doc__sphinx-10325",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sphinx-doc__sphinx-10325/b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0/run.json",
+      "sha256": "b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/run.json"
+    },
+    {
+      "name": "phase_a_run_django__django-10924",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_django__django-10924/d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef/run.json",
+      "sha256": "d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/run.json"
+    },
+    {
+      "name": "phase_a_run_sympy__sympy-11870",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sympy__sympy-11870/e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf/run.json",
+      "sha256": "e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/run.json"
+    },
+    {
+      "name": "phase_a_run_django__django-11001",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_django__django-11001/e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4/run.json",
+      "sha256": "e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/run.json"
+    },
+    {
+      "name": "phase_a_run_sympy__sympy-11897",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sympy__sympy-11897/ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a/run.json",
+      "sha256": "ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/run.json"
+    },
+    {
+      "name": "phase_a_run_sphinx-doc__sphinx-11445",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sphinx-doc__sphinx-11445/325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c/run.json",
+      "sha256": "325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/run.json"
+    },
+    {
+      "name": "phase_a_run_django__django-11019",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_django__django-11019/8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9/run.json",
+      "sha256": "8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/run.json"
+    },
+    {
+      "name": "phase_a_run_sympy__sympy-12171",
+      "path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/registration-snapshots/phase_a_run_sympy__sympy-12171/3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683/run.json",
+      "sha256": "3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683",
+      "source_path": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/run.json"
+    }
+  ],
+  "replication_plan_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+  "replication_plan_sha256": "4ce30f364c8b02386b93edc70115893668620b32835cebcb6762400bcfa6c3e3",
+  "schema": "contextfish.broad-eval.phase-c-replication-prelaunch-hashes.v3",
+  "task_inputs": [
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "django__django-10914",
+      "input_content_sha256": "71b4efdc837a3b37ba358214fbd0eedf6623b30be81f6ee7efc35fe46dad4f34",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+      "phase_a_run_json_sha256": "9e13cc3b9efa24ba3bb99e282899c567ffb475fe884e7f4842fdf901c7d5444e",
+      "replication_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "replication_manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "sympy__sympy-11400",
+      "input_content_sha256": "6b99f811c83418be7e75a5bf7cf2e0816a2f3bae19a736a9a8856b7c49a33e12",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+      "phase_a_run_json_sha256": "098752f4bc4b6a2fcbc0dc43c23c5dbb85513c468e6473008a417a3c5e4b2977",
+      "replication_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "replication_manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858"
+    },
+    {
+      "actual_manifest_matches_registered_plan": false,
+      "id": "sphinx-doc__sphinx-10325",
+      "input_content_sha256": "58aee96f914689f3a3b12b6de0135a06ce1c4d275148c3d4b3798782135d5c4f",
+      "phase_a_actual_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "phase_a_actual_manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+      "phase_a_run_json_sha256": "b0a792055ed211cccd6818ef353a48220bc0d94adf208f8018f25c33d97913d0",
+      "replication_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "replication_manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "django__django-10924",
+      "input_content_sha256": "a8b870aec1ed829d20b0252d7315f714e72cfb3e04329c03a6b1d4f25425ed97",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+      "phase_a_run_json_sha256": "d659d9789caa6e14acbd841465703a1947ec0c68575e6027389136b9947adbef",
+      "replication_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "replication_manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "sympy__sympy-11870",
+      "input_content_sha256": "1fb91baf36f116b8c35a6c2d724059cd93d184ceac93cee9f4eeb6ab53730c4d",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+      "phase_a_run_json_sha256": "e0ff3c2434abfb6aa0290c6d49e7d306f372d8f41c0cc6fcc95b10101aca1caf",
+      "replication_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "replication_manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "django__django-11001",
+      "input_content_sha256": "a97b430f8e8baec7719145eefa3d21f333f7da63008c79734001218073cdbb7f",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+      "phase_a_run_json_sha256": "e860aa6241e20c17088dbd03e8dedf39be03c17529ee5b0101bc0cdea329d1d4",
+      "replication_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "replication_manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "sympy__sympy-11897",
+      "input_content_sha256": "b7d114b1efee61fa0f58cc2244a976ddfe2cc67b3140abdb2a37b681af320af1",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+      "phase_a_run_json_sha256": "ef4f42bd4fb255a3311154df4a223c5823a0e5921d04561a881217f32332931a",
+      "replication_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "replication_manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "sphinx-doc__sphinx-11445",
+      "input_content_sha256": "f01e8bc6cfbe28d8dccead9311e629df00b0144cd5786ec2ad50814b58209888",
+      "phase_a_actual_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "phase_a_actual_manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+      "phase_a_run_json_sha256": "325f1ffcffa4a765f1a6cb94715e401f1714c8a140359a9d0daa754d1997218c",
+      "replication_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "replication_manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "django__django-11019",
+      "input_content_sha256": "e7789c01d916a7e7d80ded7b87b9aff52b3ca0d77d8a17c77855b098c15396b0",
+      "phase_a_actual_config_sha256": "6884c6a60c64dab9b3af0348368079a04691f0863624676a538d7d43a3be4660",
+      "phase_a_actual_manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921",
+      "phase_a_run_json_sha256": "8dccfb1e116bc1b145409575a4aa54c5e82da404b84e422b68b8e74af0c014e9",
+      "replication_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "replication_manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921"
+    },
+    {
+      "actual_manifest_matches_registered_plan": true,
+      "id": "sympy__sympy-12171",
+      "input_content_sha256": "bdc95d3d864845827b52496660af2491271ad5945b48622e812e12c6140b1f7a",
+      "phase_a_actual_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+      "phase_a_actual_manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9",
+      "phase_a_run_json_sha256": "3868862d9ef1864a6145f0d2f003e2b981f09d2dcfc3a7d8cb1a473a675f1683",
+      "replication_config_sha256": "61ae4372ac67cafbf25b0baea99220b98aa2a973a03955302981cac0b0305df7",
+      "replication_manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9"
+    }
+  ]
+}

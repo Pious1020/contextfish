@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "88b81a06eb635a1596617f8971fa97a84c069e93",
+      "base_tree": "6278d4c6f19396b4405b90faa5b1244844ee84bf",
+      "diagnostics": "Use the Python 3.9.6 executable at /tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8273/bin/python for local Python tests.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 3,
+          "selectors": 3,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8273/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "sphinx-doc__sphinx-8273",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "pyproject.toml"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sphinx.git",
+      "source_locator": "https://github.com/sphinx-doc/sphinx.git",
+      "split": "native-sphinx",
+      "task": "Generate man page section directories\n**Current man page generation does not conform to `MANPATH` search functionality**\r\nCurrently, all generated man pages are placed in to a single-level directory: `<build-dir>/man`. Unfortunately, this cannot be used in combination with the unix `MANPATH` environment variable. The `man` program explicitly looks for man pages in section directories (such as `man/man1`, etc.). \r\n\r\n**Describe the solution you'd like**\r\nIt would be great if sphinx would automatically create the section directories (e.g., `man/man1/`, `man/man3/`, etc.) and place each generated man page within appropriate section.\r\n\r\n**Describe alternatives you've considered**\r\nThis problem can be over come within our project\u2019s build system, ensuring the built man pages are installed in a correct location, but it would be nice if the build directory had the proper layout.\r\n\r\nI\u2019m happy to take a crack at implementing a fix, though this change in behavior may break some people who expect everything to appear in a `man/` directory. \r\n\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-8273/bin/python",
+        "{bench_dir}/broad_eval/sphinx/grade.py",
+        "--grader-context",
+        "sphinx-doc__sphinx-8273"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

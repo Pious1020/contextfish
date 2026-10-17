@@ -1,0 +1,18 @@
+{
+  "adapter": "codex",
+  "allow_login_shell": false,
+  "arms": [
+    "greedy-semantic_v3",
+    "greedy-spans_v3"
+  ],
+  "ask_for_approval": "never",
+  "attempts": 1,
+  "codex_binary": "codex",
+  "model": "gpt-6-luna",
+  "pack_budget": 2000,
+  "reasoning_effort": "max",
+  "sandbox": "workspace-write",
+  "schema": "contextfish.runner.v1",
+  "test_timeout_seconds": 300,
+  "wall_time_seconds": 240
+}

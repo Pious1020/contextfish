@@ -1,0 +1,282 @@
+{
+  "arms": [
+    "control",
+    "augment"
+  ],
+  "policy": "python-lexical-spans-v1",
+  "schema": "contextfish.post-search-feasibility.v1",
+  "selector_sha256": "95ffa3adc42c3a5b264c83bcd5b340b0461311a46206e7e54a6cfb9eb3e24de2",
+  "tasks": [
+    {
+      "base_commit": "790bb0bb2c03e7a07282e5f16f4b1fde35b8fcf5",
+      "git_url": "https://github.com/more-itertools/more-itertools.git",
+      "id": "more-itertools-1304",
+      "local_cache": "/tmp/contextfish-real-task-more-itertools",
+      "protected_test_paths": [
+        "tests",
+        "pyproject.toml",
+        "setup.cfg",
+        "tox.ini"
+      ],
+      "source_manifest": "bench/manifests/more-itertools-1304.json",
+      "source_manifest_sha256": "717f3775e2d522193f16e6621fc603e93fe2086c5a3793b5492e4d868f56a49a",
+      "split": "development-smoke",
+      "study_split": "reused-development-feasibility",
+      "task": "ichunked is documented as a lazy counterpart of chunked, but their chunk-size boundary behavior differs. With n=0 and a nonempty source, ichunked raises an islice ValueError instead of producing no chunks. Zero is used to disable a streaming stage, so this should emit nothing without advancing the source. The existing zero-size test covers only an empty iterable. Negative n should consistently raise ValueError with the message 'n must be at least 0', including with empty sources, as chunked does. Fix these boundary cases while preserving positive-size lazy chunk behavior and existing tests.",
+      "test_command": [
+        "python3",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/grade_more_itertools_1304.py"
+      ],
+      "test_timeout_seconds": 90
+    },
+    {
+      "base_commit": "110048f9837f8441ea536804115e80b69f400277",
+      "id": "psf__requests-1963",
+      "local_cache": "/tmp/contextfish-requests-native-eval",
+      "protected_test_paths": [
+        "test_requests.py",
+        "setup.py",
+        "setup.cfg",
+        "requirements.txt"
+      ],
+      "repo": "https://github.com/psf/requests.git",
+      "source_manifest": "bench/manifests/requests-1963.native.json",
+      "source_manifest_sha256": "818d45480380c5d08ec49eed607a09ada2553a5f79d549e010b349a5fdd48286",
+      "split": "development",
+      "study_split": "reused-development-feasibility",
+      "task": "Fix the redirect-chain regression in Session.resolve_redirects. Starting with a POST, a 303 response changes the next request to GET; if that GET then receives a 307, the final request must remain GET instead of reverting to the original POST. Preserve the existing method behavior for standalone 303 and 307 responses, and add a regression test that does not use the network.",
+      "test_command": [
+        "/tmp/contextfish-requests-eval-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/grade_requests_1963.py"
+      ],
+      "test_timeout_seconds": 90
+    },
+    {
+      "base_commit": "fe693c492242ae532211e0c173324f09ca8cf227",
+      "id": "psf__requests-2148",
+      "local_cache": "/tmp/contextfish-requests-native-eval",
+      "protected_test_paths": [
+        "setup.py",
+        "setup.cfg",
+        "requirements.txt",
+        "test_requests.py",
+        "tox.ini"
+      ],
+      "repo": "https://github.com/psf/requests.git",
+      "source_manifest": "bench/manifests/requests-2148.native.json",
+      "source_manifest_sha256": "e47a70be3d1e317833a6bfce92f09d4d1698daee27939a71e32ce7dbc66ec6ae",
+      "split": "development",
+      "study_split": "reused-development-feasibility",
+      "task": "When reading a response body, a socket.error from the underlying response stream currently escapes as a raw socket exception. Make response-body reads expose this transport failure through Requests' exception API, specifically requests.exceptions.ConnectionError, while preserving successful content reads and existing decode-error behavior. Add a local regression test that does not use the network.",
+      "test_command": [
+        "/tmp/contextfish-requests-eval-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/grade_requests_2148.py"
+      ],
+      "test_timeout_seconds": 90
+    },
+    {
+      "base_commit": "091991be0da19de9108dbe5e3752917fea3d7fdc",
+      "id": "psf__requests-2317",
+      "local_cache": "/tmp/contextfish-requests-native-eval",
+      "protected_test_paths": [
+        "test_requests.py",
+        "setup.py",
+        "setup.cfg",
+        "requirements.txt",
+        "tox.ini"
+      ],
+      "repo": "https://github.com/psf/requests.git",
+      "source_manifest": "bench/manifests/requests-2317.native.json",
+      "source_manifest_sha256": "1ec465928f9d4b649d351fab5aad0107c999e5010e5b7839c3df605a456f6631",
+      "split": "development",
+      "study_split": "reused-development-feasibility",
+      "task": "method = builtin_str(method) problem\nIn requests/sessions.py is a command:\n\nmethod = builtin_str(method)\nConverts method from\nb\u2019GET\u2019\nto\n\"b'GET\u2019\"\n\nWhich is the literal string, no longer a binary string.  When requests tries to use the method \"b'GET\u2019\u201d, it gets a 404 Not Found response.\n\nI am using python3.4 and python-neutronclient (2.3.9) with requests (2.4.3).  neutronclient is broken because it uses this \"args = utils.safe_encode_list(args)\" command which converts all the values to binary string, including method.\n\nI'm not sure if this is a bug with neutronclient or a bug with requests, but I'm starting here.  Seems if requests handled the method value being a binary string, we wouldn't have any problem.\n\nAlso, I tried in python2.6 and this bug doesn't exist there. Some difference between 2.6 and 3.4 makes this not work right.\n\n\nEnvironment note: This historical checkout targets older Python. For local checks, use /tmp/contextfish-requests-eval-env/bin/python (Python 3.9), with the checkout as working directory. Preserve existing text-method behavior.\n",
+      "test_command": [
+        "/tmp/contextfish-requests-eval-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/grade_requests_2317.py"
+      ],
+      "test_timeout_seconds": 90
+    },
+    {
+      "base_commit": "6995257cf470d2143ad1683824962de4071c0eb7",
+      "id": "pytest-dev__pytest-11143",
+      "local_cache": "/tmp/contextfish-pytest-11143-base-git",
+      "protected_test_paths": [
+        "testing",
+        "setup.py",
+        "setup.cfg",
+        "pyproject.toml",
+        "tox.ini"
+      ],
+      "repo": "https://github.com/pytest-dev/pytest.git",
+      "source_manifest": "bench/manifests/pytest-11143.native.json",
+      "source_manifest_sha256": "f7f72f84478998c4e8556f1a82011109f08a99e2227a4b1c7050e3d6a5343703",
+      "split": "development",
+      "study_split": "reused-development-feasibility",
+      "task": "Assertion rewriting fails during collection when the first expression in a test module is a number: pytest mistakes that expression for a module docstring and raises TypeError. Treat only an actual string module docstring as a docstring, so tests following a numeric expression collect and their assertions are rewritten normally. Add a regression test for a numeric first expression.",
+      "test_command": [
+        "/tmp/contextfish-pytest-11143-eval-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/grade_pytest_11143.py"
+      ],
+      "test_timeout_seconds": 90
+    },
+    {
+      "base_commit": "ef082ebb84f00e38af4e8880d04e8365c2766d34",
+      "base_tree": "1b6d22c787dafd5cd06615511a724216fad221bf",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure_and_code_exception": 1,
+          "passed": 1
+        },
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure_and_code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "django.db.utils.OperationalError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 2,
+        "official_p2p_count": 118,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "77691e7ec1c8244184431810e9cd8ea1cdff612626677b7ae9f74259ee112a7a",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11001",
+      "local_cache": "/tmp/contextfish-broad-sources/django.git",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "5008ba438dd8812be325d4d7b49d1b85b70b29e69c26485755264686246cec0c",
+      "source_locator": "https://github.com/django/django.git",
+      "source_manifest": "bench/broad_eval/frozen-inputs/django__django-11001/4b5cb995f4877477/manifest.json",
+      "source_manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+      "split": "heldout",
+      "study_split": "reused-development-feasibility",
+      "task": "Incorrect removal of order_by clause created as multiline RawSQL\nDescription\n\t\nHi.\nThe SQLCompiler is ripping off one of my \"order by\" clause, because he \"thinks\" the clause was already \"seen\" (in SQLCompiler.get_order_by()). I'm using expressions written as multiline RawSQLs, which are similar but not the same. \nThe bug is located in SQLCompiler.get_order_by(), somewhere around line computing part of SQL query without ordering:\nwithout_ordering = self.ordering_parts.search(sql).group(1)\nThe sql variable contains multiline sql. As a result, the self.ordering_parts regular expression is returning just a line containing ASC or DESC words. This line is added to seen set, and because my raw queries have identical last lines, only the first clasue is returing from SQLCompiler.get_order_by().\nAs a quick/temporal fix I can suggest making sql variable clean of newline characters, like this:\nsql_oneline = ' '.join(sql.split('\\n'))\nwithout_ordering = self.ordering_parts.search(sql_oneline).group(1)\nNote: beware of unicode (Py2.x u'') and EOL dragons (\\r).\nExample of my query:\n\treturn MyModel.objects.all().order_by(\n\t\tRawSQL('''\n\t\t\tcase when status in ('accepted', 'verification')\n\t\t\t\t then 2 else 1 end''', []).desc(),\n\t\tRawSQL('''\n\t\t\tcase when status in ('accepted', 'verification')\n\t\t\t\t then (accepted_datetime, preferred_datetime)\n\t\t\t\t else null end''', []).asc(),\n\t\tRawSQL('''\n\t\t\tcase when status not in ('accepted', 'verification')\n\t\t\t\t then (accepted_datetime, preferred_datetime, created_at)\n\t\t\t\t else null end''', []).desc())\nThe ordering_parts.search is returing accordingly:\n'\t\t\t\t then 2 else 1 end)'\n'\t\t\t\t else null end'\n'\t\t\t\t else null end'\nSecond RawSQL with a\t\t\t\t else null end part is removed from query.\nThe fun thing is that the issue can be solved by workaround by adding a space or any other char to the last line. \nSo in case of RawSQL I can just say, that current implementation of avoiding duplicates in order by clause works only for special/rare cases (or does not work in all cases). \nThe bug filed here is about wrong identification of duplicates (because it compares only last line of SQL passed to order by clause).\nHope my notes will help you fixing the issue. Sorry for my english.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/django/run_grader.py",
+        "django__django-11001"
+      ],
+      "test_timeout_seconds": 300
+    },
+    {
+      "base_commit": "879cc3da6249e920b8d54518a0ae06de835d7373",
+      "base_tree": "6e92992b42db253dea0da238b89e1897c702f217",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 64,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "ef28eb84141ad909c3732fc7473368f1c6a22510e9ed51190401876db8e003f9",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11133",
+      "local_cache": "/tmp/contextfish-broad-sources/django.git",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "f0d52731c844f2ec06a1071a3d69acd5bc59d24108360172c97a95a13b126625",
+      "source_locator": "https://github.com/django/django.git",
+      "source_manifest": "bench/broad_eval/frozen-inputs/django__django-11133/271cd47d219456a4/manifest.json",
+      "source_manifest_sha256": "166b1613cfc5cbe164e64e0d84292b0d99a5551481530134cb495bc9977139e0",
+      "split": "heldout",
+      "study_split": "reused-development-feasibility",
+      "task": "HttpResponse doesn't handle memoryview objects\nDescription\n\t\nI am trying to write a BinaryField retrieved from the database into a HttpResponse. When the database is Sqlite this works correctly, but Postgresql returns the contents of the field as a memoryview object and it seems like current Django doesn't like this combination:\nfrom django.http import HttpResponse\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# String content\nresponse = HttpResponse(\"My Content\")\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\nresponse.content\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# Out: b'My Content'\n# This is correct\n# Bytes content\nresponse = HttpResponse(b\"My Content\")\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \nresponse.content\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n# Out: b'My Content'\n# This is also correct\n# memoryview content\nresponse = HttpResponse(memoryview(b\"My Content\"))\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \nresponse.content\n# Out: b'<memory at 0x7fcc47ab2648>'\n# This is not correct, I am expecting b'My Content'\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/django/run_grader.py",
+        "django__django-11133"
+      ],
+      "test_timeout_seconds": 300
+    },
+    {
+      "base_commit": "19fc6376ce67d01ca37a91ef2f55ef769f50513a",
+      "base_tree": "a40bb59e08bec7f9c6358d078a7e3157760b7993",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 1,
+        "official_p2p_count": 40,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "82911ef505040e0688423dccb8f1556b97505a3ce227e71fa87985026f762282",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11179",
+      "local_cache": "/tmp/contextfish-broad-sources/django.git",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "0aa71badf7af7b8b4dd2cf39de7b68572d3fb1ae53f0edb4134db371686d1aa7",
+      "source_locator": "https://github.com/django/django.git",
+      "source_manifest": "bench/broad_eval/frozen-inputs/django__django-11179/9ec9d6eb69eac2e4/manifest.json",
+      "source_manifest_sha256": "6d56dbf195b6e23a870346c5e0231af7c2898c5c273d3d8bd83968a9dd836f98",
+      "split": "heldout",
+      "study_split": "reused-development-feasibility",
+      "task": "delete() on instances of models without any dependencies doesn't clear PKs.\nDescription\n\t\nDeleting any model with no dependencies not updates the PK on the model. It should be set to None after .delete() call.\nSee Django.db.models.deletion:276-281. Should update the model line 280.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/django/run_grader.py",
+        "django__django-11179"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ],
+  "wall_seconds": 240
+}

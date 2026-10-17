@@ -1,0 +1,33 @@
+{
+  "schema": "contextfish.bench.v1",
+  "evaluation_kind": "real_issue_development_native_adaptation",
+  "source_issue": "https://github.com/psf/requests/issues/2148",
+  "development_roster_note": "Additional native development adaptation alongside bench/manifests/pilot.issue-only.json; this standalone manifest is not merged into that frozen issue-only roster.",
+  "limitations": [
+    "Native offline grading adaptation, not official SWE-bench scoring.",
+    "Requires the Python 3.9 / pytest 7.4.4 environment at /tmp/contextfish-requests-eval-env.",
+    "The grader uses a local fake raw response, three boundary controls, and ten network-free upstream tests; the full network-dependent Requests suite is excluded.",
+    "Task is development-only and belongs to the issue-only pilot roster; it is not generated confirmation or heldout evidence."
+  ],
+  "tasks": [
+    {
+      "id": "psf__requests-2148",
+      "repo": "https://github.com/psf/requests.git",
+      "base_commit": "fe693c492242ae532211e0c173324f09ca8cf227",
+      "task": "When reading a response body, a socket.error from the underlying response stream currently escapes as a raw socket exception. Make response-body reads expose this transport failure through Requests' exception API, specifically requests.exceptions.ConnectionError, while preserving successful content reads and existing decode-error behavior. Add a local regression test that does not use the network.",
+      "split": "development",
+      "test_command": [
+        "/tmp/contextfish-requests-eval-env/bin/python",
+        "{bench_dir}/grade_requests_2148.py"
+      ],
+      "test_timeout_seconds": 90,
+      "protected_test_paths": [
+        "setup.py",
+        "setup.cfg",
+        "requirements.txt",
+        "test_requests.py",
+        "tox.ini"
+      ]
+    }
+  ]
+}

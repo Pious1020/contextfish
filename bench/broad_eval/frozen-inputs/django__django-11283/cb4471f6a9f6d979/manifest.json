@@ -1,0 +1,66 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "08a4ee06510ae45562c228eefbdcaac84bd38c7a",
+      "base_tree": "71d15fdb784d9ded9ba1d49f3a39f1cf39590674",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "django.db.utils.IntegrityError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "contrib/auth/migrations/0011_update_proxy_permissions.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 8,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "34aaaab59cfc18988a26db4e7c28d0e413e4961e1e796bd1c7bc6411dfd5dbff",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11283",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "08a134f0917acab859584405ea4ab77ce9730b90a3a11fdb3d45090d71489b0f",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "Migration auth.0011_update_proxy_permissions fails for models recreated as a proxy.\nDescription\n\t \n\t\t(last modified by Mariusz Felisiak)\n\t \nI am trying to update my project to Django 2.2. When I launch python manage.py migrate, I get this error message when migration auth.0011_update_proxy_permissions is applying (full stacktrace is available \u200bhere):\ndjango.db.utils.IntegrityError: duplicate key value violates unique constraint \"idx_18141_auth_permission_content_type_id_01ab375a_uniq\" DETAIL: Key (co.ntent_type_id, codename)=(12, add_agency) already exists.\nIt looks like the migration is trying to re-create already existing entries in the auth_permission table. At first I though it cloud because we recently renamed a model. But after digging and deleting the entries associated with the renamed model from our database in the auth_permission table, the problem still occurs with other proxy models.\nI tried to update directly from 2.0.13 and 2.1.8. The issues appeared each time. I also deleted my venv and recreated it without an effect.\nI searched for a ticket about this on the bug tracker but found nothing. I also posted this on \u200bdjango-users and was asked to report this here.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11283"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

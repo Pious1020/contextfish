@@ -1,0 +1,20 @@
+{
+  "schema": "contextfish.runner.v1",
+  "adapter": "codex",
+  "codex_binary": "codex",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "max",
+  "sandbox": "workspace-write",
+  "ask_for_approval": "never",
+  "attempts": 2,
+  "arms": ["ordinary", "greedy", "chess-material", "stockfish"],
+  "pack_budget": 8000,
+  "wall_time_seconds": 120,
+  "test_timeout_seconds": 90,
+  "selector_limits": {
+    "chess_nodes": 1000,
+    "chess_seed": 0,
+    "chess_feature": "density",
+    "chess_deadline_ms": 30000
+  }
+}

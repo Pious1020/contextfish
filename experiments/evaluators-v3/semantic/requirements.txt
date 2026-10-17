@@ -1,0 +1,6 @@
+# Isolated inference environment only; do not add these to project dependencies.
+torch==2.8.0
+transformers==4.57.3
+tokenizers==0.22.1
+huggingface-hub==0.34.4
+safetensors==0.6.2

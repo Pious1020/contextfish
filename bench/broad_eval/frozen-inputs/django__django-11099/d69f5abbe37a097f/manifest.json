@@ -1,0 +1,54 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "d26b2424437dabeeca94d7900b37d2df4410da0c",
+      "base_tree": "cb08383bf787f14b91e82664ebedf84c92748e51",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-django-env/bin/python for all task arms; login shells are disabled by harness configuration.",
+      "eligibility": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 2,
+          "passed": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 3,
+        "official_p2p_count": 19,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "04959a592788c803778193589f239dfcc5f7caa80597363dca6f2504debfb238",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-django-env/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "django__django-11099",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "setup.py"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/django.git",
+      "source_archive_sha256": "26357f46d580b4b7ec50e5331a1b23e11c301b2c1f5c5e1dd4ffcf6110aa0d5d",
+      "source_locator": "https://github.com/django/django.git",
+      "split": "heldout",
+      "task": "UsernameValidator allows trailing newline in usernames\nDescription\n\t\nASCIIUsernameValidator and UnicodeUsernameValidator use the regex \nr'^[\\w.@+-]+$'\nThe intent is to only allow alphanumeric characters as well as ., @, +, and -. However, a little known quirk of Python regexes is that $ will also match a trailing newline. Therefore, the user name validators will accept usernames which end with a newline. You can avoid this behavior by instead using \\A and \\Z to terminate regexes. For example, the validator regex could be changed to\nr'\\A[\\w.@+-]+\\Z'\nin order to reject usernames that end with a newline.\nI am not sure how to officially post a patch, but the required change is trivial - using the regex above in the two validators in contrib.auth.validators.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-django-env/bin/python",
+        "{bench_dir}/broad_eval/django/run_grader.py",
+        "django__django-11099"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

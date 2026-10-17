@@ -1,0 +1,892 @@
+{
+  "schema": "contextfish.broad-eval.eligibility.v1",
+  "roster_count": 30,
+  "eligible_count": 29,
+  "excluded_count": 1,
+  "tasks": [
+    {
+      "id": "django__django-10914",
+      "roster_index": 0,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 1,
+        "official_p2p_count": 98,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "58af3cab9d01bde8c00120b60fcea3818dc08040de117ce84726635dffdd9a8e",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b"
+    },
+    {
+      "id": "sympy__sympy-11400",
+      "roster_index": 1,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 2,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 2,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 29,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 29,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858"
+    },
+    {
+      "id": "sphinx-doc__sphinx-10325",
+      "roster_index": 2,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 5,
+          "selectors": 5,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0"
+    },
+    {
+      "id": "django__django-10924",
+      "roster_index": 3,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "TypeError",
+            "production_frames": [
+              "db/models/fields/__init__.py",
+              "forms/fields.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 1,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "418a17eede0c413fb5424bc202f1d1cd43d51ee67941370580e21b87be0550ce",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2"
+    },
+    {
+      "id": "sympy__sympy-11870",
+      "roster_index": 4,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 58,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 58,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d"
+    },
+    {
+      "id": "sphinx-doc__sphinx-10451",
+      "roster_index": 5,
+      "eligible": false,
+      "status": "not_admitted",
+      "planned_arms": [],
+      "reason": "Official P2P pytest selectors are malformed/truncated; zero tests run and pytest exits4. No label normalization or task substitution."
+    },
+    {
+      "id": "django__django-11001",
+      "roster_index": 6,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure_and_code_exception": 1,
+          "passed": 1
+        },
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure_and_code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "django.db.utils.OperationalError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 2,
+        "official_p2p_count": 118,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "77691e7ec1c8244184431810e9cd8ea1cdff612626677b7ae9f74259ee112a7a",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab"
+    },
+    {
+      "id": "sympy__sympy-11897",
+      "roster_index": 7,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 95,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 95,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495"
+    },
+    {
+      "id": "sphinx-doc__sphinx-11445",
+      "roster_index": 8,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 2,
+          "errors": 0,
+          "selectors": 2,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 8,
+          "selectors": 8,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf"
+    },
+    {
+      "id": "django__django-11019",
+      "roster_index": 9,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 11,
+          "assertion_failure_and_code_exception": 1,
+          "code_exception": 3,
+          "passed": 1
+        },
+        "baseline_regression": "mixed_assertion_and_code_exception",
+        "baseline_regression_classes": [
+          "assertion_failure",
+          "assertion_failure_and_code_exception",
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [
+              "django.forms.widgets.Media.merge"
+            ],
+            "exception_class": "TypeError",
+            "production_frames": []
+          },
+          {
+            "callable_contracts": [],
+            "exception_class": "django.forms.widgets.MediaOrderConflictWarning",
+            "production_frames": [
+              "forms/widgets.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 6,
+        "official_f2p_count": 16,
+        "official_p2p_count": 58,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "d7e6fa1c9a87c8dd1308c4c6c0f6aa0a2e7b7391c8c8de1b305ea5a9d15643ca",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "26948ac7aaff50b7a41669ce32ebcd96e598335dfc5161672529dbcb8b2ff921"
+    },
+    {
+      "id": "sympy__sympy-12171",
+      "roster_index": 10,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 8,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 8,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "08476e403d8c7eb078a6537c978b1157f632e7f5169f95b56c9aae63f1e043a9"
+    },
+    {
+      "id": "sphinx-doc__sphinx-7686",
+      "roster_index": 11,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 2,
+          "errors": 0,
+          "selectors": 2,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 15,
+          "selectors": 15,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "623de6173d42341af72e80b19f2fa5e26b94899d9bbc25f156f905a9187d8efb"
+    },
+    {
+      "id": "django__django-11039",
+      "roster_index": 12,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 88,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "93935e3cf4926f4b87d62dadfe6f3eba8273181a879b18bd726c211a4b73ce82",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "d7c7a039aba458b82dc0463f4decfa2f31fd3286e2b595f4597f422256a75f76"
+    },
+    {
+      "id": "sympy__sympy-12236",
+      "roster_index": 13,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 134,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 133,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "d7ee300c6e87551fc08b4fb3771bf98161d0e2be76d76962e339f8ba345e992b"
+    },
+    {
+      "id": "sphinx-doc__sphinx-7738",
+      "roster_index": 14,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 30,
+          "selectors": 30,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "a2ae120f28b6ff55d4333870538dd11c4cf32a85cc4cc58808e107983c88bebb"
+    },
+    {
+      "id": "django__django-11049",
+      "roster_index": 15,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 8,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "98cceb887d3def0a5ddaa960f6a7300a20618bfc37077cc7627969f8b76234b9",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "abc807e504dd0e4b3a602972c4a83d31fabd9e96507a7ca2644cf99c58a8bb39"
+    },
+    {
+      "id": "sympy__sympy-12419",
+      "roster_index": 16,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 25,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 25,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "44d20815b9c05bb2534fd6f5ebf4acd92ad8ddd5af9b9a1c419d801b20cc1cda"
+    },
+    {
+      "id": "sphinx-doc__sphinx-7975",
+      "roster_index": 17,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 7,
+          "selectors": 7,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "7737a3408c8d8016bc7b86314f7118fe237872b0ee83e2480abffd81a64e6974"
+    },
+    {
+      "id": "django__django-11099",
+      "roster_index": 18,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 2,
+          "passed": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 3,
+        "official_p2p_count": 19,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "04959a592788c803778193589f239dfcc5f7caa80597363dca6f2504debfb238",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "fbc571031ffa6f20f2a9786b1e5a229d3673c7cafc275d2c422df0ed317364fa"
+    },
+    {
+      "id": "sympy__sympy-12454",
+      "roster_index": 19,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "source_exception",
+        "f2p_baseline_failures": 0,
+        "f2p_baseline_source_exceptions": 2,
+        "f2p_named_selectors": 2,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 134,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 134,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "687bd9a35a1dcf1a0742b6aafa88af6913736276c6f3549890677d6327a2b94e"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8273",
+      "roster_index": 20,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 3,
+          "selectors": 3,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "c9f40ddd99998eba6540119095b7156c21b1bd69f7177c6be55f9fd7b7b9bd47"
+    },
+    {
+      "id": "django__django-11133",
+      "roster_index": 21,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 64,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "ef28eb84141ad909c3732fc7473368f1c6a22510e9ed51190401876db8e003f9",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "166b1613cfc5cbe164e64e0d84292b0d99a5551481530134cb495bc9977139e0"
+    },
+    {
+      "id": "sympy__sympy-12481",
+      "roster_index": 22,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "source_exception",
+        "f2p_baseline_failures": 0,
+        "f2p_baseline_source_exceptions": 1,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 7,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 7,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "8ee6b5a6fb6a8618761c17610f5bdc33345f05371287a1661bfc4d0bcbf19b1b"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8282",
+      "roster_index": 23,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 16,
+          "selectors": 16,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "d413fe836bf12e00989ab2a19c3d694cff0e1621bd23b65afa0c80b1d6693302"
+    },
+    {
+      "id": "django__django-11179",
+      "roster_index": 24,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "assertion_failure": 1
+        },
+        "baseline_regression": "assertion_failure",
+        "baseline_regression_classes": [
+          "assertion_failure"
+        ],
+        "exception_evidence": [],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 1,
+        "official_f2p_count": 1,
+        "official_p2p_count": 40,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "82911ef505040e0688423dccb8f1556b97505a3ce227e71fa87985026f762282",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "6d56dbf195b6e23a870346c5e0231af7c2898c5c273d3d8bd83968a9dd836f98"
+    },
+    {
+      "id": "sympy__sympy-13031",
+      "roster_index": 25,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 9,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 9,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "9168ce807851877ac440bf37857ebfa307d18999e945f2668366f3d8d4308bc6"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8435",
+      "roster_index": 26,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 1,
+          "errors": 0,
+          "selectors": 1,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 16,
+          "selectors": 16,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "f1500a1bc8e4ebc28f9f64305c772f22f5c39fb57ff095e31b705f7bf47eb171"
+    },
+    {
+      "id": "django__django-11283",
+      "roster_index": 27,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "ordinary",
+        "greedy-structure",
+        "greedy-focus-global"
+      ],
+      "native_preflight": {
+        "baseline_f2p_classification_counts": {
+          "code_exception": 1
+        },
+        "baseline_regression": "code_exception",
+        "baseline_regression_classes": [
+          "code_exception"
+        ],
+        "exception_evidence": [
+          {
+            "callable_contracts": [],
+            "exception_class": "django.db.utils.IntegrityError",
+            "production_frames": [
+              "db/backends/utils.py",
+              "db/backends/sqlite3/base.py",
+              "contrib/auth/migrations/0011_update_proxy_permissions.py",
+              "db/models/query.py",
+              "db/models/sql/compiler.py",
+              "db/utils.py"
+            ]
+          }
+        ],
+        "native_python": "3.9.6",
+        "nonrequired_skipped_tests": 0,
+        "official_f2p_count": 1,
+        "official_p2p_count": 8,
+        "requirements_py3_sha256": "7ecd6fdf3f828964c5221e2e5bc6ff3aa871a8efa2c6c69e5f4252f7b8abaf9c",
+        "status": "ready",
+        "test_patch_sha256": "34aaaab59cfc18988a26db4e7c28d0e413e4961e1e796bd1c7bc6411dfd5dbff",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "0bf6c93a700eba711d633bb61bb1bcb0e30370e4a000b1324e581f6991b75e7d"
+    },
+    {
+      "id": "sympy__sympy-13043",
+      "roster_index": 28,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-structure",
+        "greedy-focus-global",
+        "ordinary"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "f2p_baseline_failures": 1,
+        "f2p_baseline_source_exceptions": 0,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 1,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 1,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "manifest_sha256": "c70622d8aec8d6864c2936c7463f57ddc24a1f6c3b3950cc8024c4667a75db68"
+    },
+    {
+      "id": "sphinx-doc__sphinx-8474",
+      "roster_index": 29,
+      "eligible": true,
+      "status": "native_preflight_ready",
+      "planned_arms": [
+        "greedy-focus-global",
+        "ordinary",
+        "greedy-structure"
+      ],
+      "native_preflight": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 4,
+          "errors": 0,
+          "selectors": 4,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 436,
+          "selectors": 436,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "manifest_sha256": "28b64ddd2a1a12d361ac8078da8cfdd07471b122bbc8dff5d6b40031a3e76798"
+    }
+  ]
+}

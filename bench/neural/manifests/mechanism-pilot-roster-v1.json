@@ -1,0 +1,502 @@
+{
+  "schema": "contextfish.mechanism-pilot-roster.v1",
+  "created_utc": "2026-10-16T04:30:17.566351+00:00",
+  "status": "roster and branch execution order frozen; checkpoints/pairs/grades not yet collected",
+  "checkpoints": 8,
+  "arms": [
+    "empty",
+    "A",
+    "B",
+    "A+B"
+  ],
+  "continuations_per_arm": 2,
+  "planned_continuations": 64,
+  "completed_continuations": 0,
+  "distinct_tasks": 8,
+  "distinct_repositories": 5,
+  "seed": 131,
+  "randomization": "complete blocks: two repetitions of every arm per checkpoint; branch order shuffled before hosted outcomes",
+  "marginal_arm_assignment_probability": 0.25,
+  "conditional_assignment_probabilities": "log remaining count of chosen arm divided by remaining branches at dispatch",
+  "candidate_pair_policy": "public observable checkpoint and source only; no hidden tests/reference patches; pair/render feasibility locked before branch outcomes",
+  "later_policy": "same frozen deterministic repeated post-search selector for all arms",
+  "primary_purpose": "payload/usage/grade completeness and response variation; no correctness parity or efficiency claim",
+  "model": {
+    "kind": "contextfish.neural-bundle.v1",
+    "architecture": "source-conv-pairs-128-v1",
+    "parameters": 4640070,
+    "model_sha256": "2191d22714b152c45b38c4642b1f60e0ae33ca5bc447c65f54247d0a7f56a390",
+    "training_target": "masked-source-subwords+contrastive-source-views",
+    "calibrated": false
+  },
+  "neural_pilot_selector": "not deployed: outcome heads unrefined; pairs selected from public checkpoint evidence",
+  "tasks": [
+    {
+      "task_id": "tobymao__sqlglot-2582",
+      "repository": "tobymao/sqlglot",
+      "public_task": "runs/neural/environment-pilot-batch-v1/tobymao__sqlglot/public-task.json",
+      "public_task_sha256": "425e0142d62f363221f5f061a7be4002520c24f7a30cfaf28a6a3c30ba0b9f59",
+      "qualification": "runs/neural/environment-pilot-batch-v1/tobymao__sqlglot/qualification.json",
+      "qualification_sha256": "2e6826fd2a7d6a696fb65634083e09842183d074f37e881acbda992b40fa6bc3",
+      "branches_in_execution_order": [
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "joke2k__faker-1043",
+      "repository": "joke2k/faker",
+      "public_task": "runs/neural/environment-pilot-batch-v1/joke2k__faker/public-task.json",
+      "public_task_sha256": "b5441afe153c3041e5e8bfbc1cb08213520d535125d4d80d013dcd99012958db",
+      "qualification": "runs/neural/environment-pilot-batch-v1/joke2k__faker/qualification.json",
+      "qualification_sha256": "2bebadeeeaeabdb37c7e32ee2e54dfbc883a596ad5fe648cb4cb34ef6262a567",
+      "branches_in_execution_order": [
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "A+B",
+          "continuation": 1
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "PyCQA__pyflakes-410",
+      "repository": "pycqa/pyflakes",
+      "public_task": "runs/neural/environment-pilot-third-roster-v1/pycqa__pyflakes/public-task.json",
+      "public_task_sha256": "5538e7524c383ef3d93d24d3be4aa83b2fa631c40570bcec4874300bf3037045",
+      "qualification": "runs/neural/environment-pilot-third-roster-v1/pycqa__pyflakes/qualification.json",
+      "qualification_sha256": "2bdc227813c760dd70c19841f990c7f1bc5b8d676f469395c57bb1ab3fa69c0f",
+      "branches_in_execution_order": [
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "PyCQA__pyflakes-668",
+      "repository": "pycqa/pyflakes",
+      "public_task": "runs/neural/environment-pyflakes-priority0-v1/public-task.json",
+      "public_task_sha256": "b0c2986afa1a10b5e694128f4fc6bcc1df3b8c1bbd6aea921097f22098716db6",
+      "qualification": "runs/neural/environment-pyflakes-priority0-v1/qualification.json",
+      "qualification_sha256": "54b37276eed568fbfaa62ef6f2c655b49ca8a122d20d0430d29419aaf066d486",
+      "branches_in_execution_order": [
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "marshmallow-code__apispec-616",
+      "repository": "marshmallow-code/apispec",
+      "public_task": "runs/neural/environment-pilot-repairs-v1/marshmallow-code__apispec/public-task.json",
+      "public_task_sha256": "8fb98fcd0cb6dc1b1bfdd7e2f6768042180f29988b9929238faa35bbf0f10d0f",
+      "qualification": "runs/neural/environment-pilot-repairs-v1/marshmallow-code__apispec/qualification.json",
+      "qualification_sha256": "1439cfcc94cecafc3847536a7c76990cf2cd320dc7974b2b5f8a07baaa473190",
+      "branches_in_execution_order": [
+        {
+          "arm": "A",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "A+B",
+          "continuation": 1
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "joke2k__faker-568",
+      "repository": "joke2k/faker",
+      "public_task": "runs/neural/environment-pilot-third-roster-v1/joke2k__faker/public-task.json",
+      "public_task_sha256": "a894b0e6ea5ff610cf1b49f2e503d073abe59ff5eae2efbf45c732f49c9fb47c",
+      "qualification": "runs/neural/environment-pilot-third-roster-v1/joke2k__faker/qualification.json",
+      "qualification_sha256": "ef8cbb5435d123cccd54bacb0c71f32dd57a5cda6b03ccdf6c7490b7392b97c9",
+      "branches_in_execution_order": [
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "hynek__structlog-350",
+      "repository": "hynek/structlog",
+      "public_task": "runs/neural/environment-pilot-batch-v1/hynek__structlog/public-task.json",
+      "public_task_sha256": "f339a36df17865d318be00aa4bfc601728b2589cd7b621dcd3ed67f25f65df28",
+      "qualification": "runs/neural/environment-pilot-batch-v1/hynek__structlog/qualification.json",
+      "qualification_sha256": "91667762252230afcd39a820c94d1164347f43a542754a0827e4890226e710f6",
+      "branches_in_execution_order": [
+        {
+          "arm": "A",
+          "continuation": 2
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    },
+    {
+      "task_id": "PyCQA__pyflakes-606",
+      "repository": "pycqa/pyflakes",
+      "public_task": "runs/neural/environment-pilot-second-issues-v1/pycqa__pyflakes/public-task.json",
+      "public_task_sha256": "61e67d52fc86473c7e2273f0fddefabfb14049907cf95f21125e698d64714842",
+      "qualification": "runs/neural/environment-pilot-second-issues-v1/pycqa__pyflakes/qualification.json",
+      "qualification_sha256": "3c9ca9e6f222a1d9ffccf057e8b51731700b360f48e4d227484fc75915f264df",
+      "branches_in_execution_order": [
+        {
+          "arm": "A+B",
+          "continuation": 1
+        },
+        {
+          "arm": "B",
+          "continuation": 2
+        },
+        {
+          "arm": "empty",
+          "continuation": 1
+        },
+        {
+          "arm": "A",
+          "continuation": 1
+        },
+        {
+          "arm": "A+B",
+          "continuation": 2
+        },
+        {
+          "arm": "B",
+          "continuation": 1
+        },
+        {
+          "arm": "empty",
+          "continuation": 2
+        },
+        {
+          "arm": "A",
+          "continuation": 2
+        }
+      ],
+      "pair_binding": "must be checkpoint-admissible and frozen before branch dispatch"
+    }
+  ],
+  "environment_attempts": [
+    {
+      "task_id": "PyCQA__pyflakes-668",
+      "status": "qualified",
+      "report": "runs/neural/environment-pyflakes-priority0-v1/qualification.json",
+      "sha256": "54b37276eed568fbfaa62ef6f2c655b49ca8a122d20d0430d29419aaf066d486"
+    },
+    {
+      "task_id": "asottile__pyupgrade-250",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-batch-v1/asottile__pyupgrade/qualification.json",
+      "sha256": "51d1ca15489a3c84e905ab2483b74392a99af2bdde1549b54e33609f47cbd68a"
+    },
+    {
+      "task_id": "hynek__structlog-350",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-batch-v1/hynek__structlog/qualification.json",
+      "sha256": "91667762252230afcd39a820c94d1164347f43a542754a0827e4890226e710f6"
+    },
+    {
+      "task_id": "joke2k__faker-1043",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-batch-v1/joke2k__faker/qualification.json",
+      "sha256": "2bebadeeeaeabdb37c7e32ee2e54dfbc883a596ad5fe648cb4cb34ef6262a567"
+    },
+    {
+      "task_id": "marshmallow-code__apispec-616",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-batch-v1/marshmallow-code__apispec/qualification.json",
+      "sha256": "1117741af91f94dab7e2321fae80163f8ca85a0f29e15587ed21471006a329a2"
+    },
+    {
+      "task_id": "pre-commit__pre-commit-hooks-850",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-batch-v1/pre-commit__pre-commit-hooks/qualification.json",
+      "sha256": "9636aacf1469cff4caa5c7590b297ceeea799d3daf4fdffd7b03be677cb7ce42"
+    },
+    {
+      "task_id": "PyCQA__flake8-bugbear-216",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-batch-v1/pycqa__flake8-bugbear/qualification.json",
+      "sha256": "f5deee8d270c716279798ee75d4cedf7a64a285f4039ce3b3024ec9d7ebf51b0"
+    },
+    {
+      "task_id": "tobymao__sqlglot-2582",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-batch-v1/tobymao__sqlglot/qualification.json",
+      "sha256": "2e6826fd2a7d6a696fb65634083e09842183d074f37e881acbda992b40fa6bc3"
+    },
+    {
+      "task_id": "asottile__pyupgrade-545",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-repairs-v1/asottile__pyupgrade/qualification.json",
+      "sha256": "1ec42d15889fc0dd088d590766ed663c2f070bda976e4390c269d05e57e85655"
+    },
+    {
+      "task_id": "marshmallow-code__apispec-616",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-repairs-v1/marshmallow-code__apispec/qualification.json",
+      "sha256": "1439cfcc94cecafc3847536a7c76990cf2cd320dc7974b2b5f8a07baaa473190"
+    },
+    {
+      "task_id": "pre-commit__pre-commit-hooks-509",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-repairs-v1/pre-commit__pre-commit-hooks/qualification.json",
+      "sha256": "5f2cc9287e4f9451356d8a6a6af135c71f7d5c34d2e7c19e9d3070f80cd2e58d"
+    },
+    {
+      "task_id": "PyCQA__flake8-bugbear-216",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-repairs-v1/pycqa__flake8-bugbear/qualification.json",
+      "sha256": "5285cafcda53cfdc39334e5d67eaf5a757224794d73698fcd0f2db1d504b8c02"
+    },
+    {
+      "task_id": "andialbrecht__sqlparse-764",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-additional-v1/andialbrecht__sqlparse/qualification.json",
+      "sha256": "64881e642b20c42d034350678eb0fb3e7dde6c6c4e7963a433e95f64fbc40049"
+    },
+    {
+      "task_id": "m-lundberg__simple-pid-4",
+      "status": "qualification failed",
+      "report": "runs/neural/environment-pilot-additional-v1/m-lundberg__simple-pid/qualification.json",
+      "sha256": "954c892a11328d2e2abeed5e38258ad7c6e4ecb0ccef0beedb081ca174d0796c"
+    },
+    {
+      "task_id": "mahmoud__boltons-271",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-additional-v1/mahmoud__boltons/qualification.json",
+      "sha256": "b384b1bbc3b5193ffa899eb3ab25321be31926adae08c28aa0fe5f5a9e681fa8"
+    },
+    {
+      "task_id": "hynek__structlog-478",
+      "status": "qualification failed: base/reference tests disagree or environment unsupported",
+      "report": "runs/neural/environment-pilot-second-issues-v1/hynek__structlog/qualification.json",
+      "sha256": "7731c8ba57a41e8ddb12b8f918a08acd9a8e2e8ad5461b976798adeef92eed1d"
+    },
+    {
+      "task_id": "PyCQA__pyflakes-606",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-second-issues-v1/pycqa__pyflakes/qualification.json",
+      "sha256": "3c9ca9e6f222a1d9ffccf057e8b51731700b360f48e4d227484fc75915f264df"
+    },
+    {
+      "task_id": "tobymao__sqlglot-3077",
+      "status": "qualification failed",
+      "report": "runs/neural/environment-pilot-second-issues-v1/tobymao__sqlglot/qualification.json",
+      "sha256": "f1ed06d16eb7e7a40dfc6e97c9fdc23f3a5913bbd8e06d2e09e87e719d98ef8c"
+    },
+    {
+      "task_id": "joke2k__faker-568",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-third-roster-v1/joke2k__faker/qualification.json",
+      "sha256": "ef8cbb5435d123cccd54bacb0c71f32dd57a5cda6b03ccdf6c7490b7392b97c9"
+    },
+    {
+      "task_id": "PyCQA__pyflakes-410",
+      "status": "qualified",
+      "report": "runs/neural/environment-pilot-third-roster-v1/pycqa__pyflakes/qualification.json",
+      "sha256": "2bdc227813c760dd70c19841f990c7f1bc5b8d676f469395c57bb1ab3fa69c0f"
+    }
+  ],
+  "manifest_sha256": "2ebc013651617d2d466b38efd1a8b9e9992f87cb7ac0d79adae6055a5bd54941"
+}

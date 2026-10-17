@@ -1,0 +1,7 @@
+{
+  "files": {
+    "bench/broad_eval/sphinx/grade.py": "019afdba1d6d0366488a7734e3906918489b494229e8ea368e04f761a85f257e",
+    "bench/broad_eval/dataset/heldout-sphinx.json": "b7ac03fe294b7bc0f30542cfb5fb203d2c4333d392ddca3034a024cd8b5487b8"
+  },
+  "note": "Frozen before first coding agent. Per-task environment inventories preserved in preflight evidence."
+}

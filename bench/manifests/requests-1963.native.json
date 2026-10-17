@@ -1,0 +1,32 @@
+{
+  "schema": "contextfish.bench.v1",
+  "evaluation_kind": "real_issue_development_native_adaptation",
+  "source_issue": "https://github.com/psf/requests/pull/1963",
+  "development_roster_note": "Additional native development adaptation alongside bench/manifests/pilot.issue-only.json; this standalone manifest is not merged into that file.",
+  "limitations": [
+    "Native offline grading adaptation, not official SWE-bench scoring.",
+    "Historical Python 3.9 runtime and pytest 7.4.4 are required at the absolute local path in test_command.",
+    "The grader uses one local redirect-chain regression and two positive controls plus ten network-free upstream tests; the full network-dependent Requests suite is excluded.",
+    "Task is development-only and belongs to the issue-only pilot roster; it is not generated confirmation or heldout evidence."
+  ],
+  "tasks": [
+    {
+      "id": "psf__requests-1963",
+      "repo": "https://github.com/psf/requests.git",
+      "base_commit": "110048f9837f8441ea536804115e80b69f400277",
+      "task": "Fix the redirect-chain regression in Session.resolve_redirects. Starting with a POST, a 303 response changes the next request to GET; if that GET then receives a 307, the final request must remain GET instead of reverting to the original POST. Preserve the existing method behavior for standalone 303 and 307 responses, and add a regression test that does not use the network.",
+      "split": "development",
+      "test_command": [
+        "/tmp/contextfish-requests-eval-env/bin/python",
+        "{bench_dir}/grade_requests_1963.py"
+      ],
+      "test_timeout_seconds": 90,
+      "protected_test_paths": [
+        "test_requests.py",
+        "setup.py",
+        "setup.cfg",
+        "requirements.txt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "752d3285d250bbaf673cff25e83f03f247502021",
+      "base_tree": "fbb6251bd0af33c7bd224c796b57ea40a9b7de5f",
+      "diagnostics": "Use the Python 3.9.6 executable at /tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-7686/bin/python for local Python tests.",
+      "eligibility": {
+        "baseline_regression": "assertion_failure",
+        "completeness": "JUnit test count equaled unique official selector count for both groups",
+        "fail_to_pass": {
+          "assertion_failures": 2,
+          "errors": 0,
+          "selectors": 2,
+          "skipped": 0
+        },
+        "native_python": "3.9.6",
+        "pass_to_pass": {
+          "errors": 0,
+          "passed": 15,
+          "selectors": 15,
+          "skipped": 0
+        },
+        "status": "ready"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-7686/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      },
+      "id": "sphinx-doc__sphinx-7686",
+      "protected_test_paths": [
+        "tests",
+        "setup.cfg",
+        "tox.ini",
+        "pyproject.toml"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sphinx.git",
+      "source_locator": "https://github.com/sphinx-doc/sphinx.git",
+      "split": "native-sphinx",
+      "task": "autosummary: The members variable for module template contains imported members\n**Describe the bug**\r\nautosummary: The members variable for module template contains imported members even if autosummary_imported_members is False.\r\n\r\n**To Reproduce**\r\n\r\n```\r\n# _templates/autosummary/module.rst\r\n{{ fullname | escape | underline }}\r\n\r\n.. automodule:: {{ fullname }}\r\n\r\n   .. autosummary::\r\n   {% for item in members %}\r\n      {{ item }}\r\n   {%- endfor %}\r\n\r\n```\r\n```\r\n# example.py\r\nimport os\r\n```\r\n```\r\n# index.rst\r\n.. autosummary::\r\n   :toctree: generated\r\n\r\n   example\r\n```\r\n```\r\n# conf.py\r\nautosummary_generate = True\r\nautosummary_imported_members = False\r\n```\r\n\r\nAs a result, I got following output:\r\n```\r\n# generated/example.rst\r\nexample\r\n=======\r\n\r\n.. automodule:: example\r\n\r\n   .. autosummary::\r\n\r\n      __builtins__\r\n      __cached__\r\n      __doc__\r\n      __file__\r\n      __loader__\r\n      __name__\r\n      __package__\r\n      __spec__\r\n      os\r\n```\r\n\r\n**Expected behavior**\r\nThe template variable `members` should not contain imported members when `autosummary_imported_members` is False.\r\n\r\n**Your project**\r\nNo\r\n\r\n**Screenshots**\r\nNo\r\n\r\n**Environment info**\r\n- OS: Mac\r\n- Python version: 3.8.2\r\n- Sphinx version: 3.1.0dev\r\n- Sphinx extensions:  sphinx.ext.autosummary\r\n- Extra tools: No\r\n\r\n**Additional context**\r\nNo\r\n\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sphinx/envs/sphinx-doc__sphinx-7686/bin/python",
+        "{bench_dir}/broad_eval/sphinx/grade.py",
+        "--grader-context",
+        "sphinx-doc__sphinx-7686"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

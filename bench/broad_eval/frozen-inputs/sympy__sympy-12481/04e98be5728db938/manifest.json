@@ -1,0 +1,59 @@
+{
+  "grading": {
+    "official_swebench_harness": false,
+    "type": "native_official_test_patch_adaptation"
+  },
+  "schema": "contextfish.bench.v1",
+  "tasks": [
+    {
+      "base_commit": "c807dfe7569692cad24f02a08477b70c1679a4dd",
+      "base_tree": "681d4c53ed71341550ad9791d1979e987add7690",
+      "baseline_wrapper_result_path": "/tmp/contextfish-broad-sympy-baseline/sympy__sympy-12481/wrapper-output.json",
+      "baseline_wrapper_result_sha256": "73e7ef1f0862ad445c0c212be87c460f48aa02a84632b45b1301dcb43bc0c770",
+      "diagnostics": "Use absolute Python executable /tmp/contextfish-broad-sympy-py39/bin/python for all task arms; the task wrapper runs official SymPy selectors in a grader-only checkout.",
+      "eligibility": {
+        "baseline_regression": "source_exception",
+        "f2p_baseline_failures": 0,
+        "f2p_baseline_source_exceptions": 1,
+        "f2p_named_selectors": 1,
+        "native_python": "3.9.6",
+        "p2p_baseline_passes": 7,
+        "p2p_expected_to_fail": 0,
+        "p2p_named_selectors": 7,
+        "skipped_tests": 0,
+        "status": "ready",
+        "upstream_sanity": "passed"
+      },
+      "environment": {
+        "PATH": "/tmp/contextfish-broad-sympy-py39/bin:/Users/piousvir/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin",
+        "PYTHONPATH": "/private/tmp/contextfish-broad-sympy-py39/lib/python3.9/site-packages"
+      },
+      "environment_setup_commit": "50b81f9f6be151014501ffac44e5dc6b2416938f",
+      "grader_metadata_sha256": "6de4f09ceec0fbda73694a2ad6481f7923e6011f2c4eccdaf12bab6a8e699aa6",
+      "grader_test_patch_sha256": "ac2897ba0d07b4380520cda45f06c18668ba307d53e50d12c11041a9f97eacc0",
+      "id": "sympy__sympy-12481",
+      "protected_test_paths": [
+        "sympy/combinatorics/tests/test_permutations.py",
+        "sympy/utilities/runtests.py",
+        "sympy/utilities/pytest.py",
+        "bin/test"
+      ],
+      "repo": "/tmp/contextfish-broad-sources/sympy.git",
+      "runtime_file_sha256": {
+        "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+        "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+      },
+      "source_locator": "https://github.com/sympy/sympy.git",
+      "task": "`Permutation` constructor fails with non-disjoint cycles\nCalling `Permutation([[0,1],[0,1]])` raises a `ValueError` instead of constructing the identity permutation.  If the cycles passed in are non-disjoint, they should be applied in left-to-right order and the resulting permutation should be returned.\r\n\r\nThis should be easy to compute.  I don't see a reason why non-disjoint cycles should be forbidden.\n",
+      "test_command": [
+        "/tmp/contextfish-broad-sympy-py39/bin/python",
+        "{bench_dir}/broad_eval/sympy/grade_task.py",
+        "--task",
+        "sympy__sympy-12481",
+        "--timeout",
+        "300"
+      ],
+      "test_timeout_seconds": 300
+    }
+  ]
+}

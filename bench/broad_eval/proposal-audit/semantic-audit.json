@@ -1,0 +1,279 @@
+{
+  "schema": "contextfish.semantic-negative-control-audit.v1",
+  "classification": "frozen-exploratory-negative-control; not admission-qualified",
+  "frozen_inputs": {
+    "evaluator_path": "experiments/evaluators-v3/semantic/evaluator.py",
+    "evaluator_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+    "expected_evaluator_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+    "experiment_manifest_path": "experiments/evaluators-v3/semantic/experiment-manifest.json",
+    "experiment_manifest_sha256": "06c22128c77638e447f74d18e66166629c18bc97e7aff0ce3f79876d42f49fce",
+    "expected_experiment_manifest_sha256": "06c22128c77638e447f74d18e66166629c18bc97e7aff0ce3f79876d42f49fce",
+    "all_manifested_experiment_files_match": true,
+    "experiment_files": {
+      "README.md": {
+        "expected_sha256": "a859c1a2570d9b8d315274df34853fedad9409c39151770b3267fca8c79d61a3",
+        "actual_sha256": "a859c1a2570d9b8d315274df34853fedad9409c39151770b3267fca8c79d61a3",
+        "matches": true
+      },
+      "build_manifest.py": {
+        "expected_sha256": "01a2d3e7e9535da7da157345a15a7e29dd46ef98ec7b4beb99544f163834bf80",
+        "actual_sha256": "01a2d3e7e9535da7da157345a15a7e29dd46ef98ec7b4beb99544f163834bf80",
+        "matches": true
+      },
+      "dev-screen-results.json": {
+        "expected_sha256": "a47598f7408aa3d60b8c567cf187a9dbceacbab1c6c9c3501b8fd3655aef245f",
+        "actual_sha256": "a47598f7408aa3d60b8c567cf187a9dbceacbab1c6c9c3501b8fd3655aef245f",
+        "matches": true
+      },
+      "evaluator.py": {
+        "expected_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+        "actual_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+        "matches": true
+      },
+      "evaluator_variants.py": {
+        "expected_sha256": "f453e36908043e4cbff1c864cd5f04a6a264012110f6d428215eb51a8c541ad6",
+        "actual_sha256": "f453e36908043e4cbff1c864cd5f04a6a264012110f6d428215eb51a8c541ad6",
+        "matches": true
+      },
+      "fetch_model.py": {
+        "expected_sha256": "4f2d06b7d6ee85fb43eb125c93651c99790847a433b14e3672ef0f91e26d08f6",
+        "actual_sha256": "4f2d06b7d6ee85fb43eb125c93651c99790847a433b14e3672ef0f91e26d08f6",
+        "matches": true
+      },
+      "fetch_ms_marco_probe.py": {
+        "expected_sha256": "6c62abd6c9b42b7fb58165bfe0048c8ca01e0d840989fe73a103058c0cf6aed2",
+        "actual_sha256": "6c62abd6c9b42b7fb58165bfe0048c8ca01e0d840989fe73a103058c0cf6aed2",
+        "matches": true
+      },
+      "fusion-sweep-results.json": {
+        "expected_sha256": "58b2f950d63f85b009e3590477b1a10b79b89255ee92817d5351f192d7b92417",
+        "actual_sha256": "58b2f950d63f85b009e3590477b1a10b79b89255ee92817d5351f192d7b92417",
+        "matches": true
+      },
+      "model-manifest.json": {
+        "expected_sha256": "33777f998928a4983b9da1ccef45e91b14c61999fbc30de1f2f52341c65b52fd",
+        "actual_sha256": "33777f998928a4983b9da1ccef45e91b14c61999fbc30de1f2f52341c65b52fd",
+        "matches": true
+      },
+      "msmarco-probe-fusion-sweep-results.json": {
+        "expected_sha256": "83ae887e0b354c8086cd0d8f778878b1df12f93fbacd2e3ea520c9de5c04ca6d",
+        "actual_sha256": "83ae887e0b354c8086cd0d8f778878b1df12f93fbacd2e3ea520c9de5c04ca6d",
+        "matches": true
+      },
+      "msmarco-probe-manifest.json": {
+        "expected_sha256": "90d9057469e6c6b9fe21a04b4270f47a4aec80b9fe3fc27b130e76ac99dce65d",
+        "actual_sha256": "90d9057469e6c6b9fe21a04b4270f47a4aec80b9fe3fc27b130e76ac99dce65d",
+        "matches": true
+      },
+      "pack-dev-screen-results.json": {
+        "expected_sha256": "b936b3a8c5f5f9bf7622edd5779486868734a378ae41c9dfca1289f7b497de45",
+        "actual_sha256": "b936b3a8c5f5f9bf7622edd5779486868734a378ae41c9dfca1289f7b497de45",
+        "matches": true
+      },
+      "proposal-pack-dev-screen-results.json": {
+        "expected_sha256": "e543447943d85bb8ae383b24ea7495b14998814fee6abb6b80e8c704c696496d",
+        "actual_sha256": "e543447943d85bb8ae383b24ea7495b14998814fee6abb6b80e8c704c696496d",
+        "matches": true
+      },
+      "requirements.lock.txt": {
+        "expected_sha256": "8aef165a2c711dbd83228a1053b64e54211a0c2e60456a1ca9305459eea3c21a",
+        "actual_sha256": "8aef165a2c711dbd83228a1053b64e54211a0c2e60456a1ca9305459eea3c21a",
+        "matches": true
+      },
+      "requirements.txt": {
+        "expected_sha256": "1890c1136a98796dc67af9e62a89b6a9fdcac224574d4eaedc841ccf416ab41e",
+        "actual_sha256": "1890c1136a98796dc67af9e62a89b6a9fdcac224574d4eaedc841ccf416ab41e",
+        "matches": true
+      },
+      "score_cli.py": {
+        "expected_sha256": "e1b8ab95d3201682419816a99755b88410df45fb0f7d5756a3deb286c7da13d1",
+        "actual_sha256": "e1b8ab95d3201682419816a99755b88410df45fb0f7d5756a3deb286c7da13d1",
+        "matches": true
+      },
+      "screen_dev.py": {
+        "expected_sha256": "ca60038eb9b87cf579a216f28922542b676d7935377c45b53b1a34b4c28c707b",
+        "actual_sha256": "ca60038eb9b87cf579a216f28922542b676d7935377c45b53b1a34b4c28c707b",
+        "matches": true
+      },
+      "screen_pack_dev.py": {
+        "expected_sha256": "f65e1b03d4db3ed8feeb421bcb9c6cd3da3ee84844b5b29c236ab215efeb3e30",
+        "actual_sha256": "f65e1b03d4db3ed8feeb421bcb9c6cd3da3ee84844b5b29c236ab215efeb3e30",
+        "matches": true
+      },
+      "sweep_dev.py": {
+        "expected_sha256": "d5342f476d2ee0c000242617aa48ee5c1da33023a12e96361396a800c2ee24a2",
+        "actual_sha256": "d5342f476d2ee0c000242617aa48ee5c1da33023a12e96361396a800c2ee24a2",
+        "matches": true
+      }
+    },
+    "amendment_path": "bench/broad_eval/AMENDMENT_01.md",
+    "amendment_sha256": "f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3",
+    "default_fusion": {
+      "semantic": 0.45,
+      "structure": 0.3,
+      "bm25f": 0.25,
+      "entrypoint": "evaluate() invokes STAQC_DEFAULT"
+    },
+    "alternative_fusion_grid_used_for_default_audit": false
+  },
+  "screen_reproduction": {
+    "frozen_screen_path": "experiments/evaluators-v3/semantic/pack-dev-screen-results.json",
+    "reproduced_screen_path": "bench/broad_eval/proposal-audit/semantic-pack-dev-reproduced.json",
+    "reproduced_sha256": "3dd00faa302e351904023bf5eb1711ae8a8cf975db2e78729b01f7a34369bd17",
+    "case_count": 18,
+    "scales": [
+      0.7,
+      1.0,
+      1.35
+    ],
+    "all_deterministic_case_metrics_selections_negative_hits_relations_and_pool_hashes_match_frozen_screen": true,
+    "negative_selection_differences_vs_structure_across_cases_and_scales": [],
+    "budget_1_00": {
+      "fresh-specs": {
+        "structure": {
+          "case_count": 12,
+          "positive_weighted_recall": 0.6875,
+          "negative_hit_count": 9,
+          "negative_requirement_count": 12,
+          "negative_hit_rate": 0.75,
+          "mean_context_tokens": 153.25,
+          "mean_evaluator_ms": 1.3133125030435622,
+          "mean_selector_ms": 3.287045139586553
+        },
+        "semantic": {
+          "case_count": 12,
+          "positive_weighted_recall": 0.625,
+          "negative_hit_count": 9,
+          "negative_requirement_count": 12,
+          "negative_hit_rate": 0.75,
+          "mean_context_tokens": 145.58333333333334,
+          "mean_evaluator_ms": 1664.0094062313437,
+          "mean_selector_ms": 3.3073056547436863
+        }
+      },
+      "round2-specs": {
+        "structure": {
+          "case_count": 6,
+          "positive_weighted_recall": 0.7631578947368421,
+          "negative_hit_count": 7,
+          "negative_requirement_count": 8,
+          "negative_hit_rate": 0.875,
+          "mean_context_tokens": 281.3333333333333,
+          "mean_evaluator_ms": 4.470742850874861,
+          "mean_selector_ms": 3.427360982944568
+        },
+        "semantic": {
+          "case_count": 6,
+          "positive_weighted_recall": 0.7105263157894737,
+          "negative_hit_count": 7,
+          "negative_requirement_count": 8,
+          "negative_hit_rate": 0.875,
+          "mean_context_tokens": 276.8333333333333,
+          "mean_evaluator_ms": 1778.384097153321,
+          "mean_selector_ms": 3.3468818097996214
+        }
+      }
+    },
+    "screen_contract_checks": "The runner validates via contextfish.evaluation._validate; it checks exact ordered IDs, protected candidate projection, relationships, cost, mandatory pins, and conflicts, and requires one pool fingerprint across treatments at every budget scale."
+  },
+  "model_provenance": {
+    "manifest_path": "experiments/evaluators-v3/semantic/model-manifest.json",
+    "manifest_sha256": "33777f998928a4983b9da1ccef45e91b14c61999fbc30de1f2f52341c65b52fd",
+    "model_id": "NamanAgnih0tri/code-reranker-miniLM-staqc",
+    "revision": "9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+    "declared_license": "Apache-2.0",
+    "model_assets_match_manifest": true,
+    "asset_bytes": 91811818,
+    "model_assets": {
+      "config.json": {
+        "expected_sha256": "e3210d88ec9538219084e2d22c929dff1be96656234869d360472948e4dc3b68",
+        "actual_sha256": "e3210d88ec9538219084e2d22c929dff1be96656234869d360472948e4dc3b68",
+        "expected_size": 852,
+        "actual_size": 852,
+        "matches": true
+      },
+      "model.safetensors": {
+        "expected_sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+        "actual_sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+        "expected_size": 90866412,
+        "actual_size": 90866412,
+        "matches": true
+      },
+      "special_tokens_map.json": {
+        "expected_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "actual_sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "expected_size": 125,
+        "actual_size": 125,
+        "matches": true
+      },
+      "tokenizer.json": {
+        "expected_sha256": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+        "actual_sha256": "91f1def9b9391fdabe028cd3f3fcc4efd34e5d1f08c3bf2de513ebb5911a1854",
+        "expected_size": 711649,
+        "actual_size": 711649,
+        "matches": true
+      },
+      "tokenizer_config.json": {
+        "expected_sha256": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0",
+        "actual_sha256": "7b082b48a08a0b5c5939d99472e33addce3d96202155e33f7928cecd171186a0",
+        "expected_size": 1272,
+        "actual_size": 1272,
+        "matches": true
+      },
+      "vocab.txt": {
+        "expected_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "actual_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "expected_size": 231508,
+        "actual_size": 231508,
+        "matches": true
+      }
+    },
+    "runtime": {
+      "python": "3.13.7",
+      "torch": "2.8.0",
+      "transformers": "4.57.3",
+      "tokenizers": "0.22.1",
+      "safetensors": "0.6.2",
+      "huggingface_hub": "0.34.4",
+      "device": "CPU",
+      "isolated_environment_size_bytes": 467600043
+    },
+    "offline_and_code_loading": "evaluate() launches the local score CLI with HF_HUB_OFFLINE=1 and TRANSFORMERS_OFFLINE=1; score_cli uses local_files_only=True and trust_remote_code=False for tokenizer and model; config has no auto_map; model fetcher refuses auto_map. The independent full-screen rerun completed using only the local model directory.",
+    "input_truncation": {
+      "max_sequence_length": 384,
+      "max_query_tokens": 192,
+      "query_retained": "up to the query cap",
+      "document_truncation": "right-truncated by tokenizer truncation=only_second"
+    },
+    "model_reloaded_per_evaluator_call": true
+  },
+  "contract_audit": {
+    "fixed_pool_membership_and_order": "pass; result is a deepcopy; candidate list is modified in place without inserts/deletes/reordering; independent runner checks exact ID sequence.",
+    "source_text_spans_hashes_metadata": "pass; only value/covers/reasons and scorer are assigned; existing _validate protects other candidate fields, and runner compares protected projections.",
+    "cost_pins_conflicts": "pass; mandatory candidates are skipped; runner checks costs, mandatory flags and conflicts; pinned adversarial check in frozen DEV screen passed.",
+    "relationships": "pass; evaluator does not modify retrieval relationships; both _validate and runner check them.",
+    "scores": "bounded through existing _validate to integer 0..1000; covers are deduplicated and capped at 64."
+  },
+  "negative_control_conclusion": {
+    "recall_floor_failed_in_both_dev_suites": true,
+    "explicit_negative_hits_increased_vs_structure": false,
+    "admission_qualified": false,
+    "keep_rejection_preserved": true,
+    "real_agent_run": "Per amendment, may run only as the frozen exploratory negative control across all 29 eligible tasks, with no subset selection based on outcomes; its poor DEV retrieval metrics are a valid pre-registered reason to retain explicit negative-control labeling, not a reason to cancel the user-requested agent trial.",
+    "latency_tradeoff": "About 1.66 s per fresh-spec pool and 1.78 s per round2-spec pool in the reproduction, versus roughly 1–4 ms for structure. The model is loaded per scorer call.",
+    "limits": [
+      "The 18 generated DEV cases are small and do not predict agent causality or token gains.",
+      "StaQC is trained on Python question-to-code pairs; its transfer to the repository evidence task is unsupported by the DEV results.",
+      "The model ignores candidate cost when scoring, and right-truncates the document at 384 total pair tokens.",
+      "The third-party model card license and training-data claim are recorded as declared, not independently audited.",
+      "Historical fusion grids/proposal ablations were not substituted for the frozen default and do not change its admission status."
+    ]
+  },
+  "scope": {
+    "natural_roster_or_task_data_read": false,
+    "campaign_outcomes_read": false,
+    "coding_agent_calls_made": false,
+    "prototype_or_src_edited": false,
+    "owned_artifacts_directory": "bench/broad_eval/proposal-audit"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "contextfish.sympy-native-grader-freeze.v1",
+  "status": "frozen_before_model_trials",
+  "native_adaptation": true,
+  "official_swebench_harness": false,
+  "runtime_files": {
+    "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+    "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+  },
+  "supporting_scripts": {
+    "bench/broad_eval/sympy/prepare_grader_metadata.py": "5489fc37e146900b8839fbb66a967718745df707ad6c865dd73a05c54e976f8e",
+    "bench/broad_eval/sympy/baseline_preflight.py": "05b83b392f21d95e6e8318337ef70fccebcc3e78fa5727394b672d2e95681490",
+    "bench/broad_eval/sympy/build_manifest_fragment.py": "efd59f51ce580893ea3eef98a339c9ad9587b86acd0d36e9709950325f61d379"
+  },
+  "python_executable": "/tmp/contextfish-broad-sympy-py39/bin/python",
+  "python_version": "3.9.6",
+  "python_packages": {
+    "mpmath": "1.1.0",
+    "pytest": "7.4.4"
+  },
+  "source_cache": "/tmp/contextfish-broad-sources/sympy.git",
+  "source_cache_read_only": true,
+  "baseline_report_sha256": "4ae0f6130f3ce7f9bada144944f93ae04e315ce32233ad8bb69a6f2f2e94d867",
+  "grader_export_sha256": "2d2fd5a8763dea34649057e4521475d3519f2e1cc25b71987a764498898cfd42",
+  "candidate_manifest_sha256": "5608994beb90e9b8a02b71cfed5828f49733976667a45f1a66b5f1209c6e11c0",
+  "per_task_grader_inputs": [
+    {
+      "id": "sympy__sympy-11400",
+      "grader_metadata_sha256": "f269ec9d00c590dbe6736204d80376e447fde7d51fe4c2193dacd269409dfc24",
+      "test_patch_sha256": "e9398bf638c46e8c411f2eb3e8f096b92c4638ba896ac68d120fe810b7b1b0f4"
+    },
+    {
+      "id": "sympy__sympy-11870",
+      "grader_metadata_sha256": "4e60e393307bd467426d4bbbffeb56afe0e5384417c1be77a32b6fdb9292f2f5",
+      "test_patch_sha256": "0a8abafeed218953c8a64ccba38c0f9ff027e7b372f0176e8a43d0a208fa84f1"
+    },
+    {
+      "id": "sympy__sympy-11897",
+      "grader_metadata_sha256": "7ac73fe2a01f0251959b187bb5e6c0c1614400a07e8731d638891813ce0ef789",
+      "test_patch_sha256": "f537d4b33fe513c146093c2e0f9d666b679e747583749fc1c4b5f36a205d446a"
+    },
+    {
+      "id": "sympy__sympy-12171",
+      "grader_metadata_sha256": "be475ca813b96baf7b9931ea830437e01a29d0ecba0380d516ca0586e08e2591",
+      "test_patch_sha256": "4e0dcceec782a7eb6996e6102808f989593578825a2cb057d00a8b97f179e251"
+    },
+    {
+      "id": "sympy__sympy-12236",
+      "grader_metadata_sha256": "e759da7ea4603e7d422315382dd8a8bfc11e390228d2ed69bd5b334a1d7c0363",
+      "test_patch_sha256": "7fc044fc0ff2661fe19d4dcb9e3c57f53dc5348e6110cc92289b9b6f04a9a876"
+    },
+    {
+      "id": "sympy__sympy-12419",
+      "grader_metadata_sha256": "3939537fb6ba00f459b8c8091e67f303aa2fe79e7e65c7560af1c672ed60e9f0",
+      "test_patch_sha256": "750840d1dc46b2982e8e62ac6dccd676a46b4fbf192db63276f104466d1c10f7"
+    },
+    {
+      "id": "sympy__sympy-12454",
+      "grader_metadata_sha256": "ad35da056d3a83016c74e43f51d83228fd7afe4c7e794e4a0b8c78bac17744ab",
+      "test_patch_sha256": "53a2caaaf6eeee5e091fe08b54d88640ed78122e9c1d703b9c4f1457538e6426"
+    },
+    {
+      "id": "sympy__sympy-12481",
+      "grader_metadata_sha256": "6de4f09ceec0fbda73694a2ad6481f7923e6011f2c4eccdaf12bab6a8e699aa6",
+      "test_patch_sha256": "ac2897ba0d07b4380520cda45f06c18668ba307d53e50d12c11041a9f97eacc0"
+    },
+    {
+      "id": "sympy__sympy-13031",
+      "grader_metadata_sha256": "e1d1d2661d0c23d24cfe6739503485bd0a8dfe7fc1184b50882ad6bf2dad5615",
+      "test_patch_sha256": "faa01e288c166b11d427d443f8ab6853dae3e52fe43aa3f1ac8048e3addb598e"
+    },
+    {
+      "id": "sympy__sympy-13043",
+      "grader_metadata_sha256": "4d97268140e357cf2d5eb9f28e94eb1ffbce4affe1bf2c544f20c95c48226058",
+      "test_patch_sha256": "99da78005b1c8053e0e96d68da287864ed671bad554c14ca92a2b9137dd2de15"
+    }
+  ],
+  "manifest_fragment_sha256": "e66030f69c26a43be412c0bc9f1a5aa825d235e8e49b2a30769852b4f4a0644d",
+  "gold_implementation_patch_column_read": false
+}

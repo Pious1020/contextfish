@@ -1,0 +1,439 @@
+{
+  "created_at_utc": "2026-10-14T05:23:21.822992+00:00",
+  "pairs": [
+    {
+      "task_id": "django__django-10914",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "13068e150eb4b55e1e37f7ccb48d2831aa8648e16ff154d2c7c977d780d8f2a9",
+        "reconstructed_sha256": "13068e150eb4b55e1e37f7ccb48d2831aa8648e16ff154d2c7c977d780d8f2a9",
+        "reconstruction_matches": true,
+        "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+        "pack_path": "runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "32a6d3e134305feae7684d608909b26284a8de7d6d55673220949dddbb2e33d2"
+      },
+      "treatment": {
+        "pool_sha256": "9fc1ea8a9a8418a0f32f34b7bf1522a9be77edae540409835c238e2c5b4c6c22",
+        "reconstructed_sha256": "9fc1ea8a9a8418a0f32f34b7bf1522a9be77edae540409835c238e2c5b4c6c22",
+        "reconstruction_matches": true,
+        "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+        "pack_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/01-greedy-spans_v3/pack.json",
+        "index_sha256": "12e342bfb8ea63204374a687b8d9f43460f48acf4176c5758e197c7b5c64a0bc"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "django__django-10914",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "13068e150eb4b55e1e37f7ccb48d2831aa8648e16ff154d2c7c977d780d8f2a9",
+        "reconstructed_sha256": "13068e150eb4b55e1e37f7ccb48d2831aa8648e16ff154d2c7c977d780d8f2a9",
+        "reconstruction_matches": true,
+        "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+        "pack_path": "runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "32a6d3e134305feae7684d608909b26284a8de7d6d55673220949dddbb2e33d2"
+      },
+      "treatment": {
+        "pool_sha256": "9fc1ea8a9a8418a0f32f34b7bf1522a9be77edae540409835c238e2c5b4c6c22",
+        "reconstructed_sha256": "9fc1ea8a9a8418a0f32f34b7bf1522a9be77edae540409835c238e2c5b4c6c22",
+        "reconstruction_matches": true,
+        "manifest_sha256": "2b78032d10a4b4158d70ca806aad0bc64c73a8072ae43d1c40cd3385cc13108b",
+        "pack_path": "runs/broad-eval/phase-b/django__django-10914/attempts/django__django-10914/attempt-001/02-greedy-semantic_v3/pack.json",
+        "index_sha256": "31fcea847f00575352810b189257f10a869452a06eb75f668b2f52fac58bab07"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sympy__sympy-11400",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "85577d64e4f0f6d9b7f38d31ce131d8d1678d37a03702c93eabd20386044ccbb",
+        "reconstructed_sha256": "85577d64e4f0f6d9b7f38d31ce131d8d1678d37a03702c93eabd20386044ccbb",
+        "reconstruction_matches": true,
+        "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+        "pack_path": "runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-structure/pack.json",
+        "index_sha256": "343f92698538ded2a2e6cc48f9ee37da4f299824af339b55074fbabdf4831a88"
+      },
+      "treatment": {
+        "pool_sha256": "4e6794164e25b7d55d32e83ee1b7ab153d3c321de1527b32898fe90e7e0e4b79",
+        "reconstructed_sha256": "4e6794164e25b7d55d32e83ee1b7ab153d3c321de1527b32898fe90e7e0e4b79",
+        "reconstruction_matches": true,
+        "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+        "pack_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/02-greedy-spans_v3/pack.json",
+        "index_sha256": "5ffabfb3963544f37a90687fcebd18e64443ec5a0b4ac0bf79af9dfc5456fac4"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 9
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sympy__sympy-11400",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "85577d64e4f0f6d9b7f38d31ce131d8d1678d37a03702c93eabd20386044ccbb",
+        "reconstructed_sha256": "85577d64e4f0f6d9b7f38d31ce131d8d1678d37a03702c93eabd20386044ccbb",
+        "reconstruction_matches": true,
+        "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+        "pack_path": "runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-structure/pack.json",
+        "index_sha256": "343f92698538ded2a2e6cc48f9ee37da4f299824af339b55074fbabdf4831a88"
+      },
+      "treatment": {
+        "pool_sha256": "4e6794164e25b7d55d32e83ee1b7ab153d3c321de1527b32898fe90e7e0e4b79",
+        "reconstructed_sha256": "4e6794164e25b7d55d32e83ee1b7ab153d3c321de1527b32898fe90e7e0e4b79",
+        "reconstruction_matches": true,
+        "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+        "pack_path": "runs/broad-eval/phase-b/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/01-greedy-semantic_v3/pack.json",
+        "index_sha256": "51b118fde4151d33acd6209c06afff1bfc480b17eeceffb348126c044ea1d46c"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 9
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-10325",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "644e9086746659163e42401fd496d6d075972b73cde64bbdf708ac524013a9b7",
+        "reconstructed_sha256": "644e9086746659163e42401fd496d6d075972b73cde64bbdf708ac524013a9b7",
+        "reconstruction_matches": true,
+        "manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+        "pack_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/03-greedy-structure/pack.json",
+        "index_sha256": "bad1488fa02ceebfd48f5d4194851ae2615fa54812540e3c80e5d7fc7b465186"
+      },
+      "treatment": {
+        "pool_sha256": "ca6a576bc0082fd3cd65f68d56d80af3bd5b1d4646cbfd3552313d509f7d1170",
+        "reconstructed_sha256": "ca6a576bc0082fd3cd65f68d56d80af3bd5b1d4646cbfd3552313d509f7d1170",
+        "reconstruction_matches": true,
+        "manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0",
+        "pack_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/01-greedy-spans_v3/pack.json",
+        "index_sha256": "ed7a2cfcc0f99f44d96d211130f1c0d0623655ee071644fb6cd34646895275ba"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 114,
+      "candidate_ids_identical": false,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": false,
+      "task_field_differences": [
+        "diagnostics",
+        "eligibility",
+        "split"
+      ],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-10325",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "644e9086746659163e42401fd496d6d075972b73cde64bbdf708ac524013a9b7",
+        "reconstructed_sha256": "644e9086746659163e42401fd496d6d075972b73cde64bbdf708ac524013a9b7",
+        "reconstruction_matches": true,
+        "manifest_sha256": "52813be54f1ef5225331d52de3fb37a22f52f044d6edf6308e2bc65e80d1eb5f",
+        "pack_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/03-greedy-structure/pack.json",
+        "index_sha256": "bad1488fa02ceebfd48f5d4194851ae2615fa54812540e3c80e5d7fc7b465186"
+      },
+      "treatment": {
+        "pool_sha256": "ca6a576bc0082fd3cd65f68d56d80af3bd5b1d4646cbfd3552313d509f7d1170",
+        "reconstructed_sha256": "ca6a576bc0082fd3cd65f68d56d80af3bd5b1d4646cbfd3552313d509f7d1170",
+        "reconstruction_matches": true,
+        "manifest_sha256": "e5582375970da6f373033b09e5bbe8f5bca1b88d2d1aeb6cd06c33eb1d734ba0",
+        "pack_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-greedy-semantic_v3/pack.json",
+        "index_sha256": "5214d7bfbf946130f1dce4f34051ce5c5f42183bf8af65e926d9170820b9fd28"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 114,
+      "candidate_ids_identical": false,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": false,
+      "task_field_differences": [
+        "diagnostics",
+        "eligibility",
+        "split"
+      ],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "django__django-10924",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "32021d6b8b5cf56a5546adc56a932b76fa0d26a7118cd2cba2b86626e1c9e5f0",
+        "reconstructed_sha256": "32021d6b8b5cf56a5546adc56a932b76fa0d26a7118cd2cba2b86626e1c9e5f0",
+        "reconstruction_matches": true,
+        "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+        "pack_path": "runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "ccf139f1e164b373780c58836624576e4c6c6cf5b35bd439a620439a7f46320d"
+      },
+      "treatment": {
+        "pool_sha256": "1782e2e6f6f96345838a65fdb79f5b17ef46bd8be9fcd9a7f9df0d40ffdbbdce",
+        "reconstructed_sha256": "1782e2e6f6f96345838a65fdb79f5b17ef46bd8be9fcd9a7f9df0d40ffdbbdce",
+        "reconstruction_matches": true,
+        "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+        "pack_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-spans_v3/pack.json",
+        "index_sha256": "ee7aebdd18fc46886da8a95e6bf36ba69a440d70aec3ceae904fe3f61b670569"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "django__django-10924",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "32021d6b8b5cf56a5546adc56a932b76fa0d26a7118cd2cba2b86626e1c9e5f0",
+        "reconstructed_sha256": "32021d6b8b5cf56a5546adc56a932b76fa0d26a7118cd2cba2b86626e1c9e5f0",
+        "reconstruction_matches": true,
+        "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+        "pack_path": "runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "ccf139f1e164b373780c58836624576e4c6c6cf5b35bd439a620439a7f46320d"
+      },
+      "treatment": {
+        "pool_sha256": "1782e2e6f6f96345838a65fdb79f5b17ef46bd8be9fcd9a7f9df0d40ffdbbdce",
+        "reconstructed_sha256": "1782e2e6f6f96345838a65fdb79f5b17ef46bd8be9fcd9a7f9df0d40ffdbbdce",
+        "reconstruction_matches": true,
+        "manifest_sha256": "58418fe88ede08249d7a400ddcd0bbb0682a8a0ae8756702450c2faa76fb55c2",
+        "pack_path": "runs/broad-eval/phase-b/django__django-10924/attempts/django__django-10924/attempt-001/01-greedy-semantic_v3/pack.json",
+        "index_sha256": "8ff661b55762e067428baf69cf13acc74cdf2d1f09e5bf5e44cdd4525487bef5"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sympy__sympy-11870",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "b06bbc57dd65ea8e74914096eabac1d54b639559bd6842b9af461378e2cd5dd6",
+        "reconstructed_sha256": "b06bbc57dd65ea8e74914096eabac1d54b639559bd6842b9af461378e2cd5dd6",
+        "reconstruction_matches": true,
+        "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+        "pack_path": "runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-structure/pack.json",
+        "index_sha256": "4571472e50b81ed202b6667359de468cf68913c22ef0f8f729b20ba5c99156aa"
+      },
+      "treatment": {
+        "pool_sha256": "a9bdad5ee525da0e302de15621a02c4a5768c40b62613332c58fe6474f9c7fa9",
+        "reconstructed_sha256": "a9bdad5ee525da0e302de15621a02c4a5768c40b62613332c58fe6474f9c7fa9",
+        "reconstruction_matches": true,
+        "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+        "pack_path": "runs/broad-eval/phase-b/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-spans_v3/pack.json",
+        "index_sha256": "fac17130ee68a373dd78c61e15026d664f36eaafc92ebece13ee6517a16b5233"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 7
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sympy__sympy-11870",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "b06bbc57dd65ea8e74914096eabac1d54b639559bd6842b9af461378e2cd5dd6",
+        "reconstructed_sha256": "b06bbc57dd65ea8e74914096eabac1d54b639559bd6842b9af461378e2cd5dd6",
+        "reconstruction_matches": true,
+        "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+        "pack_path": "runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/01-greedy-structure/pack.json",
+        "index_sha256": "4571472e50b81ed202b6667359de468cf68913c22ef0f8f729b20ba5c99156aa"
+      },
+      "treatment": {
+        "pool_sha256": "a9bdad5ee525da0e302de15621a02c4a5768c40b62613332c58fe6474f9c7fa9",
+        "reconstructed_sha256": "a9bdad5ee525da0e302de15621a02c4a5768c40b62613332c58fe6474f9c7fa9",
+        "reconstruction_matches": true,
+        "manifest_sha256": "ca34fa2ac9592c299f793b83fc7ac72f1cf4b12398ea707447c63035fa3a329d",
+        "pack_path": "runs/broad-eval/phase-b/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/02-greedy-semantic_v3/pack.json",
+        "index_sha256": "d01c8d01edc1d18466f5c1e723ef16d9f9253e79eb693001cc97015002a96b9b"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 7
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "django__django-11001",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "e01fcb9a4da4c5f7f5679cd478f218870a6df2ff66257d746b35218ed19287ec",
+        "reconstructed_sha256": "e01fcb9a4da4c5f7f5679cd478f218870a6df2ff66257d746b35218ed19287ec",
+        "reconstruction_matches": true,
+        "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+        "pack_path": "runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "b78003c8d22ab447c61629c3cb2b56d25eb4b3f147594cc990166091eeda92e8"
+      },
+      "treatment": {
+        "pool_sha256": "e056c229bb7b858c9302de853e3cb2ade7808a58a5864c6d7b0ff7527e8cc9fe",
+        "reconstructed_sha256": "e056c229bb7b858c9302de853e3cb2ade7808a58a5864c6d7b0ff7527e8cc9fe",
+        "reconstruction_matches": true,
+        "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+        "pack_path": "runs/broad-eval/phase-b/django__django-11001/attempts/django__django-11001/attempt-001/01-greedy-spans_v3/pack.json",
+        "index_sha256": "700f4ae62c407d901108504b897676e2c49a46c81e2e036c30bf5a0d409b74cb"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "django__django-11001",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "e01fcb9a4da4c5f7f5679cd478f218870a6df2ff66257d746b35218ed19287ec",
+        "reconstructed_sha256": "e01fcb9a4da4c5f7f5679cd478f218870a6df2ff66257d746b35218ed19287ec",
+        "reconstruction_matches": true,
+        "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+        "pack_path": "runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/02-greedy-structure/pack.json",
+        "index_sha256": "b78003c8d22ab447c61629c3cb2b56d25eb4b3f147594cc990166091eeda92e8"
+      },
+      "treatment": {
+        "pool_sha256": "e056c229bb7b858c9302de853e3cb2ade7808a58a5864c6d7b0ff7527e8cc9fe",
+        "reconstructed_sha256": "e056c229bb7b858c9302de853e3cb2ade7808a58a5864c6d7b0ff7527e8cc9fe",
+        "reconstruction_matches": true,
+        "manifest_sha256": "93abfb848fe9dc1550615fd1663a9690872611711f140068116106b7478780ab",
+        "pack_path": "runs/broad-eval/phase-b/django__django-11001/attempts/django__django-11001/attempt-001/02-greedy-semantic_v3/pack.json",
+        "index_sha256": "34f6a8d1ecc4605ce765c2efa193d44fcdb7c541ea0448a38b9023e2164cbb69"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sympy__sympy-11897",
+      "arm": "greedy-semantic_v3",
+      "baseline": {
+        "pool_sha256": "f3446251bae2c0b70dbdcfe541ed4f97c830b2108494678b7f6a0662b4689626",
+        "reconstructed_sha256": "f3446251bae2c0b70dbdcfe541ed4f97c830b2108494678b7f6a0662b4689626",
+        "reconstruction_matches": true,
+        "manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+        "pack_path": "runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/01-greedy-structure/pack.json",
+        "index_sha256": "a063a2d3a6254800afa3eef191022d8b68870a9846c7d0b7a3faf6490f90dea3"
+      },
+      "treatment": {
+        "pool_sha256": "5cc7f0d5225c4943bd543ca94709271d4c8054855bc74a764a0a9fa694a4a884",
+        "reconstructed_sha256": "5cc7f0d5225c4943bd543ca94709271d4c8054855bc74a764a0a9fa694a4a884",
+        "reconstruction_matches": true,
+        "manifest_sha256": "5998278476c26444d16eb44b66264449cea605bc5ae586cd602a4275d1afc495",
+        "pack_path": "runs/broad-eval/phase-b/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/01-greedy-semantic_v3/pack.json",
+        "index_sha256": "be7bb00feb79f1349f6c69ec3395f5e60fb91a5f929e9bf9d3b278c7412e5208"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 8
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-11445",
+      "arm": "greedy-spans_v3",
+      "baseline": {
+        "pool_sha256": "ba74cc41dcb8babe11f809470acda3f1f4fa206f4f4e729d44c130635dd35e8a",
+        "reconstructed_sha256": "ba74cc41dcb8babe11f809470acda3f1f4fa206f4f4e729d44c130635dd35e8a",
+        "reconstruction_matches": true,
+        "manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+        "pack_path": "runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/03-greedy-structure/pack.json",
+        "index_sha256": "8a72f1a1f50a26fc31513008e1588c49639d9116af78e94a9694771ba02081e1"
+      },
+      "treatment": {
+        "pool_sha256": "875f827eea0e0d0c156486982c03a212da77c9bd5a73badb928d6be935a0709a",
+        "reconstructed_sha256": "875f827eea0e0d0c156486982c03a212da77c9bd5a73badb928d6be935a0709a",
+        "reconstruction_matches": true,
+        "manifest_sha256": "370ac1ea6aada99d508c2e426b845872f88e9e416a49fa54f7ee17bdce1e40bf",
+        "pack_path": "runs/broad-eval/phase-b/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/01-greedy-spans_v3/pack.json",
+        "index_sha256": "179a0ac445c34d459dbf65e03eb57ce88106cb232174a2316776cca58269a372"
+      },
+      "baseline_candidate_count": 128,
+      "treatment_candidate_count": 128,
+      "common_candidate_count": 128,
+      "candidate_ids_identical": true,
+      "protected_field_difference_counts": {
+        "symbols": 1
+      },
+      "symbol_order_canonicalized_fingerprints_equal": true,
+      "task_field_differences": [],
+      "original_pool_fingerprints_equal": false
+    }
+  ],
+  "notes": [
+    "Original fingerprints are retained; canonicalization is diagnostic, not a replacement for recorded provenance.",
+    "Index caches were written before agent execution; compact costs/pins/conflicts are taken from the actual pack.",
+    "A reconstruction must match its original hash before protected-field diagnosis is accepted.",
+    "Sphinx 10325 has a documented diagnostic-wording difference between its initial Phase A and later master/B/C inputs."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "contextfish.bench.v1",
+  "evaluation_kind": "real_issue_development_native_adaptation",
+  "source_issue": "https://github.com/pytest-dev/pytest/issues/11143",
+  "development_roster_note": "Additional native development adaptation alongside bench/manifests/pilot.issue-only.json; this standalone manifest is not merged into that frozen issue-only roster.",
+  "limitations": [
+    "Native offline grading adaptation, not official SWE-bench scoring.",
+    "Requires the isolated Python 3.9 / pytest 7.4.4 environment at /tmp/contextfish-pytest-11143-eval-env.",
+    "The grader runs three tiny local probes and two focused upstream assertion-rewrite tests; it does not run the entire pytest suite.",
+    "The exact-base source archive omits the setuptools_scm-generated src/_pytest/_version.py; the grader creates a documented cache-tag-only shim if absent.",
+    "Task is development-only and belongs to the issue-only pilot roster; it is not generated confirmation or heldout evidence."
+  ],
+  "tasks": [
+    {
+      "id": "pytest-dev__pytest-11143",
+      "repo": "https://github.com/pytest-dev/pytest.git",
+      "base_commit": "6995257cf470d2143ad1683824962de4071c0eb7",
+      "task": "Assertion rewriting fails during collection when the first expression in a test module is a number: pytest mistakes that expression for a module docstring and raises TypeError. Treat only an actual string module docstring as a docstring, so tests following a numeric expression collect and their assertions are rewritten normally. Add a regression test for a numeric first expression.",
+      "split": "development",
+      "test_command": [
+        "/tmp/contextfish-pytest-11143-eval-env/bin/python",
+        "{bench_dir}/grade_pytest_11143.py"
+      ],
+      "test_timeout_seconds": 90,
+      "protected_test_paths": [
+        "testing",
+        "setup.py",
+        "setup.cfg",
+        "pyproject.toml",
+        "tox.ini"
+      ]
+    }
+  ]
+}

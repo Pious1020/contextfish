@@ -1,0 +1,479 @@
+{
+  "as_of_note": "Terminal campaign audit and artifact verification are complete. All 145 primary cells and all 30 quota-affected Phase-C attempts are accounted for; no required trials remain. Protocol deviations and measurement limits are explicitly recorded below.",
+  "as_of_utc": "2026-10-14T14:26:48Z",
+  "audit_method": {
+    "campaign_actions_taken": [
+      "No coding-agent attempts were launched or repeated by this audit."
+    ],
+    "excluded_from_inspection": [
+      "implementation patch contents",
+      "gold solution patch fields or contents",
+      "official solution patch contents"
+    ],
+    "files_changed": [
+      "bench/broad_eval/completion-audit.json",
+      "bench/broad_eval/completion-audit.md"
+    ],
+    "manifest_verification_command": "python3 bench/broad_eval/final_artifact_manifest.py --verify-manifest bench/broad_eval/final_artifact_manifest.json",
+    "manifest_verification_result": {
+      "checked_file_count": 4201,
+      "complete": true,
+      "failure_count": 0
+    },
+    "read": [
+      "PROTOCOL.md and AMENDMENT_01.md through AMENDMENT_03.md",
+      "registered A/B/C-v3 plans and dispatcher timing/summary metadata",
+      "final phase summaries and 145-row primary CSV",
+      "terminal-primary-metrics and corrected cross-phase report",
+      "authoritative terminal grading/provenance audit metadata and archive index",
+      "final artifact manifest, manifest verification, compacted-archive verification",
+      "operational timing audit and human report"
+    ]
+  },
+  "audit_status": "complete_with_documented_deviations",
+  "campaign_complete": true,
+  "documented_deviations": [
+    {
+      "description": "All 30 Phase-C agents failed at the account usage limit without completed-turn usage. The dispatcher continued queued tasks after the first unavailable result, contrary to the protocol stop rule. Three partial patches passed grading; none are clean completed replications. All attempts are retained and no reruns were made.",
+      "id": "phase-c-stop-on-unavailability",
+      "requirement": "optional-fixed-replication"
+    },
+    {
+      "description": "The initial Phase-A Sphinx 10325 triad used a different manifest/prompt and retrieval pool from Phase B (114/128 candidate IDs shared). Keep the issue in totals, treat that A/B pair as exploratory, and retain the internally comparable A triad. Phase-C v3 copied the actual A manifest.",
+      "id": "sphinx-10325-cross-phase-input",
+      "requirement": "cross-phase-input-equivalence-and-comparability"
+    },
+    {
+      "description": "Fifty-two of 58 A-structure versus B-experimental pool pairs differ only by symbol ordering after canonicalization. The semantic scorer serializes stored symbol order; 101 of 3,698 common candidate documents differed across 22/29 tasks. No scorer-input identity is claimed.",
+      "id": "symbol-order-scorer-input",
+      "requirement": "cross-phase-input-equivalence-and-comparability"
+    },
+    {
+      "description": "No complete prelaunch dependency lock or pip-freeze was found for the three native environments. Inventories and hashes are retained but do not prove all dependencies stayed pinned.",
+      "id": "native-dependency-locks",
+      "requirement": "source-task-and-environment-reproducibility"
+    },
+    {
+      "description": "The timestamp logger has unmeasured finish-to-observation delay; nominal peak five appears only in 25 handoff windows under 18.27 ms. Logs prove neither an actual >4 event nor a strict <=4 bound, and Sphinx A worker argv is unavailable. Shared task and compaction I/O is a timing confound.",
+      "id": "strict-global-concurrency-unknown",
+      "requirement": "deadline-cap-and-concurrency-compliance"
+    },
+    {
+      "description": "The final terminal audit and artifact verification completed at 14:21:56Z and 14:23:49Z, after the approximately 07:31Z target, following the account-limit interruption. All launches remained before 07:20Z.",
+      "id": "audit-target-late",
+      "requirement": "deadline-cap-and-concurrency-compliance"
+    },
+    {
+      "description": "Sphinx retains selector counts and verifies them against unique selectors rather than individual passing node IDs. SymPy selector/path identities and wrapper totals match, with 13 console outcome-line parser discrepancies disclosed.",
+      "id": "grader-selector-detail",
+      "requirement": "independent-regression-grading"
+    },
+    {
+      "description": "Two primary timeouts have no recoverable cumulative token usage; all 30 quota-affected C attempts also have no numeric token totals. Missing values remain unavailable rather than zero.",
+      "id": "unavailable-token-usage",
+      "requirement": "all-failures-and-usage-retained"
+    }
+  ],
+  "final_evidence": {
+    "compacted_archive_verification": {
+      "expected": 28,
+      "failures": 0,
+      "path": "bench/broad_eval/archive-verification-final.json",
+      "sha256": "6f8a2bfdf75c84e9d0efb26960fd0b33c97d545051b51a11d7e54a59534c8637",
+      "verified": 28
+    },
+    "cross_phase_report": {
+      "eligibility_mismatches": 0,
+      "json_path": "runs/broad-eval/cross-phase/cross-phase-comparison.json",
+      "json_sha256": "d321ebeb2302fc781c44214cea54a2bb269ed6ceeadff7524138298671efc48a",
+      "path": "runs/broad-eval/cross-phase/cross-phase-comparison.md",
+      "phase_c_primary_tasks_not_selected": 19,
+      "phase_c_selected_subset": 10,
+      "shared_phase_a_b_tasks": 29
+    },
+    "final_artifact_manifest": {
+      "arms": 175,
+      "checked_files": 4201,
+      "complete": true,
+      "expected_arms": 175,
+      "missing_provenance_categories": [],
+      "path": "bench/broad_eval/final_artifact_manifest.json",
+      "sha256": "07ad444f790a102b403258159863375908230d26a95b9dde114c854fa81ccf47",
+      "verification_failures": 0,
+      "verification_path": "bench/broad_eval/final-artifact-verification.json",
+      "verification_sha256": "e36398d0c84cc24ad4218e1f30552e47d1e24de9f6f2aee9d28541df220b2441",
+      "verified_at_utc": "2026-10-14T14:23:49.044495+00:00"
+    },
+    "human_report": {
+      "path": "docs/BROAD_EVALUATION_REPORT.md",
+      "sha256": "383fbd4cfa0279c15df1222661815889b056fd8567b2925b89f4db5a6ed44e0b"
+    },
+    "operational_timing_audit": {
+      "all_starts_before_cutoff": true,
+      "attempt_ceiling": 180,
+      "attempts": 175,
+      "cutoff_utc": "2026-10-14T07:20:00Z",
+      "nominal_over_limit_windows": 25,
+      "nominal_worker_peak": 5,
+      "path": "bench/broad_eval/operational-timing-audit.json",
+      "sha256": "480dd0ee87f5f7da0059c29c90fce651de7eb19be6167e61af7453751e5efebc",
+      "strict_global_max_proven": false
+    },
+    "phase_summaries": {
+      "phase_a": {
+        "audit_errors": 0,
+        "missing": 0,
+        "path": "runs/broad-eval/phase-a/broad-eval-summary.json",
+        "planned": 87,
+        "recorded": 87,
+        "sha256": "019f53c3e254702e648cb1b6fd840c23e91814b2690c78d4bf40111cb04c1a3f"
+      },
+      "phase_b": {
+        "audit_errors": 0,
+        "missing": 0,
+        "path": "runs/broad-eval/phase-b/broad-eval-summary.json",
+        "planned": 58,
+        "recorded": 58,
+        "sha256": "754f5334110fdfbe21cd98b2bccdb9d76a648c2179ca41f1a54dc08af0de69e9"
+      },
+      "phase_c_v3": {
+        "agent_process_failures": 30,
+        "audit_errors": 0,
+        "clean_replication": false,
+        "missing": 0,
+        "numeric_usage_available": 0,
+        "partial_patch_grading_passes": 3,
+        "path": "runs/broad-eval/phase-c-replication/broad-eval-summary.json",
+        "planned": 30,
+        "recorded": 30,
+        "sha256": "6d948ca93bb1fe7dba20889bacd7196182b78f7558b5268059314fab5c1b99a6"
+      }
+    },
+    "primary_metrics": {
+      "path": "bench/broad_eval/proposal-audit/terminal-primary-metrics.json",
+      "primary_csv": "docs/evidence/broad-eval-primary-attempts.csv",
+      "primary_csv_sha256": "476343f9c2e76d84d2d91e5e6d687dafd2d1a62f395968bb6237028e7b82e55a",
+      "rows": 145,
+      "sha256": "83f70337ebb59727cbbb1e850da3cba44ab8f09d0fdfd318d67b8d1a0ae49b08",
+      "usage_observed": 143,
+      "usage_unavailable_timeouts": 2
+    },
+    "terminal_grading_provenance_audit": {
+      "archive_index": "bench/broad_eval/archive/terminal-audit-index.json",
+      "archive_index_sha256": "a6bbf005a10f83e277aead694ebf5327f8b09af6a409f24f30fd36469e18fce7",
+      "captured_at_utc": "2026-10-14T14:21:56.939375+00:00",
+      "classification_counts": {
+        "A/native_test_failure": 14,
+        "A/native_test_failure_or_exception": 21,
+        "A/passed": 52,
+        "B/native_test_failure": 10,
+        "B/native_test_failure_or_exception": 16,
+        "B/passed": 32,
+        "C/native_test_failure": 5,
+        "C/native_test_failure_or_exception": 22,
+        "C/passed": 3
+      },
+      "core_source_fingerprint_mismatches": 0,
+      "environment_hash_mismatches": 0,
+      "grade_outputs": 175,
+      "input_plan_mismatches": 0,
+      "path": "bench/broad_eval/archive/terminal-175-20261014T142156Z/terminal-audit.json",
+      "phase_b_experimental_fingerprint_mismatches": 0,
+      "setup_or_incomplete_count": 0,
+      "sha256": "287f0baf99111b6cefc4f0dba1f39af47a22003a54f8236e9bc61fcf96c68d36",
+      "snapshot_id": "terminal-175-20261014T142156Z"
+    }
+  },
+  "historical_preterminal_snapshot": {
+    "captured_at_utc": "2026-10-14T05:29:15.804196+00:00",
+    "classification_counts": {
+      "phase-a/django/native_test_failure_or_exception": 3,
+      "phase-a/django/passed": 11,
+      "phase-a/sphinx-doc/native_test_failure": 14,
+      "phase-a/sphinx-doc/passed": 13,
+      "phase-a/sympy/native_test_failure_or_exception": 13,
+      "phase-a/sympy/passed": 1,
+      "phase-b/django/native_test_failure_or_exception": 1,
+      "phase-b/django/passed": 6,
+      "phase-b/sphinx-doc/passed": 4,
+      "phase-b/sympy/native_test_failure_or_exception": 6
+    },
+    "configured_environment_hash_checks_match_run_records": true,
+    "core_fingerprint_mismatch_tasks": 0,
+    "environment_audit_path": "bench/broad_eval/archive/snapshot-20261014T0529Z/environment-audit.json",
+    "environment_audit_sha256": "1f97add26a0f6d2f40f4108054391aa431620076a13b9ea687d1640456fc8df5",
+    "experimental_fingerprint_mismatch_tasks": 0,
+    "input_file_hash_mismatch_tasks": 0,
+    "native_test_failure_attempt_records": 37,
+    "note": "Superseded by the authoritative terminal audit; retained as historical evidence only.",
+    "path": "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+    "phase_a_grade_output_records": 55,
+    "phase_a_registered_source_archive_matches_freeze": true,
+    "phase_a_run_core_fingerprints_match_freeze": true,
+    "phase_a_run_records": 19,
+    "phase_b_experimental_fingerprints_match_freeze": true,
+    "phase_b_grade_output_records": 17,
+    "phase_b_registered_source_archive_matches_freeze": true,
+    "phase_b_run_records": 10,
+    "prelaunch_full_dependency_freeze_found": {
+      "django": false,
+      "sphinx-doc": false,
+      "sympy": false
+    },
+    "registered_plan_mismatch_tasks": 0,
+    "registered_run_records_audited": 29,
+    "setup_or_incomplete_attempt_records": 0,
+    "snapshot_scope_note": "Read-only run.json, frozen launch inputs, native test stdout and referenced SymPy grader logs, and Python package metadata. No record.json contents, results.jsonl, prompts, agent implementation patches, or gold patches were read.",
+    "sphinx_10325_cross_phase_comparability_exception": true,
+    "total_grade_output_records": 72
+  },
+  "limitations": [
+    "The study uses single attempts per task and does not establish stable per-task savings, general solve-rate equivalence, or statistical significance.",
+    "Native adaptations use official regression tests but are not official SWE-bench harness results.",
+    "The four-worker global maximum cannot be proven from timestamps; no actual cap violation is established either.",
+    "No complete prelaunch lock/pip-freeze exists for native Django, SymPy, and Sphinx task environments.",
+    "Sphinx 10325 is not a controlled Phase-A-to-Phase-B pair; symbol-order changes alter some neural scorer input documents.",
+    "Sphinx grading evidence records exact selector counts, not every passing node ID; SymPy has 13 documented console outcome-line parser discrepancies.",
+    "Two timeout token totals and all C model-token totals are unavailable; no dollar costs were measured.",
+    "Phase-C outcomes are quota-affected partial attempts and must not be interpreted as a clean replication or pooled primary result."
+  ],
+  "protocol_fully_compliant": false,
+  "requirements": [
+    {
+      "criterion": "The objective, repositories, eligible-roster policy, arm definitions, timing, cap, grade policy, reporting requirements, and no-tuning rule were recorded before new agent attempts.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/AMENDMENT_01.md"
+      ],
+      "finding": "The scope, arms, native grading policy, failure accounting, no-outcome-tuning rule, launch cutoff, four-worker limit, and 180-attempt ceiling were registered before trials. Amendments 01\u201303 document the fixed negative control and provenance-only Phase-C corrections before C attempts.",
+      "id": "protocol-and-preregistered-scope",
+      "status": "proven",
+      "verification": "The scope, arms, native grading policy, failure accounting, no-outcome-tuning rule, launch cutoff, four-worker limit, and 180-attempt ceiling were registered before trials. Amendments 01\u201303 document the fixed negative control and provenance-only Phase-C corrections before C attempts."
+    },
+    {
+      "criterion": "All 30 roster tasks remain represented, with environment-ineligible tasks recorded rather than replaced based on outcomes.",
+      "evidence": [
+        "bench/broad_eval/phase-a-plan.json",
+        "bench/broad_eval/phase-b-plan.json",
+        "runs/broad-eval/phase-a/broad-eval-summary.json",
+        "runs/broad-eval/phase-b/broad-eval-summary.json"
+      ],
+      "finding": "The fixed 30-issue roster remained intact: 29 tasks were eligible and one Sphinx task was excluded before model trials for malformed pass-to-pass selectors that ran zero tests. No task was substituted.",
+      "id": "fixed-roster-and-eligibility",
+      "status": "proven",
+      "verification": "The fixed 30-issue roster remained intact: 29 tasks were eligible and one Sphinx task was excluded before model trials for malformed pass-to-pass selectors that ran zero tests. No task was substituted."
+    },
+    {
+      "closure_evidence": "Regenerated per-phase ledgers after all launched workers terminate; explicit expected/recorded/missing cell counts for each arm and task.",
+      "criterion": "Complete one real-agent attempt per eligible task and arm: 87 Phase A cells and 58 Phase B cells.",
+      "evidence": [
+        "bench/broad_eval/phase-a-plan.json",
+        "bench/broad_eval/phase-b-plan.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json"
+      ],
+      "finding": "Phase A has 87/87 recorded attempts and Phase B has 58/58; both summaries report zero audit errors. The primary CSV contains 145 rows (87 A and 58 B), including 143 completed agents and two timeouts. No eligible primary cells are missing.",
+      "id": "all-required-natural-agent-cells",
+      "status": "proven",
+      "verification": "Phase A has 87/87 recorded attempts and Phase B has 58/58; both summaries report zero audit errors. The primary CSV contains 145 rows (87 A and 58 B), including 143 completed agents and two timeouts. No eligible primary cells are missing."
+    },
+    {
+      "criterion": "Research proposals are screened only on development evidence, rejected proposals and negative results are retained, and admitted source/adapter/dependencies are frozen before natural trials.",
+      "evidence": [
+        "bench/broad_eval/AMENDMENT_01.md",
+        "bench/broad_eval/proposal-audit/dev-screen-reproduced.json",
+        "bench/broad_eval/proposal-audit/span-audit.json",
+        "bench/broad_eval/proposal-audit/semantic-audit.json",
+        "bench/broad_eval/freeze/phase-b-source.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json"
+      ],
+      "finding": "The spans arm admission, rejected history/semantic proposals, fixed neural negative control, development-only screening, and pretrial source/adapter freezes are documented. The terminal audit found no Phase-A source-freeze or Phase-B experimental-fingerprint mismatches. No natural-task outcomes were used to tune evaluator weights or select variants.",
+      "id": "research-admission-and-freeze-before-trials",
+      "status": "proven",
+      "verification": "The spans arm admission, rejected history/semantic proposals, fixed neural negative control, development-only screening, and pretrial source/adapter freezes are documented. The terminal audit found no Phase-A source-freeze or Phase-B experimental-fingerprint mismatches. No natural-task outcomes were used to tune evaluator weights or select variants."
+    },
+    {
+      "criterion": "Both fixed Phase B arms run across every eligible issue; no model, task, adapter, weight, or fusion-grid choice changes in response to natural results.",
+      "evidence": [
+        "bench/broad_eval/AMENDMENT_01.md",
+        "bench/broad_eval/phase-b-plan.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json"
+      ],
+      "finding": "Both frozen Phase-B arms ran on all 29 eligible issues (58/58 attempts). The phase summary, terminal source fingerprints, and independent primary-metrics recomputation match. Outcome-driven changes or reruns are not recorded.",
+      "id": "experimental-arm-execution-and-no-outcome-tuning",
+      "status": "proven",
+      "verification": "Both frozen Phase-B arms ran on all 29 eligible issues (58/58 attempts). The phase summary, terminal source fingerprints, and independent primary-metrics recomputation match. Outcome-driven changes or reruns are not recorded."
+    },
+    {
+      "closure_evidence": "Final input/provenance audit plus Phase B semantic score request documents and computed scores for the 12 symbol-order pairs, or an explicit report that scorer-input equivalence is unverified and a limitation in any paired interpretation.",
+      "criterion": "Paired arms for an issue use equivalent task/source/runtime inputs; disclose and retain any deviation without selecting outcome-driven replacements or reruns.",
+      "evidence": [
+        "runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/run.json",
+        "runs/broad-eval/phase-b/sphinx-doc__sphinx-10325/run.json",
+        "bench/broad_eval/phase-a-plan-ready03.json",
+        "bench/broad_eval/phase-a-plan.json",
+        "bench/broad_eval/phase-b-plan.json",
+        "bench/broad_eval/phase-c-replication/replication-plan.json",
+        "bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+        "bench/broad_eval/phase-c-replication-v3/prelaunch-hashes.json",
+        "bench/broad_eval/AMENDMENT_02.md",
+        "bench/broad_eval/AMENDMENT_03.md",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+        "bench/broad_eval/proposal-audit/pool-consistency.md",
+        "bench/broad_eval/proposal-audit/pool-consistency.snapshot-20261014T0524Z.json",
+        "experiments/evaluators-v3/semantic/score_cli.py"
+      ],
+      "finding": "All 29 Phase-A/Phase-B task pairs are accounted for, but not all are controlled comparisons. Sphinx 10325 used an earlier ready03 manifest in Phase A than Phase B: its prompt and retrieval pool differ, with 114/128 candidate IDs shared. Keep it in primary totals but treat that cross-phase pair as exploratory; the Phase-A triad is internally comparable and Phase-C v3 used the actual Phase-A manifest. Across 58 structure-versus-experimental pool pairs, four original fingerprints match, 52 differ only by symbol ordering after canonicalization, and two are Sphinx 10325 input/membership differences. Since semantic scoring serializes stored symbols in order, canonicalized pool similarity does not prove identical scorer input; 101 serialized candidate documents differed among 3,698 common candidates across 22/29 tasks. No outcome-driven reruns were made.",
+      "id": "cross-phase-input-equivalence-and-comparability",
+      "pool_consistency_snapshot_sha256": "b6fd9a50959ad31eb00c56ae6a6c35334c35cf155365a7585bf1b3a52b999f66",
+      "status": "documented_deviation",
+      "verification": "All 29 Phase-A/Phase-B task pairs are accounted for, but not all are controlled comparisons. Sphinx 10325 used an earlier ready03 manifest in Phase A than Phase B: its prompt and retrieval pool differ, with 114/128 candidate IDs shared. Keep it in primary totals but treat that cross-phase pair as exploratory; the Phase-A triad is internally comparable and Phase-C v3 used the actual Phase-A manifest. Across 58 structure-versus-experimental pool pairs, four original fingerprints match, 52 differ only by symbol ordering after canonicalization, and two are Sphinx 10325 input/membership differences. Since semantic scoring serializes stored symbols in order, canonicalized pool similarity does not prove identical scorer input; 101 serialized candidate documents differed among 3,698 common candidates across 22/29 tasks. No outcome-driven reruns were made."
+    },
+    {
+      "closure_evidence": "Final Phase A/B completion evidence, final re-verification of the v3 plan/runtime/hash sidecar before launch, and Phase C run ledger if launched; otherwise completion time and remaining-window accounting showing the optional condition was not met.",
+      "criterion": "If time remains after Phase A and B, run the pre-registered three Phase A arms on the first ten eligible roster issues with rotation advanced by one; otherwise document why it was not run.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/AMENDMENT_02.md",
+        "bench/broad_eval/AMENDMENT_03.md",
+        "bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+        "bench/broad_eval/phase-c-replication-v3/prelaunch-hashes.json",
+        "bench/broad_eval/phase-c-replication-v3/prelaunch-hashes.sha256"
+      ],
+      "finding": "The pre-registered C-v3 first-ten-task subset was launched after A/B completed and all 30 attempts are recorded within the 175/180 attempt budget. All 30 agent processes failed at the account usage limit without completed-turn usage; three partial patches passed grading and 27 did not. These are preserved as attempted/partial outcomes, not clean replications. The dispatcher continued queued tasks after usage became unavailable, contrary to the stop-on-unavailability intent. No replacement or outcome-selected reruns were made.",
+      "id": "optional-fixed-replication",
+      "plan_sha256": "4ce30f364c8b02386b93edc70115893668620b32835cebcb6762400bcfa6c3e3",
+      "prelaunch_hash_manifest_sha256": "f0e14ecead86a19813927154854379aa2602336fecd0a9049e423bb9b621ca9a",
+      "status": "documented_deviation",
+      "verification": "The pre-registered C-v3 first-ten-task subset was launched after A/B completed and all 30 attempts are recorded within the 175/180 attempt budget. All 30 agent processes failed at the account usage limit without completed-turn usage; three partial patches passed grading and 27 did not. These are preserved as attempted/partial outcomes, not clean replications. The dispatcher continued queued tasks after usage became unavailable, contrary to the stop-on-unavailability intent. No replacement or outcome-selected reruns were made."
+    },
+    {
+      "closure_evidence": "Final all-run provenance and environment audit, reporting actual per-attempt dependency inventories and explicitly preserving the missing prelaunch-lock limitation rather than inventing pins.",
+      "criterion": "Every attempt is tied to frozen package/evaluator source, exact task base commit, task-specific native environment, arm config, runtime, and grader inputs by reproducible manifests and hashes.",
+      "evidence": [
+        "bench/broad_eval/freeze/phase-a-source-v3.json",
+        "bench/broad_eval/freeze/phase-b-source.json",
+        "bench/broad_eval/frozen-inputs/",
+        "bench/broad_eval/phase-a-plan.json",
+        "bench/broad_eval/phase-b-plan.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/environment-audit.json"
+      ],
+      "finding": "The terminal audit verified registered inputs, source/core fingerprints, Phase-B experimental fingerprints, and environment hashes with zero mismatch lists; environment inventories and current versions are archived. A complete prelaunch native dependency lock or pip-freeze was not captured for Django, SymPy, or Sphinx. Observed inventories cannot retroactively prove every dependency remained pinned, so full environment replayability is not established.",
+      "id": "source-task-and-environment-reproducibility",
+      "status": "documented_gap",
+      "verification": "The terminal audit verified registered inputs, source/core fingerprints, Phase-B experimental fingerprints, and environment hashes with zero mismatch lists; environment inventories and current versions are archived. A complete prelaunch native dependency lock or pip-freeze was not captured for Django, SymPy, or Sphinx. Observed inventories cannot retroactively prove every dependency remained pinned, so full environment replayability is not established."
+    },
+    {
+      "closure_evidence": "Final independent grader audit with every task baseline and attempt outcome, selector coverage, skips, exceptions, setup errors, and grader stdout/stderr hashes.",
+      "criterion": "Independent native graders classify baseline failure modes correctly, apply only grader-side official regression tests, require all F2P and P2P selectors to pass without skips, and exclude setup/import/collection errors from valid bug failures.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/freeze/django-sympy-graders.json",
+        "bench/broad_eval/freeze/sphinx-grader.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/environment-audit.json"
+      ],
+      "finding": "The authoritative independent terminal audit classifies all 175 outputs: A 52 passed/35 native failures; B 32/26; C 3/27. It reports zero setup/incomplete classifications and zero plan/input/environment/core-source/experimental-fingerprint mismatches. Sphinx retains exact selector counts and checks them against unique requested selectors but does not retain individual passing node IDs. SymPy selector/path identities and wrapper execution totals match; 13 console outcome-line parser discrepancies remain recorded. The three C passes are partial-agent outputs, not clean replications.",
+      "id": "independent-regression-grading",
+      "status": "proven_with_caveat",
+      "verification": "The authoritative independent terminal audit classifies all 175 outputs: A 52 passed/35 native failures; B 32/26; C 3/27. It reports zero setup/incomplete classifications and zero plan/input/environment/core-source/experimental-fingerprint mismatches. Sphinx retains exact selector counts and checks them against unique requested selectors but does not retain individual passing node IDs. SymPy selector/path identities and wrapper execution totals match; 13 console outcome-line parser discrepancies remain recorded. The three C passes are partial-agent outputs, not clean replications."
+    },
+    {
+      "closure_evidence": "Refreshed ledgers reconciled against raw Codex logs and per-attempt result records, with timeout usage retained, all missing usage labeled, and token categories reported without double-counting cached input.",
+      "criterion": "Every attempt, including failed, timed-out, or infrastructure-invalid attempts, remains in primary accounting; available usage is included and unavailable usage is flagged rather than zero-filled.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "runs/broad-eval/phase-a/broad-eval-summary.json",
+        "runs/broad-eval/phase-b/broad-eval-summary.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json"
+      ],
+      "finding": "All 175 attempts and failures/timeouts are retained. Primary A/B usage is independently reconciled for 143/145 attempts; totals remain unavailable for the ordinary and spans timeouts on SymPy 13043. C has 30 quota failures and no recoverable numeric token totals. Missing values remain unavailable, not zero, and available token totals reconcile without cached-input double-counting.",
+      "id": "all-failures-and-usage-retained",
+      "status": "proven_with_missing_usage_disclosed",
+      "verification": "All 175 attempts and failures/timeouts are retained. Primary A/B usage is independently reconciled for 143/145 attempts; totals remain unavailable for the ordinary and spans timeouts on SymPy 13043. C has 30 quota failures and no recoverable numeric token totals. Missing values remain unavailable, not zero, and available token totals reconcile without cached-input double-counting."
+    },
+    {
+      "closure_evidence": "A final artifact manifest and completeness audit over permitted campaign artifacts, without exposing gold solution patches to agent/research workspaces.",
+      "criterion": "Prompts, selected packs, agent logs and patches, grading outputs, frozen source trees/hashes, task/config hashes, and environment versions are preserved with a final manifest.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/file-manifest.json"
+      ],
+      "finding": "The final artifact manifest covers 175/175 arms with zero missing provenance categories. Its verification checked 4201 files with 0 failures. The separate streaming verifier validated 28/28 compacted ordinary workspaces with zero failures; the verifier did not extract or print source bytes.",
+      "id": "raw-artifact-preservation",
+      "status": "proven",
+      "verification": "The final artifact manifest covers 175/175 arms with zero missing provenance categories. Its verification checked 4201 files with 0 failures. The separate streaming verifier validated 28/28 compacted ordinary workspaces with zero failures; the verifier did not extract or print source bytes."
+    },
+    {
+      "closure_evidence": "Refreshed task/repository/aggregate report with failure-inclusive denominators, paired solved-by-one-arm cases, usage availability, total versus pack tokens, elapsed/context-build time, and conditional comparisons labeled secondary.",
+      "criterion": "Report per-task, per-repository, and aggregate pass rates and total model tokens for all attempts, input/cached/uncached/output tokens, elapsed agent and context-build time, paired outcomes, and clearly conditional both-solved-only comparisons.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/compare_phases.py",
+        "runs/broad-eval/phase-a/broad-eval-summary.json",
+        "runs/broad-eval/phase-b/broad-eval-summary.json"
+      ],
+      "finding": "The 145-row primary CSV and final report provide per-task, per-repository, aggregate, and paired outcomes; input/cached/uncached/output tokens; pack tokens/time; agent wall; and benchmark elapsed. Cached input is a subset, not added again. Failures/timeouts remain in solve denominators; token ratios use observed pairs, and both-solved comparisons are secondary. Ordinary solved 18/29; structure 16/29; focus/global 18/29; spans 16/29; neural 16/29. On the common 28-task usage cohort, neural used 2.8% fewer tokens than ordinary but solved two fewer issues. Excluding Sphinx 10325 leaves 28 tasks/27 token pairs: neural used 9.9% fewer tokens and solved 15/28 versus ordinary 17/28. Single attempts are descriptive, not evidence of stable savings or solve-rate equivalence.",
+      "id": "task-and-aggregate-efficiency-reporting",
+      "status": "proven_with_limits",
+      "verification": "The 145-row primary CSV and final report provide per-task, per-repository, aggregate, and paired outcomes; input/cached/uncached/output tokens; pack tokens/time; agent wall; and benchmark elapsed. Cached input is a subset, not added again. Failures/timeouts remain in solve denominators; token ratios use observed pairs, and both-solved comparisons are secondary. Ordinary solved 18/29; structure 16/29; focus/global 18/29; spans 16/29; neural 16/29. On the common 28-task usage cohort, neural used 2.8% fewer tokens than ordinary but solved two fewer issues. Excluding Sphinx 10325 leaves 28 tasks/27 token pairs: neural used 9.9% fewer tokens and solved 15/28 versus ordinary 17/28. Single attempts are descriptive, not evidence of stable savings or solve-rate equivalence."
+    },
+    {
+      "closure_evidence": "Final launch/worker timeline, total-attempt ledger, and terminal run status after the cutoff.",
+      "criterion": "Honor the 07:20 UTC launch cutoff, approximately 07:31 UTC final audit target, four-worker concurrency limit, and 180-attempt cap; preserve partial cells if time expires.",
+      "evidence": [
+        "bench/broad_eval/PROTOCOL.md",
+        "bench/broad_eval/AMENDMENT_01.md",
+        "bench/broad_eval/phase-a-plan.json",
+        "bench/broad_eval/phase-b-plan.json",
+        "bench/broad_eval/phase-c-replication-v3/replication-plan.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json"
+      ],
+      "finding": "The campaign used 175/180 attempts and reconstructed all observed worker starts before the 07:20 UTC cutoff, even at a 30-second post-finish logging-lag sensitivity. Phase C began after A/B handles exited according to controller provenance; logs prove C start after A/B observed finishes under 0.1/1/5-second lag caps and are indeterminate under 30 seconds. The final audit completed at 14:23:49Z, after the approximately 07:31Z target, following the account-limit interruption. Strict global concurrency is unknown: nominal peak five appears only in 25 handoff windows under 18.27 ms; at a 0.1-second lag cap the peak floor is four and possible peak is five. Sphinx A worker argv is unavailable. The evidence establishes neither an actual >4 violation nor strict <=4 compliance. Compaction overlapped task intervals and remains an I/O caveat.",
+      "id": "deadline-cap-and-concurrency-compliance",
+      "status": "documented_deviation_and_uncertainty",
+      "verification": "The campaign used 175/180 attempts and reconstructed all observed worker starts before the 07:20 UTC cutoff, even at a 30-second post-finish logging-lag sensitivity. Phase C began after A/B handles exited according to controller provenance; logs prove C start after A/B observed finishes under 0.1/1/5-second lag caps and are indeterminate under 30 seconds. The final audit completed at 14:23:49Z, after the approximately 07:31Z target, following the account-limit interruption. Strict global concurrency is unknown: nominal peak five appears only in 25 handoff windows under 18.27 ms; at a 0.1-second lag cap the peak floor is four and possible peak is five. Sphinx A worker argv is unavailable. The evidence establishes neither an actual >4 violation nor strict <=4 compliance. Compaction overlapped task intervals and remains an I/O caveat."
+    },
+    {
+      "closure_evidence": "Rerun this checklist against final phase ledgers, final archive manifest, independent grading audit, all-run provenance audit, and cross-phase report.",
+      "criterion": "A final independent audit confirms grading, provenance, usage, completeness, and preregistered interpretation limits before conclusions are reported.",
+      "evidence": [
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/snapshot-audit.json",
+        "bench/broad_eval/archive/snapshot-20261014T0529Z/environment-audit.json",
+        "runs/broad-eval/phase-a/broad-eval-summary.json",
+        "runs/broad-eval/phase-b/broad-eval-summary.json"
+      ],
+      "finding": "The final 14:21:56Z terminal audit, 14:23:49Z manifest verification, independent primary-metrics recomputation, corrected cross-phase report, and human report are present and linked. All required cells and artifacts are accounted for and limitations are stated. This is a completed campaign with documented deviations, not a clean-protocol replication study or an official SWE-bench result.",
+      "id": "final-independent-audit-and-interpretation",
+      "status": "proven_with_documented_deviations",
+      "verification": "The final 14:21:56Z terminal audit, 14:23:49Z manifest verification, independent primary-metrics recomputation, corrected cross-phase report, and human report are present and linked. All required cells and artifacts are accounted for and limitations are stated. This is a completed campaign with documented deviations, not a clean-protocol replication study or an official SWE-bench result."
+    }
+  ],
+  "schema": "contextfish.broad-eval-completion-audit.v2",
+  "scope": {
+    "actual_phase_c_attempts": 30,
+    "actual_primary_attempts": 145,
+    "actual_total_attempt_records": 175,
+    "campaign_max_attempts": 180,
+    "campaign_scope_complete": true,
+    "clean_phase_c_replication": false,
+    "eligible_tasks": 29,
+    "ineligible_tasks": 1,
+    "native_adaptations_are_official_swebench_results": false,
+    "objective": "Bounded multi-repository comparison of real coding-agent attempts, preserving every success, failure, timeout and available usage; freeze research proposals before natural-task trials; evaluate the full eligible roster; optionally run fixed replications; use reproducible environments and independent native regression grading; report task and aggregate efficiency without tuning on natural outcomes.",
+    "official_swebench_harness_results": false,
+    "phase_a_planned_attempts": 87,
+    "phase_b_planned_attempts": 58,
+    "phase_c_optional_max_attempts": 30,
+    "planned_total_if_phase_c_runs": 175,
+    "primary_task_arm_rows": 145,
+    "registered_roster_size": 30,
+    "repositories": [
+      "django",
+      "sympy",
+      "sphinx-doc"
+    ],
+    "terminal_grade_output_count": 175
+  }
+}

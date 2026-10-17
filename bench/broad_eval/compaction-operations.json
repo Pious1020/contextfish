@@ -1,0 +1,1767 @@
+{
+  "actions": [
+    "archive and verify sequentially",
+    "prune only after successful archive verification"
+  ],
+  "all_selected_processed": true,
+  "arms": [
+    "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+    "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+    "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+    "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+    "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+    "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+    "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+    "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+    "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+    "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+    "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary"
+  ],
+  "df_after": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   460Gi   418Gi    14Gi    97%    9.2M  143M    6%   /System/Volumes/Data",
+  "df_before": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   460Gi   417Gi    15Gi    97%    9.3M  157M    6%   /System/Volumes/Data",
+  "filesystem_after": {
+    "free_bytes": 14677151744,
+    "total_bytes": 494384795648,
+    "used_bytes": 479707643904
+  },
+  "filesystem_before": {
+    "free_bytes": 16125566976,
+    "total_bytes": 494384795648,
+    "used_bytes": 478259228672
+  },
+  "finished_at_utc": "2026-10-14T05:58:30.949440+00:00",
+  "operations": [
+    {
+      "abort_reason": "SIGTERM sent to the single archive subprocess at root request after identifying backward-seek gzip verification bottleneck; process exited with code -15 before prune",
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:53:09.729721+00:00",
+      "archive_result": {
+        "unparsed_stdout": ""
+      },
+      "archive_returncode": -15,
+      "archive_status": "aborted_before_verification",
+      "archive_verified": false,
+      "arm": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+      "error": "archive command did not return archived_and_verified; source trees left intact",
+      "final_archive_or_manifest_created": false,
+      "finished_at_utc": "2026-10-14T05:53:09.729849+00:00",
+      "free_bytes_after": 13003243520,
+      "free_bytes_before": 16125419520,
+      "partial_archive_temp_path": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/.workspace-grader-m7l1o61r.tar.gz.tmp",
+      "partial_archive_temp_removed_after_process_exit": true,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 123805696,
+        "directories": 5948,
+        "logical_file_bytes": 94654015,
+        "regular_files": 12158,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_status": "not_run_archive_unverified",
+      "source_trees_preserved": true,
+      "started_at_utc": "2026-10-14T05:47:21.395301+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:55:16.786657+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39829917,
+        "archive_sha256": "b6276eb5d1c2eb8aa3e7fa617da50040ea70d6c8fa5041f6cab7c0cb2b77a914",
+        "attempt_arm": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12158,
+        "source_logical_bytes": 94654015,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+      "attempt_number": 2,
+      "finished_at_utc": "2026-10-14T05:55:20.377876+00:00",
+      "free_bytes_after": 11723243520,
+      "free_bytes_before": 11790053376,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 123805696,
+        "directories": 5948,
+        "logical_file_bytes": 94654015,
+        "regular_files": 12158,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:55:20.377818+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:55:09.323344+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:55:28.122091+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 40243500,
+        "archive_sha256": "4b4f16806de16b3cc61175fd6781478b7ac942f78d38f6ee10012427467865d9",
+        "attempt_arm": "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12197,
+        "source_logical_bytes": 95655232,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:55:31.978141+00:00",
+      "free_bytes_after": 11792551936,
+      "free_bytes_before": 11723186176,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124882944,
+        "directories": 5952,
+        "logical_file_bytes": 95655232,
+        "regular_files": 12197,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:55:31.978088+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:55:20.379182+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:55:39.492039+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 40249212,
+        "archive_sha256": "ddde700fbaf727581d9b772e7e9866860b72b8a7c6778693dba627181d12305c",
+        "attempt_arm": "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12198,
+        "source_logical_bytes": 95664797,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:55:42.384750+00:00",
+      "free_bytes_after": 12007919616,
+      "free_bytes_before": 11792543744,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124899328,
+        "directories": 5952,
+        "logical_file_bytes": 95664797,
+        "regular_files": 12198,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:55:42.384682+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:55:31.979462+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:55:50.983003+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39832820,
+        "archive_sha256": "604fec4da70372dc5d5e821cb00f4a40968a68446cd390f5a311d9a31d3588be",
+        "attempt_arm": "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12172,
+        "source_logical_bytes": 94700981,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:55:54.528498+00:00",
+      "free_bytes_after": 14709743616,
+      "free_bytes_before": 12007907328,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 123871232,
+        "directories": 5948,
+        "logical_file_bytes": 94700981,
+        "regular_files": 12172,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:55:54.528430+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:55:42.386495+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:02.142110+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39862702,
+        "archive_sha256": "ac9d631ffcdc703b976eef7a079ae64c42502c0c09a90f585aea33d0f72c885f",
+        "attempt_arm": "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12172,
+        "source_logical_bytes": 94736771,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:05.105458+00:00",
+      "free_bytes_after": 14691545088,
+      "free_bytes_before": 14709735424,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 123912192,
+        "directories": 5948,
+        "logical_file_bytes": 94736771,
+        "regular_files": 12172,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:05.105387+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:55:54.530170+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:12.202033+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39848102,
+        "archive_sha256": "499b92a2143c868af8ce7a16fcac2103325f30b9c8cf94a606f45cf94a7a5212",
+        "attempt_arm": "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12172,
+        "source_logical_bytes": 94712765,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:15.376649+00:00",
+      "free_bytes_after": 14776786944,
+      "free_bytes_before": 14691536896,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 123887616,
+        "directories": 5948,
+        "logical_file_bytes": 94712765,
+        "regular_files": 12172,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:15.376592+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:05.106468+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:21.989040+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39895631,
+        "archive_sha256": "558748c05a68ed68a907005414e7fc31650ba50472b3ebac4bf60b84d0685d9b",
+        "attempt_arm": "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12194,
+        "source_logical_bytes": 94862687,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:25.299579+00:00",
+      "free_bytes_after": 14861996032,
+      "free_bytes_before": 14776778752,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124051456,
+        "directories": 5950,
+        "logical_file_bytes": 94862687,
+        "regular_files": 12194,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:25.299520+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:15.378122+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:36.362826+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 39895385,
+        "archive_sha256": "a44490e953784377b8fc6c045f0a347703b4cc6433d0e2aab2c057f1dde216b7",
+        "attempt_arm": "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12184,
+        "source_logical_bytes": 94869218,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:39.140818+00:00",
+      "free_bytes_after": 14941986816,
+      "free_bytes_before": 14861983744,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124051456,
+        "directories": 5948,
+        "logical_file_bytes": 94869218,
+        "regular_files": 12184,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:39.140761+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:25.303339+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:45.677470+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 40209655,
+        "archive_sha256": "b1bd10767a160eac345268b94ea9167bdf8a1f46639519a481df7738070ceb75",
+        "attempt_arm": "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12192,
+        "source_logical_bytes": 95555762,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:48.485091+00:00",
+      "free_bytes_after": 15031738368,
+      "free_bytes_before": 14941974528,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124739584,
+        "directories": 5952,
+        "logical_file_bytes": 95555762,
+        "regular_files": 12192,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:48.485027+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:39.141960+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:56:54.782389+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 40241967,
+        "archive_sha256": "1af335206ed75cb2ef94df4657646a4e7f99841f779f87417c90294561b50d79",
+        "attempt_arm": "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "regular_files": 12196,
+        "source_logical_bytes": 95623364,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:56:57.729853+00:00",
+      "free_bytes_after": 15094681600,
+      "free_bytes_before": 15031730176,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 124837888,
+        "directories": 5952,
+        "logical_file_bytes": 95623364,
+        "regular_files": 12196,
+        "symlinks": 8,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:56:57.729801+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary/workspace-grader.tar.gz --destination /path/to/restore/01-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:48.486726+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:01.386138+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 26272790,
+        "archive_sha256": "1b56dc51d66c8d5cc6dbb5eaba0cacddc1c12df48583355e67567e09a40351e5",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 7016,
+        "source_logical_bytes": 47990118,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:02.866159+00:00",
+      "free_bytes_after": 15002415104,
+      "free_bytes_before": 15094657024,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 69767168,
+        "directories": 1423,
+        "logical_file_bytes": 47990118,
+        "regular_files": 7016,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:02.866101+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:56:57.730575+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:06.674402+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 26251194,
+        "archive_sha256": "0cfcfbd92dcf6c584b91f4788d18d3f536d6ab0598ef8f2b352865e3d18dc01b",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 7202,
+        "source_logical_bytes": 47803106,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:08.131042+00:00",
+      "free_bytes_after": 14923317248,
+      "free_bytes_before": 15002390528,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 70246400,
+        "directories": 1473,
+        "logical_file_bytes": 47803106,
+        "regular_files": 7202,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:08.130986+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:02.866957+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:11.738485+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23353311,
+        "archive_sha256": "d0ef50fd01affb4a41e3020ec720b0736bf2561ae46222736df11b59a0177a72",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6255,
+        "source_logical_bytes": 43388412,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:12.989300+00:00",
+      "free_bytes_after": 14899339264,
+      "free_bytes_before": 14923296768,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 62742528,
+        "directories": 1327,
+        "logical_file_bytes": 43388412,
+        "regular_files": 6255,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:12.989246+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:08.131752+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:16.441440+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23367145,
+        "archive_sha256": "f86cfe34b6e470de30e4165bf771115cd57e53f7d32e9ba79bebec263b603748",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6255,
+        "source_logical_bytes": 43429577,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:17.701677+00:00",
+      "free_bytes_after": 14837481472,
+      "free_bytes_before": 14899326976,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 62771200,
+        "directories": 1327,
+        "logical_file_bytes": 43429577,
+        "regular_files": 6255,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:17.701590+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:12.991004+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:20.987723+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23550399,
+        "archive_sha256": "7830a08351bab0bab8a09099d2bf49c318b2e8077cce396559d083db1b0e478a",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6328,
+        "source_logical_bytes": 43800632,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:22.307750+00:00",
+      "free_bytes_after": 14660853760,
+      "free_bytes_before": 14837473280,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 63483904,
+        "directories": 1338,
+        "logical_file_bytes": 43800632,
+        "regular_files": 6328,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:22.307684+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:17.702606+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:25.749424+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23599772,
+        "archive_sha256": "b45e92619fbc689d33604e905d56e9eb932928fd68222d485bcfd060c911ddb3",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6367,
+        "source_logical_bytes": 43944298,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:27.109430+00:00",
+      "free_bytes_after": 14611877888,
+      "free_bytes_before": 14660845568,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 63729664,
+        "directories": 1339,
+        "logical_file_bytes": 43944298,
+        "regular_files": 6367,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:27.109362+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:22.309050+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:30.736783+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23623203,
+        "archive_sha256": "ae2d262f19b34a1f3a2a4074b82fe712f8c7f5f70445ea1a45d7d2b44f10907a",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6379,
+        "source_logical_bytes": 43997269,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:32.092098+00:00",
+      "free_bytes_after": 14495662080,
+      "free_bytes_before": 14611828736,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 63836160,
+        "directories": 1339,
+        "logical_file_bytes": 43997269,
+        "regular_files": 6379,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:32.092025+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:27.110187+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:35.676263+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23670046,
+        "archive_sha256": "116d7dd06306eae0c26c331985f60c85eb69bce7274abafa9c6baf2636f0da2c",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6416,
+        "source_logical_bytes": 44108754,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:37.028071+00:00",
+      "free_bytes_after": 14473523200,
+      "free_bytes_before": 14495649792,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64081920,
+        "directories": 1347,
+        "logical_file_bytes": 44108754,
+        "regular_files": 6416,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:37.028002+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:32.093691+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:40.501517+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 23683176,
+        "archive_sha256": "25044e7d19d78de0e33924d8327648c89cd0f806264fe2805a681d2f64ca532a",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6430,
+        "source_logical_bytes": 44178924,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:41.814679+00:00",
+      "free_bytes_after": 14452473856,
+      "free_bytes_before": 14473510912,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64188416,
+        "directories": 1350,
+        "logical_file_bytes": 44178924,
+        "regular_files": 6430,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:41.814623+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary/workspace-grader.tar.gz --destination /path/to/restore/02-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:37.028825+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:45.184862+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 21851723,
+        "archive_sha256": "613326c7a020daf1b5bf8a1227913c3029b0af3b6f636761e507720a5cc51cba",
+        "attempt_arm": "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5878,
+        "source_logical_bytes": 48188306,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:46.666370+00:00",
+      "free_bytes_after": 14422372352,
+      "free_bytes_before": 14452461568,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 63430656,
+        "directories": 884,
+        "logical_file_bytes": 48188306,
+        "regular_files": 5878,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:46.666311+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:41.815879+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:50.720007+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 25904471,
+        "archive_sha256": "cb91a83b856d32e92a6f81bfd1152cf0b41a95de882a1c57d02fc094b34427ba",
+        "attempt_arm": "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6278,
+        "source_logical_bytes": 66974225,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:51.920305+00:00",
+      "free_bytes_after": 14387429376,
+      "free_bytes_before": 14422360064,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 83197952,
+        "directories": 906,
+        "logical_file_bytes": 66974225,
+        "regular_files": 6278,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:51.920242+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:46.667064+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:55.155594+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22222658,
+        "archive_sha256": "32a76b912b4e8ea9fc375462163fa3c2541af000bc2af700018cd95628c1ebeb",
+        "attempt_arm": "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5954,
+        "source_logical_bytes": 49049921,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:57:56.233872+00:00",
+      "free_bytes_after": 14440091648,
+      "free_bytes_before": 14387417088,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64438272,
+        "directories": 890,
+        "logical_file_bytes": 49049921,
+        "regular_files": 5954,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:57:56.233816+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:51.921268+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:57:59.329656+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22349315,
+        "archive_sha256": "e818a9d5f342f7d0e46883d57d9e779e3baf527aa27b65c89943da8bdfe9d690",
+        "attempt_arm": "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5964,
+        "source_logical_bytes": 49351865,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:00.438128+00:00",
+      "free_bytes_after": 14484770816,
+      "free_bytes_before": 14440079360,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64749568,
+        "directories": 888,
+        "logical_file_bytes": 49351865,
+        "regular_files": 5964,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:00.438068+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:57:56.234968+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:58:03.673370+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22353558,
+        "archive_sha256": "ab81f0ee82ff1d764145227c1fcbae27e105d716caaa87bc752ea4d8d0e5443a",
+        "attempt_arm": "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5964,
+        "source_logical_bytes": 49361632,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:05.066719+00:00",
+      "free_bytes_after": 14490886144,
+      "free_bytes_before": 14484758528,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64741376,
+        "directories": 888,
+        "logical_file_bytes": 49361632,
+        "regular_files": 5964,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:05.066652+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:58:00.439540+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:58:11.858876+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22417097,
+        "archive_sha256": "65e4a402962eb80861a85f19d0a6f28658abc49914436c30095bb89e37f8dc4d",
+        "attempt_arm": "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5992,
+        "source_logical_bytes": 49518376,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:13.038910+00:00",
+      "free_bytes_after": 14555987968,
+      "free_bytes_before": 14494404608,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64978944,
+        "directories": 888,
+        "logical_file_bytes": 49518376,
+        "regular_files": 5992,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:13.038849+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:58:05.076610+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:58:17.996080+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22421049,
+        "archive_sha256": "962e9cd6bdc5e79a615df82b8eb977c4eebbd2b7095c3e326252ba43449dad3e",
+        "attempt_arm": "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5984,
+        "source_logical_bytes": 49541276,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:21.951852+00:00",
+      "free_bytes_after": 14602739712,
+      "free_bytes_before": 14555979776,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 64970752,
+        "directories": 888,
+        "logical_file_bytes": 49541276,
+        "regular_files": 5984,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:21.951788+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:58:13.040374+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:58:25.410649+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22440896,
+        "archive_sha256": "e2f1b972274f924dc2a533a6ce1e5ec7c7308f228ab998890658ceb8226cf39f",
+        "attempt_arm": "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 5984,
+        "source_logical_bytes": 49579132,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:26.477502+00:00",
+      "free_bytes_after": 14654697472,
+      "free_bytes_before": 14602698752,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 65011712,
+        "directories": 888,
+        "logical_file_bytes": 49579132,
+        "regular_files": 5984,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:26.477436+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:58:21.956697+00:00"
+    },
+    {
+      "archive_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--archive-arm",
+        "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary"
+      ],
+      "archive_finished_at_utc": "2026-10-14T05:58:29.720733+00:00",
+      "archive_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "archive_bytes": 22805887,
+        "archive_sha256": "5a48e13403426df74334be4eaa27f6b8acb46fd18f2d834c188c74bb3ca946fa",
+        "attempt_arm": "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "regular_files": 6056,
+        "source_logical_bytes": 50496318,
+        "status": "archived_and_verified"
+      },
+      "archive_returncode": 0,
+      "archive_status": "archived_and_verified",
+      "archive_verified": true,
+      "arm": "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary",
+      "attempt_number": 1,
+      "finished_at_utc": "2026-10-14T05:58:30.948363+00:00",
+      "free_bytes_after": 14677176320,
+      "free_bytes_before": 14654685184,
+      "preflight_tree_stats": {
+        "allocated_entry_bytes_upper_bound": 66150400,
+        "directories": 890,
+        "logical_file_bytes": 50496318,
+        "regular_files": 6056,
+        "symlinks": 0,
+        "tree_roots_present": 2,
+        "unsupported_special_files": 0
+      },
+      "prune_command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "bench/broad_eval/compact_attempts.py",
+        "--prune-arm",
+        "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary",
+        "--confirm-prune"
+      ],
+      "prune_finished_at_utc": "2026-10-14T05:58:30.948309+00:00",
+      "prune_result": {
+        "archive": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary/workspace-grader.tar.gz",
+        "attempt_arm": "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary",
+        "manifest": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary/workspace-grader.manifest.json",
+        "removed_roots": [
+          "workspace",
+          "grader_checkout"
+        ],
+        "restore_command": "python3 bench/broad_eval/compact_attempts.py --restore /Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval/phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary/workspace-grader.tar.gz --destination /path/to/restore/03-ordinary",
+        "status": "pruned_after_archive_verification"
+      },
+      "prune_returncode": 0,
+      "prune_status": "pruned_after_archive_verification",
+      "started_at_utc": "2026-10-14T05:58:26.478616+00:00"
+    }
+  ],
+  "patch_contents_read_or_printed": false,
+  "preflight_allocated_entry_bytes_upper_bound": 2238468096,
+  "rejected_candidates": [],
+  "retry_arms": [
+    "phase-a/django__django-10914/attempts/django__django-10914/attempt-001/01-ordinary",
+    "phase-a/django__django-10924/attempts/django__django-10924/attempt-001/01-ordinary",
+    "phase-a/django__django-11001/attempts/django__django-11001/attempt-001/01-ordinary",
+    "phase-a/django__django-11019/attempts/django__django-11019/attempt-001/01-ordinary",
+    "phase-a/django__django-11039/attempts/django__django-11039/attempt-001/01-ordinary",
+    "phase-a/django__django-11049/attempts/django__django-11049/attempt-001/01-ordinary",
+    "phase-a/django__django-11099/attempts/django__django-11099/attempt-001/01-ordinary",
+    "phase-a/django__django-11133/attempts/django__django-11133/attempt-001/01-ordinary",
+    "phase-a/django__django-11179/attempts/django__django-11179/attempt-001/01-ordinary",
+    "phase-a/django__django-11283/attempts/django__django-11283/attempt-001/01-ordinary",
+    "phase-a/sphinx-doc__sphinx-10325/attempts/sphinx-doc__sphinx-10325/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-11445/attempts/sphinx-doc__sphinx-11445/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7686/attempts/sphinx-doc__sphinx-7686/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7738/attempts/sphinx-doc__sphinx-7738/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-7975/attempts/sphinx-doc__sphinx-7975/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8273/attempts/sphinx-doc__sphinx-8273/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8282/attempts/sphinx-doc__sphinx-8282/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8435/attempts/sphinx-doc__sphinx-8435/attempt-001/02-ordinary",
+    "phase-a/sphinx-doc__sphinx-8474/attempts/sphinx-doc__sphinx-8474/attempt-001/02-ordinary",
+    "phase-a/sympy__sympy-11400/attempts/sympy__sympy-11400/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-11870/attempts/sympy__sympy-11870/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-11897/attempts/sympy__sympy-11897/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12171/attempts/sympy__sympy-12171/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12236/attempts/sympy__sympy-12236/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12419/attempts/sympy__sympy-12419/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12454/attempts/sympy__sympy-12454/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-12481/attempts/sympy__sympy-12481/attempt-001/03-ordinary",
+    "phase-a/sympy__sympy-13031/attempts/sympy__sympy-13031/attempt-001/03-ordinary"
+  ],
+  "retry_df_before": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   460Gi   421Gi    11Gi    98%    9.6M  115M    8%   /System/Volumes/Data",
+  "retry_filesystem_before": {
+    "free_bytes": 11787280384,
+    "total_bytes": 494384795648,
+    "used_bytes": 482597515264
+  },
+  "retry_operation_count": 28,
+  "retry_preflight_allocated_entry_bytes_upper_bound": 2429456384,
+  "retry_rejected_candidates": [],
+  "retry_selection_count": 28,
+  "retry_started_at_utc": "2026-10-14T05:55:09.285096+00:00",
+  "run_root": "/Users/piousvir/Developer/personal/playground/contextfish/runs/broad-eval",
+  "schema": "contextfish.broad-eval-compaction-operations.v1",
+  "selected_count": 26,
+  "selection_rule": "Phase-A arms whose name ends with ordinary, with regular record.json present and both non-symlink workspace/grader_checkout roots present at selection time",
+  "started_at_utc": "2026-10-14T05:47:21.386185+00:00",
+  "unprocessed_arms": []
+}

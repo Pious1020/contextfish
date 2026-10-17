@@ -1,0 +1,297 @@
+{
+  "schema": "contextfish.experimental-adapter-smoke.v1",
+  "generated_development_case": "exact_literal_body_vs_signature-dev-01",
+  "real_coding_agent_calls": 0,
+  "fixed_pool_identical": true,
+  "rows": [
+    {
+      "evaluator": "structure",
+      "tokens": 105,
+      "candidate_pool_sha256": "9318043c57b4f9636a7070df4206f49c54f97d847372575171e0b1dc0ff98385",
+      "scorer": {
+        "version": "contextfish.evaluator.structure.v1",
+        "value_ceiling": 1000,
+        "candidate_minimum_value": 12,
+        "exact_identifier_bonus": 28,
+        "exact_identifier_bonus_ceiling": 84,
+        "document_frequency_unit": "distinct indexed files",
+        "term_weight": {
+          "base": 8,
+          "rarity_scale": 32
+        },
+        "channel_weight_percent": {
+          "path": 55,
+          "code": 100,
+          "other_text": 62,
+          "comments_docstrings": 30
+        },
+        "include_context_factor_percent": 35,
+        "graph_candidate_bonus": {
+          "imports": 42,
+          "test_reference": 68,
+          "references": 38,
+          "include_context": 12
+        },
+        "graph_bonus_policy": "best applicable edge bonus once per candidate; at most three graph reasons",
+        "boilerplate_factor_percent": {
+          "ignore_pattern_files": 35,
+          "hidden_files": 65,
+          "configuration_files": 75,
+          "other": 100
+        },
+        "diagnostic_multiplier_percent": 150,
+        "coverage_value": 100,
+        "coverage_max_document_fraction_percent": 30,
+        "coverage_max_per_candidate": 4,
+        "coverage_policy": "visible code or ordinary body text only; excludes comments, common terms, and terms over the document-frequency threshold",
+        "comments_can_cover": false,
+        "exact_identifier_query_policy": "identifier-shaped or explicitly formatted query names must match a visible code identifier; stopwords, common names, and language keywords are excluded",
+        "relationship_policy": "whitelisted kinds require a recognized explicit confidence",
+        "pool_max": 128,
+        "pool_order": "pins and direct anchors first, then file-balanced score passes",
+        "retrieval_version": "contextfish.retrieval.lexical.v2",
+        "parameters": {
+          "exact_identifier_bonus": 72,
+          "exact_identifier_bonus_cap": 216,
+          "exact_expression_bonus": 260,
+          "exact_expression_bonus_cap": 520,
+          "exact_literal_bonus": 190,
+          "exact_literal_bonus_cap": 380,
+          "body_evidence_bonus": 95,
+          "complete_body_bonus": 45,
+          "partial_value_factor_percent": 78,
+          "partial_exact_match_factor_percent": 90,
+          "signature_value_factor_with_evidenced_body_sibling_percent": 8,
+          "signature_sibling_requires_task_evidence_in_body": true,
+          "signature_suppression_disabled_for_contract_requests": true,
+          "body_length_bonus": 0,
+          "cover_policy": "normalize exact identifiers, expressions, and literals to plain query concepts; deduplicate with baseline covers",
+          "literal_cover_policy": "normalize literal content into the same concepts as task text",
+          "python_docstrings": "parse-only AST spans from dedented source; malformed partial snippets conservatively suppress standalone string statements",
+          "comments_can_anchor_identifiers_or_literals": false,
+          "pool_policy": "deep-copy; preserve candidate order, IDs, source fields, costs, pins, conflicts, and relationships"
+        },
+        "structure_evaluator": {
+          "version": "contextfish.evaluator.structure.v1",
+          "parameters": {
+            "exact_identifier_bonus": 72,
+            "exact_identifier_bonus_cap": 216,
+            "exact_expression_bonus": 260,
+            "exact_expression_bonus_cap": 520,
+            "exact_literal_bonus": 190,
+            "exact_literal_bonus_cap": 380,
+            "body_evidence_bonus": 95,
+            "complete_body_bonus": 45,
+            "partial_value_factor_percent": 78,
+            "partial_exact_match_factor_percent": 90,
+            "signature_value_factor_with_evidenced_body_sibling_percent": 8,
+            "signature_sibling_requires_task_evidence_in_body": true,
+            "signature_suppression_disabled_for_contract_requests": true,
+            "body_length_bonus": 0,
+            "cover_policy": "normalize exact identifiers, expressions, and literals to plain query concepts; deduplicate with baseline covers",
+            "literal_cover_policy": "normalize literal content into the same concepts as task text",
+            "python_docstrings": "parse-only AST spans from dedented source; malformed partial snippets conservatively suppress standalone string statements",
+            "comments_can_anchor_identifiers_or_literals": false,
+            "pool_policy": "deep-copy; preserve candidate order, IDs, source fields, costs, pins, conflicts, and relationships"
+          }
+        },
+        "relationship_endpoint_cap": 500
+      },
+      "metadata": {
+        "name": "structure",
+        "version": "contextfish.evaluator.structure.v1",
+        "fixed_pool": true
+      },
+      "evaluation_seconds": 0.0009484170004725456
+    },
+    {
+      "evaluator": "spans_v3",
+      "tokens": 105,
+      "candidate_pool_sha256": "9318043c57b4f9636a7070df4206f49c54f97d847372575171e0b1dc0ff98385",
+      "scorer": {
+        "version": "contextfish.evaluator.spans.v3-prototype.1",
+        "value_ceiling": 1000,
+        "candidate_minimum_value": 12,
+        "exact_identifier_bonus": 28,
+        "exact_identifier_bonus_ceiling": 84,
+        "document_frequency_unit": "distinct indexed files",
+        "term_weight": {
+          "base": 8,
+          "rarity_scale": 32
+        },
+        "channel_weight_percent": {
+          "path": 55,
+          "code": 100,
+          "other_text": 62,
+          "comments_docstrings": 30
+        },
+        "include_context_factor_percent": 35,
+        "graph_candidate_bonus": {
+          "imports": 42,
+          "test_reference": 68,
+          "references": 38,
+          "include_context": 12
+        },
+        "graph_bonus_policy": "best applicable edge bonus once per candidate; at most three graph reasons",
+        "boilerplate_factor_percent": {
+          "ignore_pattern_files": 35,
+          "hidden_files": 65,
+          "configuration_files": 75,
+          "other": 100
+        },
+        "diagnostic_multiplier_percent": 150,
+        "coverage_value": 100,
+        "coverage_max_document_fraction_percent": 30,
+        "coverage_max_per_candidate": 4,
+        "coverage_policy": "visible code or ordinary body text only; excludes comments, common terms, and terms over the document-frequency threshold",
+        "comments_can_cover": false,
+        "exact_identifier_query_policy": "identifier-shaped or explicitly formatted query names must match a visible code identifier; stopwords, common names, and language keywords are excluded",
+        "relationship_policy": "whitelisted kinds require a recognized explicit confidence",
+        "pool_max": 128,
+        "pool_order": "pins and direct anchors first, then file-balanced score passes",
+        "name": "spans_v3",
+        "experimental_source_sha256": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484",
+        "experimental_manifest_sha256": "363db4225e450306930a31cccb075245499135202dbc5051fb3c1a8845bb2865",
+        "base_scorer": {
+          "version": "contextfish.retrieval.lexical.v2",
+          "value_ceiling": 1000,
+          "candidate_minimum_value": 12,
+          "exact_identifier_bonus": 28,
+          "exact_identifier_bonus_ceiling": 84,
+          "document_frequency_unit": "distinct indexed files",
+          "term_weight": {
+            "base": 8,
+            "rarity_scale": 32
+          },
+          "channel_weight_percent": {
+            "path": 55,
+            "code": 100,
+            "other_text": 62,
+            "comments_docstrings": 30
+          },
+          "include_context_factor_percent": 35,
+          "graph_candidate_bonus": {
+            "imports": 42,
+            "test_reference": 68,
+            "references": 38,
+            "include_context": 12
+          },
+          "graph_bonus_policy": "best applicable edge bonus once per candidate; at most three graph reasons",
+          "boilerplate_factor_percent": {
+            "ignore_pattern_files": 35,
+            "hidden_files": 65,
+            "configuration_files": 75,
+            "other": 100
+          },
+          "diagnostic_multiplier_percent": 150,
+          "coverage_value": 100,
+          "coverage_max_document_fraction_percent": 30,
+          "coverage_max_per_candidate": 4,
+          "coverage_policy": "visible code or ordinary body text only; excludes comments, common terms, and terms over the document-frequency threshold",
+          "comments_can_cover": false,
+          "exact_identifier_query_policy": "identifier-shaped or explicitly formatted query names must match a visible code identifier; stopwords, common names, and language keywords are excluded",
+          "relationship_policy": "whitelisted kinds require a recognized explicit confidence",
+          "pool_max": 128,
+          "pool_order": "pins and direct anchors first, then file-balanced score passes"
+        },
+        "relationship_endpoint_cap": 500
+      },
+      "metadata": {
+        "name": "spans_v3",
+        "version": "contextfish.evaluator.spans.v3-prototype.1",
+        "fixed_pool": true
+      },
+      "evaluation_seconds": 0.0021656659664586186
+    },
+    {
+      "evaluator": "semantic_v3",
+      "tokens": 107,
+      "candidate_pool_sha256": "9318043c57b4f9636a7070df4206f49c54f97d847372575171e0b1dc0ff98385",
+      "scorer": {
+        "version": "contextfish.evaluators-v3.semantic-hybrid.0.1.0",
+        "name": "semantic_v3",
+        "target": "declared source-evidence ranking utility",
+        "scores_are_probabilities": false,
+        "causal_claim": false,
+        "stage": "stage-1-fixed-pool-source-evidence-screen",
+        "model": "NamanAgnih0tri/code-reranker-miniLM-staqc",
+        "model_revision": "9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+        "model_license": "Apache-2.0 (as declared by the pinned model card)",
+        "model_weights_sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+        "model_task_claim": "Python question-to-code cross-encoder reranker",
+        "runtime": "isolated local PyTorch CPU process; no provider calls; offline model load",
+        "trust_remote_code": false,
+        "baseline_scorer": "contextfish.retrieval.lexical.v2",
+        "fusion": {
+          "formula": "0.45 * semantic midrank + 0.30 * structure value + 0.25 * BM25F value",
+          "neural_weight": 0.45,
+          "structure_weight": 0.3,
+          "bm25_weight": 0.25,
+          "direct_structure_anchor_floor": true,
+          "rank_ties": "average midrank"
+        },
+        "candidate_document": "path, kind, symbols, then candidate text",
+        "input_limit": {
+          "max_length": 384,
+          "max_query_tokens": 192,
+          "truncation": "query retained; document truncated on the right"
+        },
+        "uses_cost_feature": false,
+        "fixed_pool": true,
+        "latency_seconds": {
+          "subprocess_wall": 3.440984791959636,
+          "model_load": 3.0870393329532817,
+          "inference": 0.026144166011363268
+        },
+        "experimental_source_sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0",
+        "experimental_manifest_sha256": "06c22128c77638e447f74d18e66166629c18bc97e7aff0ce3f79876d42f49fce",
+        "base_scorer": {
+          "version": "contextfish.evaluators-v3.semantic-hybrid.0.1.0",
+          "name": "local-code-cross-encoder-hybrid",
+          "target": "declared source-evidence ranking utility",
+          "scores_are_probabilities": false,
+          "causal_claim": false,
+          "stage": "stage-1-fixed-pool-source-evidence-screen",
+          "model": "NamanAgnih0tri/code-reranker-miniLM-staqc",
+          "model_revision": "9bcf5f1cceef4914e2fc564b2e4ee78410626702",
+          "model_license": "Apache-2.0 (as declared by the pinned model card)",
+          "model_weights_sha256": "44fac56139daae40c68cd68721c226ab6260d31fcb6ccfc3c9cad89cb5fbbcff",
+          "model_task_claim": "Python question-to-code cross-encoder reranker",
+          "runtime": "isolated local PyTorch CPU process; no provider calls; offline model load",
+          "trust_remote_code": false,
+          "baseline_scorer": "contextfish.retrieval.lexical.v2",
+          "fusion": {
+            "formula": "0.45 * semantic midrank + 0.30 * structure value + 0.25 * BM25F value",
+            "neural_weight": 0.45,
+            "structure_weight": 0.3,
+            "bm25_weight": 0.25,
+            "direct_structure_anchor_floor": true,
+            "rank_ties": "average midrank"
+          },
+          "candidate_document": "path, kind, symbols, then candidate text",
+          "input_limit": {
+            "max_length": 384,
+            "max_query_tokens": 192,
+            "truncation": "query retained; document truncated on the right"
+          },
+          "uses_cost_feature": false,
+          "fixed_pool": true,
+          "latency_seconds": {
+            "subprocess_wall": 3.440984791959636,
+            "model_load": 3.0870393329532817,
+            "inference": 0.026144166011363268
+          }
+        },
+        "coverage_value": 100,
+        "relationship_endpoint_cap": 500
+      },
+      "metadata": {
+        "name": "semantic_v3",
+        "version": "contextfish.evaluators-v3.semantic-hybrid.0.1.0",
+        "fixed_pool": true
+      },
+      "evaluation_seconds": 3.4434254999505356
+    }
+  ],
+  "adapter_sha256": "8d0a6d934be1176b721fd48d71ca563d90f82dd313edf17feab4381eee3eaba3"
+}

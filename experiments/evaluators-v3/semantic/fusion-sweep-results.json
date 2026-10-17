@@ -1,0 +1,3270 @@
+{
+  "schema": "contextfish.semantic-v3-fusion-sweep.v1",
+  "status": "development-only-weight-screen; round2 is an independent generated DEV cohort, not real heldout",
+  "weight_selection": "fresh-specs development only; round2-dev metrics reported separately",
+  "semantic_candidates": "same fixed baseline retrieval pool; candidate-pool availability and source fields do not vary",
+  "metric": "weighted positive evidence recall@K and explicit-negative capture@K; no selection/token/agent outcome",
+  "specs": [
+    {
+      "spec_dir": "docs/evidence/evaluator-loop/fresh-specs",
+      "spec_sha256": "16d99a8b8ef84613554b2f945e45a39f66c16d3535014c8785942154ec29c31e",
+      "case_ids": [
+        "exact_literal_body_vs_signature-dev-01",
+        "exact_literal_body_vs_signature-dev-02",
+        "misleading_documentation-dev-01",
+        "misleading_documentation-dev-02",
+        "cpp_caller_header_test_relations-dev-01",
+        "cpp_caller_header_test_relations-dev-02",
+        "dependency_test_complement-dev-01",
+        "dependency_test_complement-dev-02",
+        "partial_source_window-dev-01",
+        "partial_source_window-dev-02",
+        "indirect_behavior_description-dev-01",
+        "indirect_behavior_description-dev-02"
+      ]
+    },
+    {
+      "spec_dir": "docs/evidence/evaluator-loop/round2-specs",
+      "spec_sha256": "70e872af1f4ba40e6ea848aeca54a68073f66ce00f597fc08939008e01614d97",
+      "case_ids": [
+        "r2-dev-01-partner-route",
+        "r2-dev-02-checkpoint-generation",
+        "r2-dev-03-grant-board-expiration",
+        "r2-dev-04-ledger-replay-window",
+        "r2-dev-05-object-key-normalization",
+        "r2-dev-06-wavemap-dependency"
+      ]
+    }
+  ],
+  "neural_weight_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3
+  ],
+  "formula": "max(structure value, 0.60*structure + (0.40-neural_weight)*BM25F + neural_weight*semantic midrank)",
+  "aggregates": {
+    "baseline": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.36904761904761907,
+        "negative_weighted_capture_at_k_macro": 0.4166666666666667
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.5875,
+        "negative_weighted_capture_at_k_macro": 0.16666666666666666
+      }
+    },
+    "structure": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.6714285714285714,
+        "negative_weighted_capture_at_k_macro": 0.3333333333333333
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.8166666666666668,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "focus": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.6714285714285714,
+        "negative_weighted_capture_at_k_macro": 0.3333333333333333
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.8166666666666668,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "n00": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.6738095238095237,
+        "negative_weighted_capture_at_k_macro": 0.16666666666666666
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.8166666666666668,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "n05": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.6238095238095238,
+        "negative_weighted_capture_at_k_macro": 0.25
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.8166666666666668,
+        "negative_weighted_capture_at_k_macro": 0.16666666666666666
+      }
+    },
+    "n10": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.5738095238095239,
+        "negative_weighted_capture_at_k_macro": 0.3333333333333333
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.8166666666666668,
+        "negative_weighted_capture_at_k_macro": 0.16666666666666666
+      }
+    },
+    "n15": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.4904761904761905,
+        "negative_weighted_capture_at_k_macro": 0.4166666666666667
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.7999999999999999,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "n20": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.4904761904761905,
+        "negative_weighted_capture_at_k_macro": 0.4166666666666667
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.7999999999999999,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "n25": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.4904761904761905,
+        "negative_weighted_capture_at_k_macro": 0.4166666666666667
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.7999999999999999,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    },
+    "n30": {
+      "fresh_train": {
+        "positive_weighted_recall_at_k_macro": 0.4904761904761905,
+        "negative_weighted_capture_at_k_macro": 0.4166666666666667
+      },
+      "round2_dev": {
+        "positive_weighted_recall_at_k_macro": 0.7999999999999999,
+        "negative_weighted_capture_at_k_macro": 0.0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "exact_literal_body_vs_signature-dev-01",
+      "split": "development",
+      "archetype": "exact_literal_body_vs_signature",
+      "pool_count": 4,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 1,
+        "negative_candidate_count": 2,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 0.0
+      },
+      "model_load_seconds": 2.0921102500287816,
+      "model_inference_seconds": 0.10545166698284447,
+      "subprocess_wall_seconds": 2.471417000051588,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-2669254ad5412e8cb02254fa",
+          "path": "src/signature_catalog.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 41,
+          "logit": 7.846176624298096,
+          "semantic_midrank": 1000,
+          "structure_value": 285,
+          "focus_value": 285,
+          "bm25_value": 250
+        },
+        {
+          "id": "s-eb672975e527b813ce62f313",
+          "path": "src/dispatch.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 50,
+          "logit": 7.61975622177124,
+          "semantic_midrank": 333,
+          "structure_value": 375,
+          "focus_value": 375,
+          "bm25_value": 318
+        },
+        {
+          "id": "s-f0b8db0cd13af9ccfc32794d",
+          "path": "src/signature_catalog.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 39,
+          "logit": 7.802541732788086,
+          "semantic_midrank": 667,
+          "structure_value": 285,
+          "focus_value": 285,
+          "bm25_value": 130
+        },
+        {
+          "id": "s-ffa9cde0707a895ff78220c4",
+          "path": "src/dispatch.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 31,
+          "logit": 6.912573337554932,
+          "semantic_midrank": 0,
+          "structure_value": 2,
+          "focus_value": 2,
+          "bm25_value": 102
+        }
+      ]
+    },
+    {
+      "id": "exact_literal_body_vs_signature-dev-02",
+      "split": "development",
+      "archetype": "exact_literal_body_vs_signature",
+      "pool_count": 2,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 1,
+        "negative_candidate_count": 0,
+        "comparisons": 0,
+        "positive_over_negative_accuracy": null
+      },
+      "model_load_seconds": 1.2556066670222208,
+      "model_inference_seconds": 0.01553920900914818,
+      "subprocess_wall_seconds": 1.5078099169768393,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-aafb522324ad6ccf47fbd127",
+          "path": "docs/protocol.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 32,
+          "logit": 7.314681529998779,
+          "semantic_midrank": 0,
+          "structure_value": 21,
+          "focus_value": 21,
+          "bm25_value": 40
+        },
+        {
+          "id": "s-74d53f9b403f1ffd49247622",
+          "path": "src/dispatch.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 51,
+          "logit": 7.37984561920166,
+          "semantic_midrank": 1000,
+          "structure_value": 346,
+          "focus_value": 346,
+          "bm25_value": 192
+        }
+      ]
+    },
+    {
+      "id": "misleading_documentation-dev-01",
+      "split": "development",
+      "archetype": "misleading_documentation",
+      "pool_count": 6,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 0.0
+      },
+      "model_load_seconds": 1.2568451249971986,
+      "model_inference_seconds": 0.03370933304540813,
+      "subprocess_wall_seconds": 1.5223419590620324,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-b2c2e043083ac52f7c142670",
+          "path": "src/aliases.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 7.374488830566406,
+          "semantic_midrank": 800,
+          "structure_value": 59,
+          "focus_value": 59,
+          "bm25_value": 91
+        },
+        {
+          "id": "s-bdb6cab4762099c1e63d21b9",
+          "path": "docs/alias-format.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 45,
+          "logit": 7.446331977844238,
+          "semantic_midrank": 1000,
+          "structure_value": 38,
+          "focus_value": 38,
+          "bm25_value": 72
+        },
+        {
+          "id": "s-f0d62898a75f3edd17ce0636",
+          "path": "tests/test_aliases.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 28,
+          "logit": 6.870219707489014,
+          "semantic_midrank": 0,
+          "structure_value": 26,
+          "focus_value": 26,
+          "bm25_value": 111
+        },
+        {
+          "id": "s-19b203d8c2bee6a2187229fb",
+          "path": "src/aliases.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 31,
+          "logit": 7.162148475646973,
+          "semantic_midrank": 600,
+          "structure_value": 17,
+          "focus_value": 17,
+          "bm25_value": 37
+        },
+        {
+          "id": "s-320833d664f27caf096291e2",
+          "path": "tests/test_aliases.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 6.980353832244873,
+          "semantic_midrank": 200,
+          "structure_value": 1,
+          "focus_value": 1,
+          "bm25_value": 37
+        },
+        {
+          "id": "s-f114faa579cb7e85bcd8ad50",
+          "path": "tests/test_aliases.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 55,
+          "logit": 7.00986909866333,
+          "semantic_midrank": 400,
+          "structure_value": 347,
+          "focus_value": 347,
+          "bm25_value": 100
+        }
+      ]
+    },
+    {
+      "id": "misleading_documentation-dev-02",
+      "split": "development",
+      "archetype": "misleading_documentation",
+      "pool_count": 5,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 0.0
+      },
+      "model_load_seconds": 1.270111249992624,
+      "model_inference_seconds": 0.026219625025987625,
+      "subprocess_wall_seconds": 1.527421124977991,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-d81c1d92b4db231de73a5345",
+          "path": "docs/alias-format.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 47,
+          "logit": 7.802853107452393,
+          "semantic_midrank": 1000,
+          "structure_value": 25,
+          "focus_value": 25,
+          "bm25_value": 22
+        },
+        {
+          "id": "s-9bc7d58ddc0658a49033bd13",
+          "path": "src/aliases.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 39,
+          "logit": 7.600640296936035,
+          "semantic_midrank": 500,
+          "structure_value": 16,
+          "focus_value": 16,
+          "bm25_value": 64
+        },
+        {
+          "id": "s-61287131924782c2bcedbde6",
+          "path": "tests/test_aliases.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 29,
+          "logit": 7.375452041625977,
+          "semantic_midrank": 0,
+          "structure_value": 16,
+          "focus_value": 16,
+          "bm25_value": 51
+        },
+        {
+          "id": "s-d5aaa88924123657af428fad",
+          "path": "src/aliases.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.38051176071167,
+          "semantic_midrank": 250,
+          "structure_value": 16,
+          "focus_value": 16,
+          "bm25_value": 27
+        },
+        {
+          "id": "s-fbd89999916a9cd216767987",
+          "path": "tests/test_aliases.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 60,
+          "logit": 7.725481033325195,
+          "semantic_midrank": 750,
+          "structure_value": 346,
+          "focus_value": 346,
+          "bm25_value": 70
+        }
+      ]
+    },
+    {
+      "id": "cpp_caller_header_test_relations-dev-01",
+      "split": "development",
+      "archetype": "cpp_caller_header_test_relations",
+      "pool_count": 7,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 5,
+        "negative_candidate_count": 1,
+        "comparisons": 5,
+        "positive_over_negative_accuracy": 0.0
+      },
+      "model_load_seconds": 1.2670569580513984,
+      "model_inference_seconds": 0.03765095793642104,
+      "subprocess_wall_seconds": 1.5515397089766338,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.2857142857142857,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-afba9c81338c9b4c4a31d1ae",
+          "path": "docs/delta-writer.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 7.887897491455078,
+          "semantic_midrank": 1000,
+          "structure_value": 107,
+          "focus_value": 107,
+          "bm25_value": 180
+        },
+        {
+          "id": "s-b92df48aa664e6c16ef2d754",
+          "path": "include/delta_types.hpp",
+          "kind": "declaration",
+          "partial": false,
+          "mandatory": false,
+          "cost": 42,
+          "logit": 7.674259662628174,
+          "semantic_midrank": 500,
+          "structure_value": 70,
+          "focus_value": 70,
+          "bm25_value": 159
+        },
+        {
+          "id": "s-ba0f6bce5148a05758116f81",
+          "path": "src/delta_writer.cpp",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 53,
+          "logit": 7.774853229522705,
+          "semantic_midrank": 833,
+          "structure_value": 196,
+          "focus_value": 196,
+          "bm25_value": 214
+        },
+        {
+          "id": "s-2870886e96085f7a54e4fbbc",
+          "path": "tests/delta_writer_test.cpp",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 53,
+          "logit": 7.586127758026123,
+          "semantic_midrank": 167,
+          "structure_value": 16,
+          "focus_value": 16,
+          "bm25_value": 65
+        },
+        {
+          "id": "s-4e77b15fb8ceccb03b4a19ed",
+          "path": "include/delta_types.hpp",
+          "kind": "namespace",
+          "partial": false,
+          "mandatory": false,
+          "cost": 52,
+          "logit": 7.67417049407959,
+          "semantic_midrank": 333,
+          "structure_value": 56,
+          "focus_value": 56,
+          "bm25_value": 197
+        },
+        {
+          "id": "s-ba4b07f9f0c1161ec148d62f",
+          "path": "src/delta_writer.cpp",
+          "kind": "namespace",
+          "partial": false,
+          "mandatory": false,
+          "cost": 53,
+          "logit": 7.7497029304504395,
+          "semantic_midrank": 667,
+          "structure_value": 56,
+          "focus_value": 56,
+          "bm25_value": 201
+        },
+        {
+          "id": "s-9e40674d05e31ef6a3020791",
+          "path": "include/delta_types.hpp",
+          "kind": "class",
+          "partial": false,
+          "mandatory": false,
+          "cost": 38,
+          "logit": 7.153036117553711,
+          "semantic_midrank": 0,
+          "structure_value": 40,
+          "focus_value": 40,
+          "bm25_value": 207
+        }
+      ]
+    },
+    {
+      "id": "cpp_caller_header_test_relations-dev-02",
+      "split": "development",
+      "archetype": "cpp_caller_header_test_relations",
+      "pool_count": 7,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 5,
+        "negative_candidate_count": 1,
+        "comparisons": 5,
+        "positive_over_negative_accuracy": 0.0
+      },
+      "model_load_seconds": 1.2890832079574466,
+      "model_inference_seconds": 0.036778541980311275,
+      "subprocess_wall_seconds": 1.6110717910341918,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.42857142857142855,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-76f842fee115559d8b93858e",
+          "path": "docs/delta-writer.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 7.900856018066406,
+          "semantic_midrank": 1000,
+          "structure_value": 107,
+          "focus_value": 107,
+          "bm25_value": 180
+        },
+        {
+          "id": "s-85f6def8744e04107e6af315",
+          "path": "include/delta_types.hpp",
+          "kind": "declaration",
+          "partial": false,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.6565680503845215,
+          "semantic_midrank": 167,
+          "structure_value": 70,
+          "focus_value": 70,
+          "bm25_value": 159
+        },
+        {
+          "id": "s-1b6247028b91eb325cb08d7b",
+          "path": "src/delta_writer.cpp",
+          "kind": "namespace",
+          "partial": false,
+          "mandatory": false,
+          "cost": 51,
+          "logit": 7.763956069946289,
+          "semantic_midrank": 667,
+          "structure_value": 56,
+          "focus_value": 56,
+          "bm25_value": 201
+        },
+        {
+          "id": "s-7cf6efe59b377ef723081717",
+          "path": "tests/delta_writer_test.cpp",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 50,
+          "logit": 7.670209884643555,
+          "semantic_midrank": 500,
+          "structure_value": 16,
+          "focus_value": 16,
+          "bm25_value": 65
+        },
+        {
+          "id": "s-910a4ad28ab3c82968bc57a3",
+          "path": "include/delta_types.hpp",
+          "kind": "namespace",
+          "partial": false,
+          "mandatory": false,
+          "cost": 51,
+          "logit": 7.667285919189453,
+          "semantic_midrank": 333,
+          "structure_value": 56,
+          "focus_value": 56,
+          "bm25_value": 197
+        },
+        {
+          "id": "s-6a3622e00a994f6ec4cd40cb",
+          "path": "src/delta_writer.cpp",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 50,
+          "logit": 7.802132606506348,
+          "semantic_midrank": 833,
+          "structure_value": 196,
+          "focus_value": 196,
+          "bm25_value": 214
+        },
+        {
+          "id": "s-e02d26ed505cc5b06e402223",
+          "path": "include/delta_types.hpp",
+          "kind": "class",
+          "partial": false,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 6.786764144897461,
+          "semantic_midrank": 0,
+          "structure_value": 40,
+          "focus_value": 40,
+          "bm25_value": 207
+        }
+      ]
+    },
+    {
+      "id": "dependency_test_complement-dev-01",
+      "split": "development",
+      "archetype": "dependency_test_complement",
+      "pool_count": 7,
+      "pool_available_recall": 0.7142857142857143,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.3632271670503542,
+      "model_inference_seconds": 0.04422995902132243,
+      "subprocess_wall_seconds": 1.688875291030854,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-b278456c825f252ba62758a4",
+          "path": "tests/test_decoder.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 75,
+          "logit": 7.890860080718994,
+          "semantic_midrank": 1000,
+          "structure_value": 468,
+          "focus_value": 468,
+          "bm25_value": 448
+        },
+        {
+          "id": "s-b2a3994be601be55b06c3654",
+          "path": "src/decoder.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 7.332891941070557,
+          "semantic_midrank": 667,
+          "structure_value": 100,
+          "focus_value": 100,
+          "bm25_value": 260
+        },
+        {
+          "id": "s-b25a833873d06c388b04aa44",
+          "path": "README.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 6.710689544677734,
+          "semantic_midrank": 0,
+          "structure_value": 13,
+          "focus_value": 13,
+          "bm25_value": 18
+        },
+        {
+          "id": "s-c806a2b9dbed99e2f1f2f39d",
+          "path": "tests/test_decoder.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 27,
+          "logit": 7.0646586418151855,
+          "semantic_midrank": 167,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 152
+        },
+        {
+          "id": "s-b1e93584a6fb229e2869cc98",
+          "path": "src/decoder.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 26,
+          "logit": 7.297101974487305,
+          "semantic_midrank": 333,
+          "structure_value": 48,
+          "focus_value": 48,
+          "bm25_value": 164
+        },
+        {
+          "id": "s-66f78f485ae73c24105ab6c3",
+          "path": "tests/test_decoder.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.773329734802246,
+          "semantic_midrank": 833,
+          "structure_value": 72,
+          "focus_value": 72,
+          "bm25_value": 212
+        },
+        {
+          "id": "s-f22604ad460d893a53e5cb66",
+          "path": "src/decoder.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.32466983795166,
+          "semantic_midrank": 500,
+          "structure_value": 32,
+          "focus_value": 32,
+          "bm25_value": 79
+        }
+      ]
+    },
+    {
+      "id": "dependency_test_complement-dev-02",
+      "split": "development",
+      "archetype": "dependency_test_complement",
+      "pool_count": 7,
+      "pool_available_recall": 0.7142857142857143,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.324194416985847,
+      "model_inference_seconds": 0.03948454197961837,
+      "subprocess_wall_seconds": 1.597510208026506,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.7142857142857143,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-f937fcfd7f9fc4aa98d568b5",
+          "path": "tests/test_decoder.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 75,
+          "logit": 7.886819362640381,
+          "semantic_midrank": 1000,
+          "structure_value": 468,
+          "focus_value": 468,
+          "bm25_value": 448
+        },
+        {
+          "id": "s-c1ea5d7ef638ce6445a0bd1b",
+          "path": "src/decoder.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 7.390758514404297,
+          "semantic_midrank": 667,
+          "structure_value": 100,
+          "focus_value": 100,
+          "bm25_value": 260
+        },
+        {
+          "id": "s-1e33930a8a61ea0076eaf0fa",
+          "path": "README.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 6.786008834838867,
+          "semantic_midrank": 0,
+          "structure_value": 13,
+          "focus_value": 13,
+          "bm25_value": 18
+        },
+        {
+          "id": "s-3e9d3a06b209aafbff5dc856",
+          "path": "tests/test_decoder.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 27,
+          "logit": 7.174707889556885,
+          "semantic_midrank": 167,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 152
+        },
+        {
+          "id": "s-fc2d0cf0a393c2809d5f506e",
+          "path": "src/decoder.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 26,
+          "logit": 7.272299289703369,
+          "semantic_midrank": 333,
+          "structure_value": 48,
+          "focus_value": 48,
+          "bm25_value": 164
+        },
+        {
+          "id": "s-db4e66cd428015724e15f8b9",
+          "path": "tests/test_decoder.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.755754470825195,
+          "semantic_midrank": 833,
+          "structure_value": 72,
+          "focus_value": 72,
+          "bm25_value": 212
+        },
+        {
+          "id": "s-583cd08d95dcf56f3d6dc0f3",
+          "path": "src/decoder.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.384784698486328,
+          "semantic_midrank": 500,
+          "structure_value": 32,
+          "focus_value": 32,
+          "bm25_value": 79
+        }
+      ]
+    },
+    {
+      "id": "partial_source_window-dev-01",
+      "split": "development",
+      "archetype": "partial_source_window",
+      "pool_count": 4,
+      "pool_available_recall": 0.4,
+      "model_pairwise": {
+        "positive_candidate_count": 1,
+        "negative_candidate_count": 1,
+        "comparisons": 1,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.2667653339449316,
+      "model_inference_seconds": 0.027137957978993654,
+      "subprocess_wall_seconds": 1.527656292077154,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-8e3b6272c4abe8585be51d2d",
+          "path": "tests/test_lease_window.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 67,
+          "logit": 7.696255683898926,
+          "semantic_midrank": 1000,
+          "structure_value": 203,
+          "focus_value": 203,
+          "bm25_value": 228
+        },
+        {
+          "id": "s-32d8820f982d97b8edf5cbb4",
+          "path": "docs/lease-window.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 7.075787544250488,
+          "semantic_midrank": 333,
+          "structure_value": 19,
+          "focus_value": 19,
+          "bm25_value": 38
+        },
+        {
+          "id": "s-9e7d5e9acc968f68475316bf",
+          "path": "src/lease_window.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 34,
+          "logit": 6.62799072265625,
+          "semantic_midrank": 0,
+          "structure_value": 12,
+          "focus_value": 12,
+          "bm25_value": 20
+        },
+        {
+          "id": "s-ca00b6d5f54d1f7cb048fef0",
+          "path": "tests/test_lease_window.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 44,
+          "logit": 7.624072551727295,
+          "semantic_midrank": 667,
+          "structure_value": 4,
+          "focus_value": 4,
+          "bm25_value": 144
+        }
+      ]
+    },
+    {
+      "id": "partial_source_window-dev-02",
+      "split": "development",
+      "archetype": "partial_source_window",
+      "pool_count": 5,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 0.5
+      },
+      "model_load_seconds": 1.270200249971822,
+      "model_inference_seconds": 0.08392837492283434,
+      "subprocess_wall_seconds": 1.5909725410165265,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-509829de3c43203859eebbea",
+          "path": "src/lease_window.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 34,
+          "logit": 5.850147247314453,
+          "semantic_midrank": 0,
+          "structure_value": 154,
+          "focus_value": 154,
+          "bm25_value": 169
+        },
+        {
+          "id": "s-72b8b11fa538937016a05003",
+          "path": "tests/test_lease_window.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 67,
+          "logit": 7.26167106628418,
+          "semantic_midrank": 1000,
+          "structure_value": 284,
+          "focus_value": 284,
+          "bm25_value": 370
+        },
+        {
+          "id": "s-ef8e2d4545a7c8fd006d94e0",
+          "path": "docs/lease-window.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 7.098559379577637,
+          "semantic_midrank": 750,
+          "structure_value": 45,
+          "focus_value": 45,
+          "bm25_value": 76
+        },
+        {
+          "id": "s-85fd343a6b6a46b660cc8db9",
+          "path": "src/lease_window.py",
+          "kind": "function",
+          "partial": true,
+          "mandatory": false,
+          "cost": 1942,
+          "logit": 6.757568359375,
+          "semantic_midrank": 500,
+          "structure_value": 222,
+          "focus_value": 222,
+          "bm25_value": 178
+        },
+        {
+          "id": "s-1113aa4289c6f6dfb12db4fe",
+          "path": "tests/test_lease_window.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 44,
+          "logit": 6.1068010330200195,
+          "semantic_midrank": 250,
+          "structure_value": 1,
+          "focus_value": 1,
+          "bm25_value": 64
+        }
+      ]
+    },
+    {
+      "id": "indirect_behavior_description-dev-01",
+      "split": "development",
+      "archetype": "indirect_behavior_description",
+      "pool_count": 2,
+      "pool_available_recall": 0.4,
+      "model_pairwise": {
+        "positive_candidate_count": 1,
+        "negative_candidate_count": 0,
+        "comparisons": 0,
+        "positive_over_negative_accuracy": null
+      },
+      "model_load_seconds": 1.26680583297275,
+      "model_inference_seconds": 0.015971624990925193,
+      "subprocess_wall_seconds": 1.521394999930635,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-ede2dfee687a3759b772006b",
+          "path": "tests/test_grant_export.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 44,
+          "logit": 5.52679967880249,
+          "semantic_midrank": 1000,
+          "structure_value": 38,
+          "focus_value": 38,
+          "bm25_value": 117
+        },
+        {
+          "id": "s-fa3da6482933472c15c934fe",
+          "path": "tests/test_grant_export.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 68,
+          "logit": 5.267894744873047,
+          "semantic_midrank": 0,
+          "structure_value": 38,
+          "focus_value": 38,
+          "bm25_value": 179
+        }
+      ]
+    },
+    {
+      "id": "indirect_behavior_description-dev-02",
+      "split": "development",
+      "archetype": "indirect_behavior_description",
+      "pool_count": 0,
+      "pool_available_recall": 0.0,
+      "model_pairwise": {
+        "positive_candidate_count": 0,
+        "negative_candidate_count": 0,
+        "comparisons": 0,
+        "positive_over_negative_accuracy": null
+      },
+      "model_load_seconds": 0.0,
+      "model_inference_seconds": 0.0,
+      "subprocess_wall_seconds": 0.0,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": []
+    },
+    {
+      "id": "r2-dev-01-partner-route",
+      "split": "development",
+      "archetype": "stub_default_vs_runtime_branch",
+      "pool_count": 16,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 3,
+        "comparisons": 6,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.2746642500860617,
+      "model_inference_seconds": 0.08410316694062203,
+      "subprocess_wall_seconds": 1.5872457079822198,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-b6af0a2bab60757e5230df2e",
+          "path": "tests/test_intake_routes.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 63,
+          "logit": 7.930381774902344,
+          "semantic_midrank": 933,
+          "structure_value": 424,
+          "focus_value": 424,
+          "bm25_value": 366
+        },
+        {
+          "id": "s-0431ab115b5d79f4a8bc65e6",
+          "path": "src/intake_routes.pyi",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 47,
+          "logit": 7.86126184463501,
+          "semantic_midrank": 800,
+          "structure_value": 73,
+          "focus_value": 73,
+          "bm25_value": 368
+        },
+        {
+          "id": "s-0284300d22196587f62122be",
+          "path": "docs/intake-routing.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.38826847076416,
+          "semantic_midrank": 533,
+          "structure_value": 57,
+          "focus_value": 57,
+          "bm25_value": 192
+        },
+        {
+          "id": "s-e8ef389db2198350723722be",
+          "path": "src/intake_routes.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 69,
+          "logit": 7.930548667907715,
+          "semantic_midrank": 1000,
+          "structure_value": 382,
+          "focus_value": 382,
+          "bm25_value": 315
+        },
+        {
+          "id": "s-f47fea380fe6b1fe3521d8e9",
+          "path": "tests/test_intake_routes.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.761840343475342,
+          "semantic_midrank": 733,
+          "structure_value": 6,
+          "focus_value": 6,
+          "bm25_value": 177
+        },
+        {
+          "id": "s-b98be299bffd862dab93dac7",
+          "path": "src/intake_routes.pyi",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 49,
+          "logit": 7.86713981628418,
+          "semantic_midrank": 867,
+          "structure_value": 73,
+          "focus_value": 73,
+          "bm25_value": 208
+        },
+        {
+          "id": "s-61a2172375b4be3c3f293c37",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 38,
+          "logit": 7.719681739807129,
+          "semantic_midrank": 667,
+          "structure_value": 2,
+          "focus_value": 2,
+          "bm25_value": 62
+        },
+        {
+          "id": "s-056fbf33d4f7537fcdd60ec0",
+          "path": "tests/test_intake_routes.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 60,
+          "logit": 7.480373859405518,
+          "semantic_midrank": 600,
+          "structure_value": 168,
+          "focus_value": 168,
+          "bm25_value": 122
+        },
+        {
+          "id": "s-502f568e9b9fb69cb16d6fe3",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 38,
+          "logit": 7.04258918762207,
+          "semantic_midrank": 333,
+          "structure_value": 93,
+          "focus_value": 93,
+          "bm25_value": 51
+        },
+        {
+          "id": "s-8c1553c4c18ad5df83cdac72",
+          "path": "src/intake_routes.pyi",
+          "kind": "class",
+          "partial": false,
+          "mandatory": false,
+          "cost": 36,
+          "logit": 6.808408260345459,
+          "semantic_midrank": 67,
+          "structure_value": 14,
+          "focus_value": 14,
+          "bm25_value": 70
+        },
+        {
+          "id": "s-2df91122a6dc69118b7a1ba7",
+          "path": "tests/test_intake_routes.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.371941089630127,
+          "semantic_midrank": 467,
+          "structure_value": 28,
+          "focus_value": 28,
+          "bm25_value": 104
+        },
+        {
+          "id": "s-ed4b4a033ea9dea4d241ce14",
+          "path": "src/intake_routes.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 44,
+          "logit": 7.005710601806641,
+          "semantic_midrank": 267,
+          "structure_value": 93,
+          "focus_value": 93,
+          "bm25_value": 117
+        },
+        {
+          "id": "s-ee46da796b2af1a31b5f421d",
+          "path": "src/intake_routes.pyi",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 28,
+          "logit": 6.8617682456970215,
+          "semantic_midrank": 200,
+          "structure_value": 14,
+          "focus_value": 14,
+          "bm25_value": 36
+        },
+        {
+          "id": "s-d927486d224b71cb38cbfcb9",
+          "path": "tests/test_intake_routes.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 42,
+          "logit": 7.154274940490723,
+          "semantic_midrank": 400,
+          "structure_value": 1,
+          "focus_value": 1,
+          "bm25_value": 42
+        },
+        {
+          "id": "s-a0ff0374227aba8a366891fe",
+          "path": "src/intake_routes.py",
+          "kind": "class",
+          "partial": false,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 6.861226558685303,
+          "semantic_midrank": 133,
+          "structure_value": 14,
+          "focus_value": 14,
+          "bm25_value": 67
+        },
+        {
+          "id": "s-fdd610ea87ce84da89be9dd0",
+          "path": "src/intake_routes.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 30,
+          "logit": 6.806694984436035,
+          "semantic_midrank": 0,
+          "structure_value": 14,
+          "focus_value": 14,
+          "bm25_value": 35
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-02-checkpoint-generation",
+      "split": "development",
+      "archetype": "diagnostic_line_and_expression",
+      "pool_count": 10,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 2,
+        "comparisons": 4,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.2939872910501435,
+      "model_inference_seconds": 0.08316716703120619,
+      "subprocess_wall_seconds": 1.6085328330518678,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-d4cb919b3316b0846b52982f",
+          "path": "src/checkpoint_label.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 85,
+          "logit": 7.777170181274414,
+          "semantic_midrank": 889,
+          "structure_value": 1000,
+          "focus_value": 1000,
+          "bm25_value": 702
+        },
+        {
+          "id": "s-69541ff9807c04edf53dca52",
+          "path": "src/checkpoint_label.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 7.67484188079834,
+          "semantic_midrank": 778,
+          "structure_value": 45,
+          "focus_value": 1,
+          "bm25_value": 455
+        },
+        {
+          "id": "s-1d52ff67f1b486d30b5a5520",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 62,
+          "logit": 7.9055376052856445,
+          "semantic_midrank": 1000,
+          "structure_value": 920,
+          "focus_value": 3,
+          "bm25_value": 626
+        },
+        {
+          "id": "s-80c41222b4c75655aef6869c",
+          "path": "src/retry_settings.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 56,
+          "logit": 5.726758003234863,
+          "semantic_midrank": 111,
+          "structure_value": 335,
+          "focus_value": 2,
+          "bm25_value": 271
+        },
+        {
+          "id": "s-45e597fcb8419148626bf47e",
+          "path": "docs/checkpoint-labels.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 7.444409370422363,
+          "semantic_midrank": 444,
+          "structure_value": 102,
+          "focus_value": 0,
+          "bm25_value": 154
+        },
+        {
+          "id": "s-afe55b47b3777431a2c72da7",
+          "path": "src/clock_math.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 5.148878574371338,
+          "semantic_midrank": 0,
+          "structure_value": 20,
+          "focus_value": 0,
+          "bm25_value": 87
+        },
+        {
+          "id": "s-83dad194296be4a3e7e4da2a",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 31,
+          "logit": 7.624032974243164,
+          "semantic_midrank": 667,
+          "structure_value": 615,
+          "focus_value": 1,
+          "bm25_value": 545
+        },
+        {
+          "id": "s-f3c7078a2777286fb029699c",
+          "path": "src/retry_settings.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 5.734471797943115,
+          "semantic_midrank": 222,
+          "structure_value": 4,
+          "focus_value": 0,
+          "bm25_value": 41
+        },
+        {
+          "id": "s-b350fb794fbd0dbd02e0e466",
+          "path": "src/clock_math.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 30,
+          "logit": 6.003997802734375,
+          "semantic_midrank": 333,
+          "structure_value": 20,
+          "focus_value": 0,
+          "bm25_value": 41
+        },
+        {
+          "id": "s-828ee4a05a6718a6add6a31a",
+          "path": "tests/test_checkpoint_label.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 39,
+          "logit": 7.607848644256592,
+          "semantic_midrank": 556,
+          "structure_value": 11,
+          "focus_value": 0,
+          "bm25_value": 237
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-03-grant-board-expiration",
+      "split": "development",
+      "archetype": "indirect_filter_behavior",
+      "pool_count": 10,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 3,
+        "negative_candidate_count": 1,
+        "comparisons": 3,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.2895679590292275,
+      "model_inference_seconds": 0.05914841697085649,
+      "subprocess_wall_seconds": 1.589560667052865,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.625,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-64ee75993572f56e0ee74d18",
+          "path": "tests/test_access_board.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 77,
+          "logit": 7.9286041259765625,
+          "semantic_midrank": 1000,
+          "structure_value": 344,
+          "focus_value": 344,
+          "bm25_value": 498
+        },
+        {
+          "id": "s-f9c73115d1bb84b200a2978d",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 56,
+          "logit": 7.660245418548584,
+          "semantic_midrank": 778,
+          "structure_value": 288,
+          "focus_value": 288,
+          "bm25_value": 390
+        },
+        {
+          "id": "s-c4cfab0dc8847efee7455f7e",
+          "path": "docs/access-board.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 32,
+          "logit": 7.289226055145264,
+          "semantic_midrank": 333,
+          "structure_value": 17,
+          "focus_value": 17,
+          "bm25_value": 81
+        },
+        {
+          "id": "s-6bf751a41ed6ddf6d8e9ac79",
+          "path": "tests/test_access_board.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 27,
+          "logit": 7.46413516998291,
+          "semantic_midrank": 444,
+          "structure_value": 98,
+          "focus_value": 98,
+          "bm25_value": 276
+        },
+        {
+          "id": "s-653fb42835601df7fcf102de",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 48,
+          "logit": 7.59061336517334,
+          "semantic_midrank": 667,
+          "structure_value": 212,
+          "focus_value": 212,
+          "bm25_value": 311
+        },
+        {
+          "id": "s-ec6bffd982005480788580dd",
+          "path": "tests/test_access_board.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 49,
+          "logit": 7.899452209472656,
+          "semantic_midrank": 889,
+          "structure_value": 7,
+          "focus_value": 7,
+          "bm25_value": 238
+        },
+        {
+          "id": "s-db73ef0789e8cdfe9ffce480",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 32,
+          "logit": 7.469067096710205,
+          "semantic_midrank": 556,
+          "structure_value": 4,
+          "focus_value": 4,
+          "bm25_value": 139
+        },
+        {
+          "id": "s-acd99f80bb4d45febfe4fa5c",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.198373317718506,
+          "semantic_midrank": 222,
+          "structure_value": 3,
+          "focus_value": 3,
+          "bm25_value": 120
+        },
+        {
+          "id": "s-92d50a477d5fb4e2cf128dc9",
+          "path": "src/access_board.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 36,
+          "logit": 6.454099655151367,
+          "semantic_midrank": 0,
+          "structure_value": 172,
+          "focus_value": 172,
+          "bm25_value": 149
+        },
+        {
+          "id": "s-fb439e6ee50e0a182623fa6d",
+          "path": "src/access_board.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 28,
+          "logit": 6.517539978027344,
+          "semantic_midrank": 111,
+          "structure_value": 1,
+          "focus_value": 1,
+          "bm25_value": 58
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-04-ledger-replay-window",
+      "split": "development",
+      "archetype": "bounded_partial_function_window",
+      "pool_count": 6,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 1.0
+      },
+      "model_load_seconds": 1.2678177499910817,
+      "model_inference_seconds": 0.1002638750942424,
+      "subprocess_wall_seconds": 1.6242273750249296,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 1.0,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-e9a9feb3c63eafa3c8e9e22e",
+          "path": "tests/test_import_recovery.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 70,
+          "logit": 7.918265342712402,
+          "semantic_midrank": 1000,
+          "structure_value": 251,
+          "focus_value": 251,
+          "bm25_value": 533
+        },
+        {
+          "id": "s-af62588e8d0642a59d5aa41a",
+          "path": "src/import_recovery.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 36,
+          "logit": 7.450257301330566,
+          "semantic_midrank": 200,
+          "structure_value": 80,
+          "focus_value": 80,
+          "bm25_value": 216
+        },
+        {
+          "id": "s-79f10460894b27e34b956983",
+          "path": "docs/import-recovery.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 35,
+          "logit": 7.684668064117432,
+          "semantic_midrank": 400,
+          "structure_value": 49,
+          "focus_value": 49,
+          "bm25_value": 91
+        },
+        {
+          "id": "s-e94cf606b2fcf5659a24e4ee",
+          "path": "tests/test_import_recovery.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 7.728551864624023,
+          "semantic_midrank": 600,
+          "structure_value": 6,
+          "focus_value": 6,
+          "bm25_value": 216
+        },
+        {
+          "id": "s-01a813a53f545af7a99f550f",
+          "path": "src/import_recovery.py",
+          "kind": "function",
+          "partial": true,
+          "mandatory": false,
+          "cost": 2741,
+          "logit": 7.800718307495117,
+          "semantic_midrank": 800,
+          "structure_value": 131,
+          "focus_value": 131,
+          "bm25_value": 276
+        },
+        {
+          "id": "s-3fe73f5d25a2917eecf4a567",
+          "path": "tests/test_import_recovery.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 30,
+          "logit": 6.420273780822754,
+          "semantic_midrank": 0,
+          "structure_value": 40,
+          "focus_value": 40,
+          "bm25_value": 211
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-05-object-key-normalization",
+      "split": "development",
+      "archetype": "implementation_and_behavior_test",
+      "pool_count": 11,
+      "pool_available_recall": 1.0,
+      "model_pairwise": {
+        "positive_candidate_count": 2,
+        "negative_candidate_count": 1,
+        "comparisons": 2,
+        "positive_over_negative_accuracy": 0.5
+      },
+      "model_load_seconds": 1.2995265419594944,
+      "model_inference_seconds": 0.07623516698367894,
+      "subprocess_wall_seconds": 1.6184347920352593,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.6,
+          "negative_weighted_capture_at_k": 1.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 1.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-039143bc2f6b555d5c4d45fa",
+          "path": "src/blob_paths.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 81,
+          "logit": 6.762237071990967,
+          "semantic_midrank": 500,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 258
+        },
+        {
+          "id": "s-725442771e55b5ac919ee641",
+          "path": "src/legacy_blob_paths.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 41,
+          "logit": 7.016476154327393,
+          "semantic_midrank": 700,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 235
+        },
+        {
+          "id": "s-092bdf420d94f5c15290ca64",
+          "path": "tests/test_blob_paths.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 55,
+          "logit": 7.77633810043335,
+          "semantic_midrank": 1000,
+          "structure_value": 203,
+          "focus_value": 203,
+          "bm25_value": 386
+        },
+        {
+          "id": "s-f9a14cbb170744d07c215bfc",
+          "path": "src/archive_listing.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 2.780165195465088,
+          "semantic_midrank": 0,
+          "structure_value": 154,
+          "focus_value": 154,
+          "bm25_value": 55
+        },
+        {
+          "id": "s-d71b5ec3eaf9da567c26e465",
+          "path": "docs/blob-layout.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 30,
+          "logit": 6.192487716674805,
+          "semantic_midrank": 300,
+          "structure_value": 12,
+          "focus_value": 12,
+          "bm25_value": 18
+        },
+        {
+          "id": "s-abdde2fa273e834618fe0c7f",
+          "path": "src/blob_paths.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 7.169428825378418,
+          "semantic_midrank": 900,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 122
+        },
+        {
+          "id": "s-af2f06f82d02c0214ab5637d",
+          "path": "src/legacy_blob_paths.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 37,
+          "logit": 7.046778202056885,
+          "semantic_midrank": 800,
+          "structure_value": 74,
+          "focus_value": 74,
+          "bm25_value": 118
+        },
+        {
+          "id": "s-88ee01934fa155ffa4d54021",
+          "path": "tests/test_blob_paths.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 39,
+          "logit": 6.618464469909668,
+          "semantic_midrank": 400,
+          "structure_value": 4,
+          "focus_value": 4,
+          "bm25_value": 80
+        },
+        {
+          "id": "s-19de3dd41a436777e1aad7e7",
+          "path": "src/blob_paths.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 44,
+          "logit": 4.68169641494751,
+          "semantic_midrank": 100,
+          "structure_value": 40,
+          "focus_value": 40,
+          "bm25_value": 130
+        },
+        {
+          "id": "s-007c7dd2b427f39c3bd37eea",
+          "path": "tests/test_blob_paths.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 27,
+          "logit": 6.788212776184082,
+          "semantic_midrank": 600,
+          "structure_value": 34,
+          "focus_value": 34,
+          "bm25_value": 159
+        },
+        {
+          "id": "s-3b4eb1bcd383ce5a05bcd82d",
+          "path": "src/blob_paths.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 4.965298652648926,
+          "semantic_midrank": 200,
+          "structure_value": 40,
+          "focus_value": 40,
+          "bm25_value": 52
+        }
+      ]
+    },
+    {
+      "id": "r2-dev-06-wavemap-dependency",
+      "split": "development",
+      "archetype": "runtime_package_dependency_and_test",
+      "pool_count": 9,
+      "pool_available_recall": 0.7,
+      "model_pairwise": {
+        "positive_candidate_count": 3,
+        "negative_candidate_count": 1,
+        "comparisons": 3,
+        "positive_over_negative_accuracy": 0.3333333333333333
+      },
+      "model_load_seconds": 1.3009337909752503,
+      "model_inference_seconds": 0.04964987502899021,
+      "subprocess_wall_seconds": 1.6178630830254406,
+      "arms": {
+        "baseline": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "structure": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "focus": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0
+        },
+        "n00": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.0,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.4,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n05": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.05,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.35000000000000003,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n10": {
+          "positive_weighted_recall_at_k": 0.5,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.1,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.30000000000000004,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n15": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.15,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.25,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n20": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.2,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.2,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n25": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.25,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.15000000000000002,
+          "semantic_demotion_floor": "structure value"
+        },
+        "n30": {
+          "positive_weighted_recall_at_k": 0.4,
+          "negative_weighted_capture_at_k": 0.0,
+          "neural_weight": 0.3,
+          "structure_weight": 0.6,
+          "bm25_weight": 0.10000000000000003,
+          "semantic_demotion_floor": "structure value"
+        }
+      },
+      "candidates": [
+        {
+          "id": "s-73d909876fac171b0ff6578c",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 7.473516464233398,
+          "semantic_midrank": 750,
+          "structure_value": 133,
+          "focus_value": 133,
+          "bm25_value": 432
+        },
+        {
+          "id": "s-7acb1826a1b7e467761c9c13",
+          "path": "src/waveform_reader.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 43,
+          "logit": 6.8792805671691895,
+          "semantic_midrank": 250,
+          "structure_value": 99,
+          "focus_value": 99,
+          "bm25_value": 259
+        },
+        {
+          "id": "s-d5c64f7a10e7426e880b4f77",
+          "path": "README.md",
+          "kind": "text",
+          "partial": null,
+          "mandatory": false,
+          "cost": 29,
+          "logit": 7.261347770690918,
+          "semantic_midrank": 625,
+          "structure_value": 12,
+          "focus_value": 12,
+          "bm25_value": 18
+        },
+        {
+          "id": "s-d8eae9201619dde434a4fa8c",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 67,
+          "logit": 7.735587120056152,
+          "semantic_midrank": 875,
+          "structure_value": 237,
+          "focus_value": 237,
+          "bm25_value": 486
+        },
+        {
+          "id": "s-85e64fc3201655845a522ec9",
+          "path": "src/waveform_reader.py",
+          "kind": "import",
+          "partial": null,
+          "mandatory": false,
+          "cost": 27,
+          "logit": 6.927070140838623,
+          "semantic_midrank": 500,
+          "structure_value": 58,
+          "focus_value": 58,
+          "bm25_value": 244
+        },
+        {
+          "id": "s-6bde05add0831415bccc126e",
+          "path": "tests/test_waveform_reader.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 40,
+          "logit": 7.759665489196777,
+          "semantic_midrank": 1000,
+          "structure_value": 88,
+          "focus_value": 88,
+          "bm25_value": 261
+        },
+        {
+          "id": "s-a0dfbe2e16c72a14a470e49e",
+          "path": "src/waveform_reader.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 6.8932037353515625,
+          "semantic_midrank": 375,
+          "structure_value": 31,
+          "focus_value": 31,
+          "bm25_value": 86
+        },
+        {
+          "id": "s-7f9edc5897cff9acbd354e5b",
+          "path": "src/waveform_reader.py",
+          "kind": "signature",
+          "partial": null,
+          "mandatory": false,
+          "cost": 29,
+          "logit": 6.5044965744018555,
+          "semantic_midrank": 125,
+          "structure_value": 22,
+          "focus_value": 22,
+          "bm25_value": 52
+        },
+        {
+          "id": "s-875bffd5a095fd9e86cca3f8",
+          "path": "src/waveform_reader.py",
+          "kind": "function",
+          "partial": false,
+          "mandatory": false,
+          "cost": 33,
+          "logit": 6.41709041595459,
+          "semantic_midrank": 0,
+          "structure_value": 22,
+          "focus_value": 22,
+          "bm25_value": 110
+        }
+      ]
+    }
+  ]
+}

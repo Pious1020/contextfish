@@ -1,0 +1,60 @@
+{
+  "arms": [
+    "greedy-structure",
+    "greedy-focus-global",
+    "ordinary"
+  ],
+  "attempts_per_task": 1,
+  "created_at_utc": "2026-10-14T04:56:35Z",
+  "execution_environment": {
+    "per_task": {
+      "sympy__sympy-11400": {
+        "configured_variables": [
+          "PATH",
+          "PYTHONPATH"
+        ],
+        "overrides_sha256": "7535197cde5ffdc3056d0f069ef4f14c55583e05dcbfa8a5654bb1040e75b840"
+      }
+    },
+    "policy": "task PATH/PYTHONPATH overrides runner-config values; one child-environment snapshot is shared by agent and independent grader",
+    "runner_config": {
+      "configured_variables": [],
+      "overrides_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    }
+  },
+  "implementation": {
+    "contextfish_version": "0.1.0",
+    "pack_api_schema": "contextfish.pack.v1",
+    "packer_source_sha256": "274dd2a8852d960d8fa8729ec83b81277319e1b7679743910558d80910e46e19",
+    "parser_packages": {
+      "tree-sitter": "0.25.2",
+      "tree-sitter-c": "0.24.2",
+      "tree-sitter-cpp": "0.23.4"
+    },
+    "pipeline_source_sha256": "d9f73a0b31af92da22d90b823253aac10abd844156c74e345968c77f08446732",
+    "retrieval_scorer_source_sha256": "3851f73bb55d798459d6f399660744b25966844ae7beed60291a6b521370ebeb",
+    "scorer_name": "transparent lexical and bundle objective",
+    "selector_source_sha256": "de491cb338c36475d99767bfe05db9b1983f9a362f1a557724ac924125a882d8"
+  },
+  "manifest_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/manifest.json",
+  "manifest_sha256": "132e73e5d89eef19c94e79e210b39dec6766f44d09f567cfb8e5bec14c905858",
+  "requested_limits": {
+    "max_turns": null,
+    "total_token_limit": null,
+    "wall_time_seconds": 240
+  },
+  "runner": {
+    "adapter": "codex",
+    "cli_version": "codex-cli 0.162.1",
+    "external_command_sha256": null,
+    "model": "gpt-6-luna",
+    "reasoning_effort": "max"
+  },
+  "runner_config_path": "/Users/piousvir/Developer/personal/playground/contextfish/bench/broad_eval/frozen-inputs/sympy__sympy-11400/3126c0ae18b049b5/runner.json",
+  "runner_config_sha256": "dd4131058d73e6dc3051b16a665808fc473b3f7961b98fb812e5dca6edfb941e",
+  "schema": "contextfish.bench.run.v1",
+  "status": "running",
+  "task_ids": [
+    "sympy__sympy-11400"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "contextfish.swebench.grader-metadata-index.v1",
+  "purpose": "official-grader-preparation-only",
+  "provenance": {
+    "name": "SWE-bench official JSONL export",
+    "hf_id": "princeton-nlp/SWE-bench_Lite",
+    "revision": "6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2",
+    "source_parquet_url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite/resolve/6ec7bb89b9342f664a54a6e0a6ea6501d3437cc2/data/test-00000-of-00001.parquet",
+    "source_parquet_sha256": "7a21f37b8bc179c7db5beeb14e88ac538ba283455c776e6b2535bbfb6e3551b4",
+    "source_export_sha256": "c7aa45ec66b36ad8a4a9dfafa782c3c8c04011906a4087bc370f97bc4614909f",
+    "roster_manifest": "bench/manifests/pilot.issue-only.json",
+    "roster_manifest_sha256": "5608994beb90e9b8a02b71cfed5828f49733976667a45f1a66b5f1209c6e11c0",
+    "extracted_at_utc": "2026-10-14T04:37:16.664552+00:00",
+    "columns_read": [
+      "instance_id",
+      "repo",
+      "base_commit",
+      "test_patch",
+      "FAIL_TO_PASS",
+      "PASS_TO_PASS",
+      "version",
+      "environment_setup_commit"
+    ],
+    "gold_patch_column_read": false
+  },
+  "files": {
+    "django": "heldout-django.json",
+    "sympy": "heldout-sympy.json",
+    "sphinx": "heldout-sphinx.json"
+  },
+  "task_ids": [
+    "django__django-10914",
+    "django__django-10924",
+    "django__django-11001",
+    "django__django-11019",
+    "django__django-11039",
+    "django__django-11049",
+    "django__django-11099",
+    "django__django-11133",
+    "django__django-11179",
+    "django__django-11283",
+    "sphinx-doc__sphinx-10325",
+    "sphinx-doc__sphinx-10451",
+    "sphinx-doc__sphinx-11445",
+    "sphinx-doc__sphinx-7686",
+    "sphinx-doc__sphinx-7738",
+    "sphinx-doc__sphinx-7975",
+    "sphinx-doc__sphinx-8273",
+    "sphinx-doc__sphinx-8282",
+    "sphinx-doc__sphinx-8435",
+    "sphinx-doc__sphinx-8474",
+    "sympy__sympy-11400",
+    "sympy__sympy-11870",
+    "sympy__sympy-11897",
+    "sympy__sympy-12171",
+    "sympy__sympy-12236",
+    "sympy__sympy-12419",
+    "sympy__sympy-12454",
+    "sympy__sympy-12481",
+    "sympy__sympy-13031",
+    "sympy__sympy-13043"
+  ],
+  "task_count": 30,
+  "gold_implementation_patch_exported": false,
+  "export_sha256": {
+    "django": "42a2b328e15aa96cdca3b767187aa90fc4ce837723e0f8a1e81d4d1c334f1594",
+    "sympy": "2d2fd5a8763dea34649057e4521475d3519f2e1cc25b71987a764498898cfd42",
+    "sphinx": "b7ac03fe294b7bc0f30542cfb5fb203d2c4333d392ddca3034a024cd8b5487b8"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "plan": "phase-a-plan-ready01.json",
+  "status": "rejected_before_launch",
+  "reason": "Sphinx preparation fragment diagnostics was an object, not a string. No coding agent was launched from this plan. Preserve original prepared files; validated revisions use content-addressed input directories."
+}

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "bench/broad_eval/dataset/heldout-django.json": "42a2b328e15aa96cdca3b767187aa90fc4ce837723e0f8a1e81d4d1c334f1594",
+    "bench/broad_eval/dataset/heldout-sympy.json": "2d2fd5a8763dea34649057e4521475d3519f2e1cc25b71987a764498898cfd42",
+    "bench/broad_eval/django/run_grader.py": "634118ceff35fe7412e3d5117e03c57865b247fa4667d59e860cd448e40412b5",
+    "bench/broad_eval/sympy/grade_task.py": "ea8df97d7b3a20e99b4585f34f6d67bb4eafd4e544a793299f8cb968ceb706e7",
+    "bench/broad_eval/sympy/run_sympy_tests.py": "fcccb679732e588a41a79fb1160fcbdbbf71e90f22374edbfed4108ee22f1ade"
+  },
+  "schema": "contextfish.broad-eval.grader-freeze.v1"
+}
