@@ -1,0 +1,3091 @@
+{
+  "schema": "contextfish.broad-native-terminal-primary-audit.v1",
+  "generated_at_note": "Terminal primary audit; run summaries/cross-phase regenerated after all A/B attempts completed.",
+  "scope": {
+    "primary_phase_a_attempts": 87,
+    "primary_phase_b_attempts": 58,
+    "primary_attempts_total": 145,
+    "eligible_tasks": 29,
+    "repo_task_counts": {
+      "django": 10,
+      "sphinx-doc": 9,
+      "sympy": 10
+    },
+    "phase_c_included": false,
+    "attempt_denominator_policy": "Every planned primary attempt is retained in solve and latency denominators; absent usage stays null and is not imputed."
+  },
+  "source_files": {
+    "phase-a": {
+      "path": "runs/broad-eval/phase-a/broad-eval-summary.json",
+      "sha256": "019f53c3e254702e648cb1b6fd840c23e91814b2690c78d4bf40111cb04c1a3f"
+    },
+    "phase-b": {
+      "path": "runs/broad-eval/phase-b/broad-eval-summary.json",
+      "sha256": "754f5334110fdfbe21cd98b2bccdb9d76a648c2179ca41f1a54dc08af0de69e9"
+    },
+    "phase-c": {
+      "path": "runs/broad-eval/phase-c-replication/broad-eval-summary.json",
+      "sha256": "6d948ca93bb1fe7dba20889bacd7196182b78f7558b5268059314fab5c1b99a6"
+    },
+    "cross_phase": {
+      "path": "runs/broad-eval/cross-phase/cross-phase-comparison.json",
+      "sha256": "d321ebeb2302fc781c44214cea54a2bb269ed6ceeadff7524138298671efc48a"
+    },
+    "pool_audit": {
+      "path": "bench/broad_eval/proposal-audit/pool-consistency.final-ab-20261014T0606Z.json",
+      "sha256": "857de92528482c2751744e14f847d91a0c6521d6a511f781b5898f22f56346d0"
+    },
+    "phase_a_plan": {
+      "path": "bench/broad_eval/phase-a-plan.json",
+      "sha256": "dd6418ee9f3be9458583dc6b0ce57d101c396b06633f5c326f8699033c3fe78a"
+    },
+    "phase_b_plan": {
+      "path": "bench/broad_eval/phase-b-plan.json",
+      "sha256": "b1b144b47cfdde0f969fd47b67bec4ec011778fcda76db39c57d7fe86035254d"
+    }
+  },
+  "reconciliation": {
+    "phase_summaries": {
+      "phase-a": {
+        "complete": true,
+        "planned_attempt_count": 87,
+        "recorded_expected_attempt_count": 87,
+        "missing_expected_attempt_count": 0,
+        "raw_token_projection_mismatch_count": 0,
+        "codex_log_parse_mismatch_count": 0,
+        "codex_log_audit_issue_count": 0,
+        "record_store_projection_mismatch_count": 0,
+        "record_store_projection_issue_count": 0
+      },
+      "phase-b": {
+        "complete": true,
+        "planned_attempt_count": 58,
+        "recorded_expected_attempt_count": 58,
+        "missing_expected_attempt_count": 0,
+        "raw_token_projection_mismatch_count": 0,
+        "codex_log_parse_mismatch_count": 0,
+        "codex_log_audit_issue_count": 0,
+        "record_store_projection_mismatch_count": 0,
+        "record_store_projection_issue_count": 0
+      }
+    },
+    "cross_phase_artifact_complete": true,
+    "unique_attempt_identity_errors": [],
+    "observed_usage_record_count": 143,
+    "missing_usage_record_count": 2,
+    "missing_usage_attempts": [
+      {
+        "phase": "phase-a",
+        "task_id": "sympy__sympy-13043",
+        "arm": "ordinary",
+        "agent_status": "timeout",
+        "agent_timed_out": true
+      },
+      {
+        "phase": "phase-b",
+        "task_id": "sympy__sympy-13043",
+        "arm": "greedy-spans_v3",
+        "agent_status": "timeout",
+        "agent_timed_out": true
+      }
+    ],
+    "raw_token_projection_status_counts": {
+      "match": 143
+    },
+    "codex_log_status_counts": {
+      "match": 143
+    },
+    "token_arithmetic_error_count": 0,
+    "raw_projection_error_count": 0,
+    "codex_log_error_count": 0,
+    "token_audit_errors": [],
+    "summary_total_token_aggregate_crosschecks": [
+      {
+        "phase": "phase-a",
+        "arm": "greedy-focus-global",
+        "total_token_reduction_matches": true,
+        "calculated_observed_count": 29,
+        "summary_observed_count": 29,
+        "calculated_sum_observed": 14148754,
+        "summary_sum_observed": 14148754
+      },
+      {
+        "phase": "phase-a",
+        "arm": "greedy-structure",
+        "total_token_reduction_matches": true,
+        "calculated_observed_count": 29,
+        "summary_observed_count": 29,
+        "calculated_sum_observed": 13353154,
+        "summary_sum_observed": 13353154
+      },
+      {
+        "phase": "phase-a",
+        "arm": "ordinary",
+        "total_token_reduction_matches": true,
+        "calculated_observed_count": 28,
+        "summary_observed_count": 28,
+        "calculated_sum_observed": 12359745,
+        "summary_sum_observed": 12359745
+      },
+      {
+        "phase": "phase-b",
+        "arm": "greedy-semantic_v3",
+        "total_token_reduction_matches": true,
+        "calculated_observed_count": 29,
+        "summary_observed_count": 29,
+        "calculated_sum_observed": 12430409,
+        "summary_sum_observed": 12430409
+      },
+      {
+        "phase": "phase-b",
+        "arm": "greedy-spans_v3",
+        "total_token_reduction_matches": true,
+        "calculated_observed_count": 28,
+        "summary_observed_count": 28,
+        "calculated_sum_observed": 14036404,
+        "summary_sum_observed": 14036404
+      }
+    ],
+    "cross_phase_pair_metric_crosschecks": [
+      {
+        "pair": "ordinary__vs__greedy-spans_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      },
+      {
+        "pair": "ordinary__vs__greedy-semantic_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      },
+      {
+        "pair": "greedy-structure__vs__greedy-spans_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      },
+      {
+        "pair": "greedy-structure__vs__greedy-semantic_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      },
+      {
+        "pair": "greedy-focus-global__vs__greedy-spans_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      },
+      {
+        "pair": "greedy-focus-global__vs__greedy-semantic_v3",
+        "planned_pair_count_matches": true,
+        "usage_pair_count_matches": true,
+        "ratio_matches": true,
+        "solve_discordance_matches": true
+      }
+    ],
+    "cross_phase_pair_metric_crosscheck_count": 6,
+    "cross_phase_pair_metric_crosscheck_pass_count": 6
+  },
+  "arms": [
+    {
+      "phase": "phase-a",
+      "arm": "greedy-focus-global",
+      "planned_attempt_count": 29,
+      "recorded_attempt_count": 29,
+      "solved_attempt_count": 18,
+      "solved_task_count": 18,
+      "solve_rate": 0.6206896551724138,
+      "timeout_count": 0,
+      "agent_failure_count": 0,
+      "agent_status_counts": {
+        "completed": 29
+      },
+      "test_status_counts": {
+        "failed": 11,
+        "passed": 18
+      },
+      "apply_status_counts": {
+        "applied": 29
+      },
+      "token_metrics": {
+        "input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 13916317,
+          "sum_if_complete": 13916317,
+          "median_observed": 414719,
+          "mean_per_planned_attempt_observed": 479873.0
+        },
+        "cached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 12558848,
+          "sum_if_complete": 12558848,
+          "median_observed": 367360,
+          "mean_per_planned_attempt_observed": 433063.724137931
+        },
+        "uncached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 1357469,
+          "sum_if_complete": 1357469,
+          "median_observed": 44691,
+          "mean_per_planned_attempt_observed": 46809.275862068964
+        },
+        "output_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 232437,
+          "sum_if_complete": 232437,
+          "median_observed": 7045,
+          "mean_per_planned_attempt_observed": 8015.068965517241
+        },
+        "total_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 14148754,
+          "sum_if_complete": 14148754,
+          "median_observed": 420231,
+          "mean_per_planned_attempt_observed": 487888.0689655172
+        }
+      },
+      "time_metrics": {
+        "agent_wall_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2349.722736,
+          "sum_if_complete": 2349.722736,
+          "median_observed": 76.168887,
+          "mean_per_planned_attempt_observed": 81.02492193103448
+        },
+        "attempt_elapsed_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 3988.328478,
+          "sum_if_complete": 3988.328478,
+          "median_observed": 129.865422,
+          "mean_per_planned_attempt_observed": 137.52856820689655
+        }
+      },
+      "pack_metrics": {
+        "pack_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 56746,
+          "sum_if_complete": 56746,
+          "median_observed": 1966,
+          "mean_per_planned_attempt_observed": 1956.7586206896551
+        },
+        "pack_total_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 1287.3373094598064,
+          "sum_if_complete": 1287.3373094598064,
+          "median_observed": 53.69699079194106,
+          "mean_per_planned_attempt_observed": 44.39094170551056
+        },
+        "retrieval_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 979.1187977476511,
+          "sum_if_complete": 979.1187977476511,
+          "median_observed": 38.84993400005624,
+          "mean_per_planned_attempt_observed": 33.76271716371211
+        },
+        "evaluation_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 20.964025707682595,
+          "sum_if_complete": 20.964025707682595,
+          "median_observed": 0.6684899169486016,
+          "mean_per_planned_attempt_observed": 0.7228974381959515
+        }
+      },
+      "tokens_per_solved_task_if_complete": 786041.8888888889
+    },
+    {
+      "phase": "phase-a",
+      "arm": "greedy-structure",
+      "planned_attempt_count": 29,
+      "recorded_attempt_count": 29,
+      "solved_attempt_count": 16,
+      "solved_task_count": 16,
+      "solve_rate": 0.5517241379310345,
+      "timeout_count": 0,
+      "agent_failure_count": 0,
+      "agent_status_counts": {
+        "completed": 29
+      },
+      "test_status_counts": {
+        "failed": 13,
+        "passed": 16
+      },
+      "apply_status_counts": {
+        "applied": 29
+      },
+      "token_metrics": {
+        "input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 13137879,
+          "sum_if_complete": 13137879,
+          "median_observed": 349958,
+          "mean_per_planned_attempt_observed": 453030.3103448276
+        },
+        "cached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 11928832,
+          "sum_if_complete": 11928832,
+          "median_observed": 312832,
+          "mean_per_planned_attempt_observed": 411339.0344827586
+        },
+        "uncached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 1209047,
+          "sum_if_complete": 1209047,
+          "median_observed": 41432,
+          "mean_per_planned_attempt_observed": 41691.275862068964
+        },
+        "output_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 215275,
+          "sum_if_complete": 215275,
+          "median_observed": 5909,
+          "mean_per_planned_attempt_observed": 7423.275862068966
+        },
+        "total_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 13353154,
+          "sum_if_complete": 13353154,
+          "median_observed": 356191,
+          "mean_per_planned_attempt_observed": 460453.5862068966
+        }
+      },
+      "time_metrics": {
+        "agent_wall_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2182.55528,
+          "sum_if_complete": 2182.55528,
+          "median_observed": 54.925192,
+          "mean_per_planned_attempt_observed": 75.26052689655172
+        },
+        "attempt_elapsed_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 3141.592766,
+          "sum_if_complete": 3141.592766,
+          "median_observed": 87.690171,
+          "mean_per_planned_attempt_observed": 108.33078503448277
+        }
+      },
+      "pack_metrics": {
+        "pack_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 55275,
+          "sum_if_complete": 55275,
+          "median_observed": 1912,
+          "mean_per_planned_attempt_observed": 1906.0344827586207
+        },
+        "pack_total_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 631.1477750390768,
+          "sum_if_complete": 631.1477750390768,
+          "median_observed": 26.11836341698654,
+          "mean_per_planned_attempt_observed": 21.763716380657822
+        },
+        "retrieval_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 320.0607412911486,
+          "sum_if_complete": 320.0607412911486,
+          "median_observed": 12.504278833977878,
+          "mean_per_planned_attempt_observed": 11.036577285901675
+        },
+        "evaluation_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 33.65353995782789,
+          "sum_if_complete": 33.65353995782789,
+          "median_observed": 1.147952124942094,
+          "mean_per_planned_attempt_observed": 1.1604668950975134
+        }
+      },
+      "tokens_per_solved_task_if_complete": 834572.125
+    },
+    {
+      "phase": "phase-a",
+      "arm": "ordinary",
+      "planned_attempt_count": 29,
+      "recorded_attempt_count": 29,
+      "solved_attempt_count": 18,
+      "solved_task_count": 18,
+      "solve_rate": 0.6206896551724138,
+      "timeout_count": 1,
+      "agent_failure_count": 0,
+      "agent_status_counts": {
+        "completed": 28,
+        "timeout": 1
+      },
+      "test_status_counts": {
+        "failed": 11,
+        "passed": 18
+      },
+      "apply_status_counts": {
+        "applied": 29
+      },
+      "token_metrics": {
+        "input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 12175898,
+          "sum_if_complete": null,
+          "median_observed": 315694.5,
+          "mean_per_planned_attempt_observed": 419858.5517241379
+        },
+        "cached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 11007488,
+          "sum_if_complete": null,
+          "median_observed": 270848.0,
+          "mean_per_planned_attempt_observed": 379568.5517241379
+        },
+        "uncached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 1168410,
+          "sum_if_complete": null,
+          "median_observed": 38812.5,
+          "mean_per_planned_attempt_observed": 40290.0
+        },
+        "output_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 183847,
+          "sum_if_complete": null,
+          "median_observed": 5167.5,
+          "mean_per_planned_attempt_observed": 6339.551724137931
+        },
+        "total_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 12359745,
+          "sum_if_complete": null,
+          "median_observed": 321974.0,
+          "mean_per_planned_attempt_observed": 426198.1034482759
+        }
+      },
+      "time_metrics": {
+        "agent_wall_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2131.525924,
+          "sum_if_complete": 2131.525924,
+          "median_observed": 56.510717,
+          "mean_per_planned_attempt_observed": 73.50089393103448
+        },
+        "attempt_elapsed_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2452.038838,
+          "sum_if_complete": 2452.038838,
+          "median_observed": 66.851926,
+          "mean_per_planned_attempt_observed": 84.55306337931034
+        }
+      },
+      "pack_metrics": {
+        "pack_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 0,
+          "missing_count": 0,
+          "not_applicable_count": 29,
+          "sum_observed": null,
+          "sum_if_complete": null,
+          "median_observed": null,
+          "mean_per_planned_attempt_observed": 0.0
+        },
+        "pack_total_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 0,
+          "missing_count": 0,
+          "not_applicable_count": 29,
+          "sum_observed": null,
+          "sum_if_complete": null,
+          "median_observed": null,
+          "mean_per_planned_attempt_observed": 0.0
+        },
+        "retrieval_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 0,
+          "missing_count": 0,
+          "not_applicable_count": 29,
+          "sum_observed": null,
+          "sum_if_complete": null,
+          "median_observed": null,
+          "mean_per_planned_attempt_observed": 0.0
+        },
+        "evaluation_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 0,
+          "missing_count": 0,
+          "not_applicable_count": 29,
+          "sum_observed": null,
+          "sum_if_complete": null,
+          "median_observed": null,
+          "mean_per_planned_attempt_observed": 0.0
+        }
+      },
+      "tokens_per_solved_task_if_complete": null
+    },
+    {
+      "phase": "phase-b",
+      "arm": "greedy-semantic_v3",
+      "planned_attempt_count": 29,
+      "recorded_attempt_count": 29,
+      "solved_attempt_count": 16,
+      "solved_task_count": 16,
+      "solve_rate": 0.5517241379310345,
+      "timeout_count": 0,
+      "agent_failure_count": 0,
+      "agent_status_counts": {
+        "completed": 29
+      },
+      "test_status_counts": {
+        "failed": 13,
+        "passed": 16
+      },
+      "apply_status_counts": {
+        "applied": 29
+      },
+      "token_metrics": {
+        "input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 12237909,
+          "sum_if_complete": 12237909,
+          "median_observed": 362339,
+          "mean_per_planned_attempt_observed": 421996.8620689655
+        },
+        "cached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 11089408,
+          "sum_if_complete": 11089408,
+          "median_observed": 294400,
+          "mean_per_planned_attempt_observed": 382393.3793103448
+        },
+        "uncached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 1148501,
+          "sum_if_complete": 1148501,
+          "median_observed": 37439,
+          "mean_per_planned_attempt_observed": 39603.48275862069
+        },
+        "output_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 192500,
+          "sum_if_complete": 192500,
+          "median_observed": 4231,
+          "mean_per_planned_attempt_observed": 6637.931034482759
+        },
+        "total_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 12430409,
+          "sum_if_complete": 12430409,
+          "median_observed": 371088,
+          "mean_per_planned_attempt_observed": 428634.7931034483
+        }
+      },
+      "time_metrics": {
+        "agent_wall_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2034.5468740000001,
+          "sum_if_complete": 2034.5468740000001,
+          "median_observed": 50.314548,
+          "mean_per_planned_attempt_observed": 70.15678875862069
+        },
+        "attempt_elapsed_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 3263.8848550000002,
+          "sum_if_complete": 3263.8848550000002,
+          "median_observed": 97.963913,
+          "mean_per_planned_attempt_observed": 112.54775362068966
+        }
+      },
+      "pack_metrics": {
+        "pack_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 55254,
+          "sum_if_complete": 55254,
+          "median_observed": 1912,
+          "mean_per_planned_attempt_observed": 1905.3103448275863
+        },
+        "pack_total_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 879.772025955026,
+          "sum_if_complete": 879.772025955026,
+          "median_observed": 34.860582625027746,
+          "mean_per_planned_attempt_observed": 30.336966412242276
+        },
+        "retrieval_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 316.0128627489321,
+          "sum_if_complete": 316.0128627489321,
+          "median_observed": 12.06073720799759,
+          "mean_per_planned_attempt_observed": 10.896995267204556
+        },
+        "evaluation_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 275.33999366522767,
+          "sum_if_complete": 275.33999366522767,
+          "median_observed": 9.158658166066743,
+          "mean_per_planned_attempt_observed": 9.494482540180265
+        }
+      },
+      "tokens_per_solved_task_if_complete": 776900.5625
+    },
+    {
+      "phase": "phase-b",
+      "arm": "greedy-spans_v3",
+      "planned_attempt_count": 29,
+      "recorded_attempt_count": 29,
+      "solved_attempt_count": 16,
+      "solved_task_count": 16,
+      "solve_rate": 0.5517241379310345,
+      "timeout_count": 1,
+      "agent_failure_count": 0,
+      "agent_status_counts": {
+        "completed": 28,
+        "timeout": 1
+      },
+      "test_status_counts": {
+        "failed": 13,
+        "passed": 16
+      },
+      "apply_status_counts": {
+        "applied": 29
+      },
+      "token_metrics": {
+        "input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 13838352,
+          "sum_if_complete": null,
+          "median_observed": 347325.0,
+          "mean_per_planned_attempt_observed": 477184.5517241379
+        },
+        "cached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 12628736,
+          "sum_if_complete": null,
+          "median_observed": 296448.0,
+          "mean_per_planned_attempt_observed": 435473.6551724138
+        },
+        "uncached_input_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 1209616,
+          "sum_if_complete": null,
+          "median_observed": 37093.0,
+          "mean_per_planned_attempt_observed": 41710.89655172414
+        },
+        "output_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 198052,
+          "sum_if_complete": null,
+          "median_observed": 4853.0,
+          "mean_per_planned_attempt_observed": 6829.379310344828
+        },
+        "total_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 28,
+          "missing_count": 1,
+          "not_applicable_count": 0,
+          "sum_observed": 14036404,
+          "sum_if_complete": null,
+          "median_observed": 351021.0,
+          "mean_per_planned_attempt_observed": 484013.9310344828
+        }
+      },
+      "time_metrics": {
+        "agent_wall_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 2353.758533,
+          "sum_if_complete": 2353.758533,
+          "median_observed": 59.399427,
+          "mean_per_planned_attempt_observed": 81.16408734482759
+        },
+        "attempt_elapsed_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 3362.887955,
+          "sum_if_complete": 3362.887955,
+          "median_observed": 91.680469,
+          "mean_per_planned_attempt_observed": 115.96165362068966
+        }
+      },
+      "pack_metrics": {
+        "pack_tokens": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 55210,
+          "sum_if_complete": 55210,
+          "median_observed": 1907,
+          "mean_per_planned_attempt_observed": 1903.7931034482758
+        },
+        "pack_total_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 653.8148550819606,
+          "sum_if_complete": 653.8148550819606,
+          "median_observed": 26.60956279200036,
+          "mean_per_planned_attempt_observed": 22.545339830412434
+        },
+        "retrieval_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 317.6897192506585,
+          "sum_if_complete": 317.6897192506585,
+          "median_observed": 12.416270875022747,
+          "mean_per_planned_attempt_observed": 10.95481790519512
+        },
+        "evaluation_seconds": {
+          "planned_attempt_count": 29,
+          "observed_count": 29,
+          "missing_count": 0,
+          "not_applicable_count": 0,
+          "sum_observed": 48.04551124922,
+          "sum_if_complete": 48.04551124922,
+          "median_observed": 1.501422292087227,
+          "mean_per_planned_attempt_observed": 1.6567417672144826
+        }
+      },
+      "tokens_per_solved_task_if_complete": null
+    }
+  ],
+  "per_repository_and_arm": [
+    {
+      "phase": "phase-a",
+      "repository": "django",
+      "arm": "greedy-focus-global",
+      "planned_attempt_count": 10,
+      "solved_task_count": 9,
+      "total_tokens_observed_sum": 2825216,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 2770058,
+      "cached_input_tokens_observed_sum": 2471168,
+      "agent_wall_seconds_sum": 572.057757,
+      "agent_wall_seconds_median": 31.5362045,
+      "attempt_elapsed_seconds_sum": 1400.407161,
+      "pack_tokens_sum": 19656,
+      "pack_total_seconds_sum": 605.9421600018395,
+      "pack_total_seconds_median": 59.6856036875397
+    },
+    {
+      "phase": "phase-a",
+      "repository": "django",
+      "arm": "greedy-structure",
+      "planned_attempt_count": 10,
+      "solved_task_count": 9,
+      "total_tokens_observed_sum": 2856463,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 2808879,
+      "cached_input_tokens_observed_sum": 2512640,
+      "agent_wall_seconds_sum": 498.682877,
+      "agent_wall_seconds_median": 40.8178585,
+      "attempt_elapsed_seconds_sum": 985.9922280000001,
+      "pack_tokens_sum": 18829,
+      "pack_total_seconds_sum": 286.4265777488472,
+      "pack_total_seconds_median": 28.986185375018977
+    },
+    {
+      "phase": "phase-a",
+      "repository": "django",
+      "arm": "ordinary",
+      "planned_attempt_count": 10,
+      "solved_task_count": 9,
+      "total_tokens_observed_sum": 2392934,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 2345505,
+      "cached_input_tokens_observed_sum": 2068736,
+      "agent_wall_seconds_sum": 467.692293,
+      "agent_wall_seconds_median": 38.228384500000004,
+      "attempt_elapsed_seconds_sum": 663.559039,
+      "pack_tokens_sum": null,
+      "pack_total_seconds_sum": null,
+      "pack_total_seconds_median": null
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sphinx-doc",
+      "arm": "greedy-focus-global",
+      "planned_attempt_count": 9,
+      "solved_task_count": 4,
+      "total_tokens_observed_sum": 5661114,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 5585531,
+      "cached_input_tokens_observed_sum": 5074176,
+      "agent_wall_seconds_sum": 777.042925,
+      "agent_wall_seconds_median": 76.168887,
+      "attempt_elapsed_seconds_sum": 977.608455,
+      "pack_tokens_sum": 17379,
+      "pack_total_seconds_sum": 136.71147308300715,
+      "pack_total_seconds_median": 15.313108875066973
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sphinx-doc",
+      "arm": "greedy-structure",
+      "planned_attempt_count": 9,
+      "solved_task_count": 4,
+      "total_tokens_observed_sum": 5408346,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 5333380,
+      "cached_input_tokens_observed_sum": 4851968,
+      "agent_wall_seconds_sum": 760.619314,
+      "agent_wall_seconds_median": 73.842104,
+      "attempt_elapsed_seconds_sum": 891.910201,
+      "pack_tokens_sum": 17136,
+      "pack_total_seconds_sum": 68.94815866497811,
+      "pack_total_seconds_median": 7.822048332891427
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sphinx-doc",
+      "arm": "ordinary",
+      "planned_attempt_count": 9,
+      "solved_task_count": 5,
+      "total_tokens_observed_sum": 5792983,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 5728646,
+      "cached_input_tokens_observed_sum": 5200128,
+      "agent_wall_seconds_sum": 689.80714,
+      "agent_wall_seconds_median": 71.544667,
+      "attempt_elapsed_seconds_sum": 750.932116,
+      "pack_tokens_sum": null,
+      "pack_total_seconds_sum": null,
+      "pack_total_seconds_median": null
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sympy",
+      "arm": "greedy-focus-global",
+      "planned_attempt_count": 10,
+      "solved_task_count": 5,
+      "total_tokens_observed_sum": 5662424,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 5560728,
+      "cached_input_tokens_observed_sum": 5013504,
+      "agent_wall_seconds_sum": 1000.622054,
+      "agent_wall_seconds_median": 107.62382099999999,
+      "attempt_elapsed_seconds_sum": 1610.312862,
+      "pack_tokens_sum": 19711,
+      "pack_total_seconds_sum": 544.6836763749598,
+      "pack_total_seconds_median": 53.657002083491534
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sympy",
+      "arm": "greedy-structure",
+      "planned_attempt_count": 10,
+      "solved_task_count": 3,
+      "total_tokens_observed_sum": 5088345,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 4995620,
+      "cached_input_tokens_observed_sum": 4564224,
+      "agent_wall_seconds_sum": 923.253089,
+      "agent_wall_seconds_median": 58.028092,
+      "attempt_elapsed_seconds_sum": 1263.690337,
+      "pack_tokens_sum": 19310,
+      "pack_total_seconds_sum": 275.7730386252515,
+      "pack_total_seconds_median": 26.65125039598206
+    },
+    {
+      "phase": "phase-a",
+      "repository": "sympy",
+      "arm": "ordinary",
+      "planned_attempt_count": 10,
+      "solved_task_count": 4,
+      "total_tokens_observed_sum": 4173828,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 1,
+      "input_tokens_observed_sum": 4101747,
+      "cached_input_tokens_observed_sum": 3738624,
+      "agent_wall_seconds_sum": 974.026491,
+      "agent_wall_seconds_median": 81.853804,
+      "attempt_elapsed_seconds_sum": 1037.547683,
+      "pack_tokens_sum": null,
+      "pack_total_seconds_sum": null,
+      "pack_total_seconds_median": null
+    },
+    {
+      "phase": "phase-b",
+      "repository": "django",
+      "arm": "greedy-semantic_v3",
+      "planned_attempt_count": 10,
+      "solved_task_count": 9,
+      "total_tokens_observed_sum": 2040581,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 2000975,
+      "cached_input_tokens_observed_sum": 1747200,
+      "agent_wall_seconds_sum": 401.63390100000004,
+      "agent_wall_seconds_median": 31.485329999999998,
+      "attempt_elapsed_seconds_sum": 988.230915,
+      "pack_tokens_sum": 19073,
+      "pack_total_seconds_sum": 379.9308242070256,
+      "pack_total_seconds_median": 36.65635843697237
+    },
+    {
+      "phase": "phase-b",
+      "repository": "django",
+      "arm": "greedy-spans_v3",
+      "planned_attempt_count": 10,
+      "solved_task_count": 9,
+      "total_tokens_observed_sum": 2911837,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 2860822,
+      "cached_input_tokens_observed_sum": 2522624,
+      "agent_wall_seconds_sum": 556.38347,
+      "agent_wall_seconds_median": 34.713917,
+      "attempt_elapsed_seconds_sum": 1061.597859,
+      "pack_tokens_sum": 19071,
+      "pack_total_seconds_sum": 288.81009687506594,
+      "pack_total_seconds_median": 28.308569749991875
+    },
+    {
+      "phase": "phase-b",
+      "repository": "sphinx-doc",
+      "arm": "greedy-semantic_v3",
+      "planned_attempt_count": 9,
+      "solved_task_count": 4,
+      "total_tokens_observed_sum": 6107873,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 6040906,
+      "cached_input_tokens_observed_sum": 5533696,
+      "agent_wall_seconds_sum": 762.392196,
+      "agent_wall_seconds_median": 74.919756,
+      "attempt_elapsed_seconds_sum": 969.629557,
+      "pack_tokens_sum": 17326,
+      "pack_total_seconds_sum": 137.0966400001198,
+      "pack_total_seconds_median": 14.96898362506181
+    },
+    {
+      "phase": "phase-b",
+      "repository": "sphinx-doc",
+      "arm": "greedy-spans_v3",
+      "planned_attempt_count": 9,
+      "solved_task_count": 4,
+      "total_tokens_observed_sum": 6292861,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 6223617,
+      "cached_input_tokens_observed_sum": 5774592,
+      "agent_wall_seconds_sum": 746.206492,
+      "agent_wall_seconds_median": 59.399427,
+      "attempt_elapsed_seconds_sum": 896.783293,
+      "pack_tokens_sum": 17246,
+      "pack_total_seconds_sum": 77.39072820695583,
+      "pack_total_seconds_median": 8.42781137500424
+    },
+    {
+      "phase": "phase-b",
+      "repository": "sympy",
+      "arm": "greedy-semantic_v3",
+      "planned_attempt_count": 10,
+      "solved_task_count": 3,
+      "total_tokens_observed_sum": 4281955,
+      "total_tokens_observed_count": 10,
+      "total_tokens_missing_count": 0,
+      "input_tokens_observed_sum": 4196028,
+      "cached_input_tokens_observed_sum": 3808512,
+      "agent_wall_seconds_sum": 870.520777,
+      "agent_wall_seconds_median": 83.1993145,
+      "attempt_elapsed_seconds_sum": 1306.024383,
+      "pack_tokens_sum": 18855,
+      "pack_total_seconds_sum": 362.74456174788065,
+      "pack_total_seconds_median": 34.943337041011546
+    },
+    {
+      "phase": "phase-b",
+      "repository": "sympy",
+      "arm": "greedy-spans_v3",
+      "planned_attempt_count": 10,
+      "solved_task_count": 3,
+      "total_tokens_observed_sum": 4831706,
+      "total_tokens_observed_count": 9,
+      "total_tokens_missing_count": 1,
+      "input_tokens_observed_sum": 4753913,
+      "cached_input_tokens_observed_sum": 4331520,
+      "agent_wall_seconds_sum": 1051.168571,
+      "agent_wall_seconds_median": 97.063491,
+      "attempt_elapsed_seconds_sum": 1404.506803,
+      "pack_tokens_sum": 18893,
+      "pack_total_seconds_sum": 287.6140299999388,
+      "pack_total_seconds_median": 28.04614029143704
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "left_arm": "ordinary",
+      "right_arm": "greedy-structure",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 2,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 18,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 12359745.0,
+          "right_sum_on_complete_pairs": 12996963.0,
+          "aggregate_ratio_right_over_left": 1.0515559180225806,
+          "aggregate_percent_change_right_vs_left": 5.155591802258064,
+          "median_task_percent_change_right_vs_left": 7.002330374637211,
+          "median_task_ratio_right_over_left": 1.070023303746372
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2131.525924,
+          "right_sum_on_complete_pairs": 2182.55528,
+          "aggregate_ratio_right_over_left": 1.0239402933951838,
+          "aggregate_percent_change_right_vs_left": 2.3940293395183776,
+          "median_task_percent_change_right_vs_left": 8.175927054685928,
+          "median_task_ratio_right_over_left": 1.0817592705468593
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2452.038838,
+          "right_sum_on_complete_pairs": 3141.592766,
+          "aggregate_ratio_right_over_left": 1.2812165604042525,
+          "aggregate_percent_change_right_vs_left": 28.121656040425247,
+          "median_task_percent_change_right_vs_left": 49.483175166883456,
+          "median_task_ratio_right_over_left": 1.4948317516688345
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-a",
+      "task_pair_count": 29
+    },
+    {
+      "left_arm": "ordinary",
+      "right_arm": "greedy-focus-global",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 1,
+        "right_only_solved_count": 1,
+        "both_solved_count": 17,
+        "neither_solved_count": 10,
+        "solved_left_count": 18,
+        "solved_right_count": 18
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 12359745.0,
+          "right_sum_on_complete_pairs": 13155091.0,
+          "aggregate_ratio_right_over_left": 1.0643497094802523,
+          "aggregate_percent_change_right_vs_left": 6.4349709480252315,
+          "median_task_percent_change_right_vs_left": 5.143987321786114,
+          "median_task_ratio_right_over_left": 1.0514398732178611
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2131.525924,
+          "right_sum_on_complete_pairs": 2349.722736,
+          "aggregate_ratio_right_over_left": 1.102366482876518,
+          "aggregate_percent_change_right_vs_left": 10.236648287651807,
+          "median_task_percent_change_right_vs_left": 11.849447848491156,
+          "median_task_ratio_right_over_left": 1.1184944784849116
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2452.038838,
+          "right_sum_on_complete_pairs": 3988.328478,
+          "aggregate_ratio_right_over_left": 1.6265356062847158,
+          "aggregate_percent_change_right_vs_left": 62.65356062847158,
+          "median_task_percent_change_right_vs_left": 103.36316939074646,
+          "median_task_ratio_right_over_left": 2.0336316939074646
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-a",
+      "task_pair_count": 29
+    },
+    {
+      "left_arm": "greedy-structure",
+      "right_arm": "greedy-focus-global",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 0,
+        "right_only_solved_count": 2,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 16,
+        "solved_right_count": 18
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 13353154.0,
+          "right_sum_on_complete_pairs": 14148754.0,
+          "aggregate_ratio_right_over_left": 1.0595814292263834,
+          "aggregate_percent_change_right_vs_left": 5.958142922638343,
+          "median_task_percent_change_right_vs_left": -1.2739872791136087,
+          "median_task_ratio_right_over_left": 0.9872601272088639
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2182.55528,
+          "right_sum_on_complete_pairs": 2349.722736,
+          "aggregate_ratio_right_over_left": 1.0765925415643998,
+          "aggregate_percent_change_right_vs_left": 7.659254156439976,
+          "median_task_percent_change_right_vs_left": 11.452773088347046,
+          "median_task_ratio_right_over_left": 1.1145277308834705
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3141.592766,
+          "right_sum_on_complete_pairs": 3988.328478,
+          "aggregate_ratio_right_over_left": 1.269524338470545,
+          "aggregate_percent_change_right_vs_left": 26.9524338470545,
+          "median_task_percent_change_right_vs_left": 37.678149847546074,
+          "median_task_ratio_right_over_left": 1.3767814984754607
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 631.1477750390768,
+          "right_sum_on_complete_pairs": 1287.3373094598064,
+          "aggregate_ratio_right_over_left": 2.0396765391117833,
+          "aggregate_percent_change_right_vs_left": 103.96765391117833,
+          "median_task_percent_change_right_vs_left": 100.27137246119855,
+          "median_task_ratio_right_over_left": 2.0027137246119855
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 55275.0,
+          "right_sum_on_complete_pairs": 56746.0,
+          "aggregate_ratio_right_over_left": 1.0266123925825419,
+          "aggregate_percent_change_right_vs_left": 2.661239258254189,
+          "median_task_percent_change_right_vs_left": 2.2130725681935193,
+          "median_task_ratio_right_over_left": 1.0221307256819352
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-a",
+      "task_pair_count": 29
+    },
+    {
+      "left_arm": "greedy-spans_v3",
+      "right_arm": "greedy-semantic_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 1,
+        "right_only_solved_count": 1,
+        "both_solved_count": 15,
+        "neither_solved_count": 12,
+        "solved_left_count": 16,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 14036404.0,
+          "right_sum_on_complete_pairs": 12012103.0,
+          "aggregate_ratio_right_over_left": 0.8557820792276997,
+          "aggregate_percent_change_right_vs_left": -14.421792077230034,
+          "median_task_percent_change_right_vs_left": -11.30478197862168,
+          "median_task_ratio_right_over_left": 0.8869521802137832
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2353.758533,
+          "right_sum_on_complete_pairs": 2034.5468740000001,
+          "aggregate_ratio_right_over_left": 0.8643821553805918,
+          "aggregate_percent_change_right_vs_left": -13.561784461940817,
+          "median_task_percent_change_right_vs_left": -6.577344671286989,
+          "median_task_ratio_right_over_left": 0.9342265532871301
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3362.887955,
+          "right_sum_on_complete_pairs": 3263.8848550000002,
+          "aggregate_ratio_right_over_left": 0.9705600955711889,
+          "aggregate_percent_change_right_vs_left": -2.943990442881106,
+          "median_task_percent_change_right_vs_left": 7.693887818252598,
+          "median_task_ratio_right_over_left": 1.076938878182526
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 653.8148550819606,
+          "right_sum_on_complete_pairs": 879.772025955026,
+          "aggregate_ratio_right_over_left": 1.3455980987840053,
+          "aggregate_percent_change_right_vs_left": 34.55980987840053,
+          "median_task_percent_change_right_vs_left": 31.253444725265478,
+          "median_task_ratio_right_over_left": 1.3125344472526548
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 55210.0,
+          "right_sum_on_complete_pairs": 55254.0,
+          "aggregate_ratio_right_over_left": 1.000796957072994,
+          "aggregate_percent_change_right_vs_left": 0.07969570729939868,
+          "median_task_percent_change_right_vs_left": 0.0,
+          "median_task_ratio_right_over_left": 1.0
+        }
+      },
+      "left_phase": "phase-b",
+      "right_phase": "phase-b",
+      "task_pair_count": 29
+    },
+    {
+      "left_arm": "ordinary",
+      "right_arm": "greedy-spans_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 2,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 18,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 12359745.0,
+          "right_sum_on_complete_pairs": 14036404.0,
+          "aggregate_ratio_right_over_left": 1.1356548213575604,
+          "aggregate_percent_change_right_vs_left": 13.565482135756035,
+          "median_task_percent_change_right_vs_left": 11.88551734311245,
+          "median_task_ratio_right_over_left": 1.1188551734311245
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2131.525924,
+          "right_sum_on_complete_pairs": 2353.758533,
+          "aggregate_ratio_right_over_left": 1.1042598668389454,
+          "aggregate_percent_change_right_vs_left": 10.42598668389454,
+          "median_task_percent_change_right_vs_left": 6.715005934184126,
+          "median_task_ratio_right_over_left": 1.0671500593418413
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2452.038838,
+          "right_sum_on_complete_pairs": 3362.887955,
+          "aggregate_ratio_right_over_left": 1.3714660236552094,
+          "aggregate_percent_change_right_vs_left": 37.14660236552094,
+          "median_task_percent_change_right_vs_left": 46.53113916221889,
+          "median_task_ratio_right_over_left": 1.465311391622189
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "ordinary",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 11948786.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 1.028102269134287,
+            "aggregate_percent_change_right_vs_left": 2.810226913428693,
+            "median_task_percent_change_right_vs_left": 8.72106408069875,
+            "median_task_ratio_right_over_left": 1.0872106408069875
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2039.993357,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 1.058124228980026,
+            "aggregate_percent_change_right_vs_left": 5.812422898002589,
+            "median_task_percent_change_right_vs_left": 4.199412978740713,
+            "median_task_ratio_right_over_left": 1.0419941297874071
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2355.324529,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 1.3388314073809742,
+            "aggregate_percent_change_right_vs_left": 33.88314073809742,
+            "median_task_percent_change_right_vs_left": 46.427336190486145,
+            "median_task_ratio_right_over_left": 1.4642733619048616
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          }
+        }
+      }
+    },
+    {
+      "left_arm": "ordinary",
+      "right_arm": "greedy-semantic_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 2,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 18,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 12359745.0,
+          "right_sum_on_complete_pairs": 12012103.0,
+          "aggregate_ratio_right_over_left": 0.9718730443063348,
+          "aggregate_percent_change_right_vs_left": -2.812695569366519,
+          "median_task_percent_change_right_vs_left": -5.1079406599897075,
+          "median_task_ratio_right_over_left": 0.9489205934001029
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2131.525924,
+          "right_sum_on_complete_pairs": 2034.5468740000001,
+          "aggregate_ratio_right_over_left": 0.9545025237985331,
+          "aggregate_percent_change_right_vs_left": -4.549747620146693,
+          "median_task_percent_change_right_vs_left": 6.382151001540826,
+          "median_task_ratio_right_over_left": 1.0638215100154083
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2452.038838,
+          "right_sum_on_complete_pairs": 3263.8848550000002,
+          "aggregate_ratio_right_over_left": 1.3310901949914384,
+          "aggregate_percent_change_right_vs_left": 33.10901949914384,
+          "median_task_percent_change_right_vs_left": 56.53675317082194,
+          "median_task_ratio_right_over_left": 1.5653675317082194
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 0,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 29,
+          "left_sum_on_complete_pairs": null,
+          "right_sum_on_complete_pairs": null,
+          "aggregate_ratio_right_over_left": null,
+          "aggregate_percent_change_right_vs_left": null,
+          "median_task_percent_change_right_vs_left": null,
+          "median_task_ratio_right_over_left": null
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "ordinary",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 11948786.0,
+            "right_sum_on_complete_pairs": 10770870.0,
+            "aggregate_ratio_right_over_left": 0.9014196086531301,
+            "aggregate_percent_change_right_vs_left": -9.85803913468699,
+            "median_task_percent_change_right_vs_left": -9.618862826352037,
+            "median_task_ratio_right_over_left": 0.9038113717364796
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2039.993357,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.9107974394251912,
+            "aggregate_percent_change_right_vs_left": -8.92025605748088,
+            "median_task_percent_change_right_vs_left": 5.827377701075953,
+            "median_task_ratio_right_over_left": 1.0582737770107595
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2355.324529,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 1.3019749882628595,
+            "aggregate_percent_change_right_vs_left": 30.19749882628595,
+            "median_task_percent_change_right_vs_left": 54.26416514501976,
+            "median_task_ratio_right_over_left": 1.5426416514501975
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          }
+        }
+      }
+    },
+    {
+      "left_arm": "greedy-structure",
+      "right_arm": "greedy-spans_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 0,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 13,
+        "solved_left_count": 16,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 12996963.0,
+          "right_sum_on_complete_pairs": 14036404.0,
+          "aggregate_ratio_right_over_left": 1.0799756835500725,
+          "aggregate_percent_change_right_vs_left": 7.997568355007245,
+          "median_task_percent_change_right_vs_left": 6.832395917889456,
+          "median_task_ratio_right_over_left": 1.0683239591788944
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2182.55528,
+          "right_sum_on_complete_pairs": 2353.758533,
+          "aggregate_ratio_right_over_left": 1.0784416571570183,
+          "aggregate_percent_change_right_vs_left": 7.844165715701834,
+          "median_task_percent_change_right_vs_left": 10.736639723908903,
+          "median_task_ratio_right_over_left": 1.107366397239089
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3141.592766,
+          "right_sum_on_complete_pairs": 3362.887955,
+          "aggregate_ratio_right_over_left": 1.0704404439031612,
+          "aggregate_percent_change_right_vs_left": 7.044044390316118,
+          "median_task_percent_change_right_vs_left": 5.727120404249497,
+          "median_task_ratio_right_over_left": 1.057271204042495
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 631.1477750390768,
+          "right_sum_on_complete_pairs": 653.8148550819606,
+          "aggregate_ratio_right_over_left": 1.035914061554729,
+          "aggregate_percent_change_right_vs_left": 3.5914061554729093,
+          "median_task_percent_change_right_vs_left": 5.104999658384379,
+          "median_task_ratio_right_over_left": 1.0510499965838438
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 55275.0,
+          "right_sum_on_complete_pairs": 55210.0,
+          "aggregate_ratio_right_over_left": 0.9988240615106286,
+          "aggregate_percent_change_right_vs_left": -0.11759384893713642,
+          "median_task_percent_change_right_vs_left": 0.0,
+          "median_task_ratio_right_over_left": 1.0
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "greedy-structure",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 0,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 13,
+          "solved_left_count": 15,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12453739.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 0.9864165292046028,
+            "aggregate_percent_change_right_vs_left": -1.3583470795397234,
+            "median_task_percent_change_right_vs_left": 5.10242028876946,
+            "median_task_ratio_right_over_left": 1.0510242028876946
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2092.609609,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 1.0315189172009578,
+            "aggregate_percent_change_right_vs_left": 3.1518917200957786,
+            "median_task_percent_change_right_vs_left": 5.957163899355066,
+            "median_task_ratio_right_over_left": 1.0595716389935506
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3038.582833,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 1.0377806455539862,
+            "aggregate_percent_change_right_vs_left": 3.778064555398619,
+            "median_task_percent_change_right_vs_left": 5.376219928841297,
+            "median_task_ratio_right_over_left": 1.053762199288413
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 623.315071413992,
+            "right_sum_on_complete_pairs": 645.3870437069563,
+            "aggregate_ratio_right_over_left": 1.035410618650523,
+            "aggregate_percent_change_right_vs_left": 3.5410618650522974,
+            "median_task_percent_change_right_vs_left": 4.891377993710522,
+            "median_task_ratio_right_over_left": 1.0489137799371053
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 53387.0,
+            "right_sum_on_complete_pairs": 53282.0,
+            "aggregate_ratio_right_over_left": 0.9980332290632551,
+            "aggregate_percent_change_right_vs_left": -0.19667709367449104,
+            "median_task_percent_change_right_vs_left": 0.0,
+            "median_task_ratio_right_over_left": 1.0
+          }
+        }
+      }
+    },
+    {
+      "left_arm": "greedy-structure",
+      "right_arm": "greedy-semantic_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 1,
+        "right_only_solved_count": 1,
+        "both_solved_count": 15,
+        "neither_solved_count": 12,
+        "solved_left_count": 16,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 13353154.0,
+          "right_sum_on_complete_pairs": 12430409.0,
+          "aggregate_ratio_right_over_left": 0.9308968502872056,
+          "aggregate_percent_change_right_vs_left": -6.9103149712794405,
+          "median_task_percent_change_right_vs_left": 3.3968378866787052,
+          "median_task_ratio_right_over_left": 1.033968378866787
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2182.55528,
+          "right_sum_on_complete_pairs": 2034.5468740000001,
+          "aggregate_ratio_right_over_left": 0.9321857240656007,
+          "aggregate_percent_change_right_vs_left": -6.7814275934399255,
+          "median_task_percent_change_right_vs_left": -4.791616687803247,
+          "median_task_ratio_right_over_left": 0.9520838331219675
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3141.592766,
+          "right_sum_on_complete_pairs": 3263.8848550000002,
+          "aggregate_ratio_right_over_left": 1.038926779537918,
+          "aggregate_percent_change_right_vs_left": 3.892677953791801,
+          "median_task_percent_change_right_vs_left": 6.483031371489467,
+          "median_task_ratio_right_over_left": 1.0648303137148947
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 631.1477750390768,
+          "right_sum_on_complete_pairs": 879.772025955026,
+          "aggregate_ratio_right_over_left": 1.3939239917316606,
+          "aggregate_percent_change_right_vs_left": 39.39239917316606,
+          "median_task_percent_change_right_vs_left": 39.88229399686944,
+          "median_task_ratio_right_over_left": 1.3988229399686944
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 55275.0,
+          "right_sum_on_complete_pairs": 55254.0,
+          "aggregate_ratio_right_over_left": 0.9996200814111262,
+          "aggregate_percent_change_right_vs_left": -0.03799185888737622,
+          "median_task_percent_change_right_vs_left": 0.0,
+          "median_task_ratio_right_over_left": 1.0
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "greedy-structure",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 1,
+          "right_only_solved_count": 1,
+          "both_solved_count": 14,
+          "neither_solved_count": 12,
+          "solved_left_count": 15,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12809930.0,
+            "right_sum_on_complete_pairs": 11189176.0,
+            "aggregate_ratio_right_over_left": 0.8734767481165002,
+            "aggregate_percent_change_right_vs_left": -12.652325188349977,
+            "median_task_percent_change_right_vs_left": 2.155374957712386,
+            "median_task_ratio_right_over_left": 1.0215537495771239
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2092.609609,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.8878964896313825,
+            "aggregate_percent_change_right_vs_left": -11.210351036861754,
+            "median_task_percent_change_right_vs_left": -6.31531941612502,
+            "median_task_ratio_right_over_left": 0.9368468058387498
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3038.582833,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 1.009211791989348,
+            "aggregate_percent_change_right_vs_left": 0.9211791989347962,
+            "median_task_percent_change_right_vs_left": 6.124731354101975,
+            "median_task_ratio_right_over_left": 1.0612473135410196
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 623.315071413992,
+            "right_sum_on_complete_pairs": 864.8990761640016,
+            "aggregate_ratio_right_over_left": 1.3875792770451958,
+            "aggregate_percent_change_right_vs_left": 38.75792770451958,
+            "median_task_percent_change_right_vs_left": 39.74281193305961,
+            "median_task_ratio_right_over_left": 1.3974281193305962
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 53387.0,
+            "right_sum_on_complete_pairs": 53308.0,
+            "aggregate_ratio_right_over_left": 0.9985202390094967,
+            "aggregate_percent_change_right_vs_left": -0.1479760990503287,
+            "median_task_percent_change_right_vs_left": 0.0,
+            "median_task_ratio_right_over_left": 1.0
+          }
+        }
+      }
+    },
+    {
+      "left_arm": "greedy-focus-global",
+      "right_arm": "greedy-spans_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 2,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 18,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 28,
+          "missing_pair_count": 1,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 13155091.0,
+          "right_sum_on_complete_pairs": 14036404.0,
+          "aggregate_ratio_right_over_left": 1.0669940633629977,
+          "aggregate_percent_change_right_vs_left": 6.699406336299774,
+          "median_task_percent_change_right_vs_left": 1.2838230103583204,
+          "median_task_ratio_right_over_left": 1.0128382301035832
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2349.722736,
+          "right_sum_on_complete_pairs": 2353.758533,
+          "aggregate_ratio_right_over_left": 1.0017175630716628,
+          "aggregate_percent_change_right_vs_left": 0.17175630716628199,
+          "median_task_percent_change_right_vs_left": 0.3274235112139312,
+          "median_task_ratio_right_over_left": 1.0032742351121393
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3988.328478,
+          "right_sum_on_complete_pairs": 3362.887955,
+          "aggregate_ratio_right_over_left": 0.8431822939233844,
+          "aggregate_percent_change_right_vs_left": -15.68177060766156,
+          "median_task_percent_change_right_vs_left": -25.22354943169369,
+          "median_task_ratio_right_over_left": 0.7477645056830631
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 1287.3373094598064,
+          "right_sum_on_complete_pairs": 653.8148550819606,
+          "aggregate_ratio_right_over_left": 0.5078815398866323,
+          "aggregate_percent_change_right_vs_left": -49.21184601133677,
+          "median_task_percent_change_right_vs_left": -47.03969907835756,
+          "median_task_ratio_right_over_left": 0.5296030092164244
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 56746.0,
+          "right_sum_on_complete_pairs": 55210.0,
+          "aggregate_ratio_right_over_left": 0.9729320128290981,
+          "aggregate_percent_change_right_vs_left": -2.7067987170901864,
+          "median_task_percent_change_right_vs_left": -2.835443037974683,
+          "median_task_ratio_right_over_left": 0.9716455696202532
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "greedy-focus-global",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12734860.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 0.9646414644526913,
+            "aggregate_percent_change_right_vs_left": -3.5358535547308723,
+            "median_task_percent_change_right_vs_left": 1.1937984496124043,
+            "median_task_ratio_right_over_left": 1.011937984496124
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2286.867975,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 0.9438963777521961,
+            "aggregate_percent_change_right_vs_left": -5.610362224780385,
+            "median_task_percent_change_right_vs_left": -6.337047565866588,
+            "median_task_ratio_right_over_left": 0.9366295243413341
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3904.68994,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 0.8075884391476164,
+            "aggregate_percent_change_right_vs_left": -19.241156085238366,
+            "median_task_percent_change_right_vs_left": -25.81818591237475,
+            "median_task_ratio_right_over_left": 0.7418181408762525
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 1271.8409082518192,
+            "right_sum_on_complete_pairs": 645.3870437069563,
+            "aggregate_ratio_right_over_left": 0.5074432183456489,
+            "aggregate_percent_change_right_vs_left": -49.255678165435114,
+            "median_task_percent_change_right_vs_left": -47.718679672549655,
+            "median_task_ratio_right_over_left": 0.5228132032745034
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 54784.0,
+            "right_sum_on_complete_pairs": 53282.0,
+            "aggregate_ratio_right_over_left": 0.9725832359813084,
+            "aggregate_percent_change_right_vs_left": -2.741676401869164,
+            "median_task_percent_change_right_vs_left": -2.9475532374983073,
+            "median_task_ratio_right_over_left": 0.9705244676250169
+          }
+        }
+      }
+    },
+    {
+      "left_arm": "greedy-focus-global",
+      "right_arm": "greedy-semantic_v3",
+      "solve_discordance": {
+        "planned_task_pair_count": 29,
+        "both_records_present_count": 29,
+        "left_only_solved_count": 2,
+        "right_only_solved_count": 0,
+        "both_solved_count": 16,
+        "neither_solved_count": 11,
+        "solved_left_count": 18,
+        "solved_right_count": 16
+      },
+      "paired_metrics": {
+        "total_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 14148754.0,
+          "right_sum_on_complete_pairs": 12430409.0,
+          "aggregate_ratio_right_over_left": 0.8785514964780644,
+          "aggregate_percent_change_right_vs_left": -12.14485035219356,
+          "median_task_percent_change_right_vs_left": -14.25853283691556,
+          "median_task_ratio_right_over_left": 0.8574146716308444
+        },
+        "agent_wall_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 2349.722736,
+          "right_sum_on_complete_pairs": 2034.5468740000001,
+          "aggregate_ratio_right_over_left": 0.8658667862504779,
+          "aggregate_percent_change_right_vs_left": -13.413321374952215,
+          "median_task_percent_change_right_vs_left": -1.958472848854087,
+          "median_task_ratio_right_over_left": 0.9804152715114591
+        },
+        "attempt_elapsed_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 3988.328478,
+          "right_sum_on_complete_pairs": 3263.8848550000002,
+          "aggregate_ratio_right_over_left": 0.8183590877742143,
+          "aggregate_percent_change_right_vs_left": -18.16409122257857,
+          "median_task_percent_change_right_vs_left": -21.178043690484284,
+          "median_task_ratio_right_over_left": 0.7882195630951572
+        },
+        "pack_total_seconds": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 1287.3373094598064,
+          "right_sum_on_complete_pairs": 879.772025955026,
+          "aggregate_ratio_right_over_left": 0.6834044344789453,
+          "aggregate_percent_change_right_vs_left": -31.65955655210547,
+          "median_task_percent_change_right_vs_left": -31.835753618171246,
+          "median_task_ratio_right_over_left": 0.6816424638182875
+        },
+        "pack_tokens": {
+          "planned_pair_count": 29,
+          "both_records_present_count": 29,
+          "complete_observed_pair_count": 29,
+          "missing_pair_count": 0,
+          "not_applicable_pair_count": 0,
+          "left_sum_on_complete_pairs": 56746.0,
+          "right_sum_on_complete_pairs": 55254.0,
+          "aggregate_ratio_right_over_left": 0.9737073978782645,
+          "aggregate_percent_change_right_vs_left": -2.6292602121735453,
+          "median_task_percent_change_right_vs_left": -2.5679758308157052,
+          "median_task_ratio_right_over_left": 0.974320241691843
+        }
+      },
+      "left_phase": "phase-a",
+      "right_phase": "phase-b",
+      "task_pair_count": 29,
+      "manifest_matched_input_sensitivity_excluding_sphinx_10325": {
+        "left_arm": "greedy-focus-global",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 13728523.0,
+            "right_sum_on_complete_pairs": 11189176.0,
+            "aggregate_ratio_right_over_left": 0.8150313038044952,
+            "aggregate_percent_change_right_vs_left": -18.49686961955048,
+            "median_task_percent_change_right_vs_left": -16.806324737031275,
+            "median_task_ratio_right_over_left": 0.8319367526296872
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2286.867975,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.8124739802698929,
+            "aggregate_percent_change_right_vs_left": -18.75260197301071,
+            "median_task_percent_change_right_vs_left": -7.847967215371526,
+            "median_task_ratio_right_over_left": 0.9215203278462847
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3904.68994,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 0.785356500291032,
+            "aggregate_percent_change_right_vs_left": -21.4643499708968,
+            "median_task_percent_change_right_vs_left": -21.397845807242312,
+            "median_task_ratio_right_over_left": 0.7860215419275769
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 1271.8409082518192,
+            "right_sum_on_complete_pairs": 864.8990761640016,
+            "aggregate_ratio_right_over_left": 0.6800371575976665,
+            "aggregate_percent_change_right_vs_left": -31.99628424023335,
+            "median_task_percent_change_right_vs_left": -31.969675133424225,
+            "median_task_ratio_right_over_left": 0.6803032486657578
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 54784.0,
+            "right_sum_on_complete_pairs": 53308.0,
+            "aggregate_ratio_right_over_left": 0.9730578271028038,
+            "aggregate_percent_change_right_vs_left": -2.694217289719625,
+            "median_task_percent_change_right_vs_left": -2.6353392667592015,
+            "median_task_ratio_right_over_left": 0.9736466073324079
+          }
+        }
+      }
+    }
+  ],
+  "input_mismatch_sensitivity": {
+    "excluded_task_id": "sphinx-doc__sphinx-10325",
+    "cross_phase_task_pair_denominator": 28,
+    "definition": "Cross-phase pair calculations excluding the single task whose A/B frozen task diagnostics/prompt differ. Symbol-list-order pool differences remain in other tasks, so this is not full candidate-input identity.",
+    "pair_results": [
+      {
+        "left_arm": "ordinary",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 11948786.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 1.028102269134287,
+            "aggregate_percent_change_right_vs_left": 2.810226913428693,
+            "median_task_percent_change_right_vs_left": 8.72106408069875,
+            "median_task_ratio_right_over_left": 1.0872106408069875
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2039.993357,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 1.058124228980026,
+            "aggregate_percent_change_right_vs_left": 5.812422898002589,
+            "median_task_percent_change_right_vs_left": 4.199412978740713,
+            "median_task_ratio_right_over_left": 1.0419941297874071
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2355.324529,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 1.3388314073809742,
+            "aggregate_percent_change_right_vs_left": 33.88314073809742,
+            "median_task_percent_change_right_vs_left": 46.427336190486145,
+            "median_task_ratio_right_over_left": 1.4642733619048616
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          }
+        }
+      },
+      {
+        "left_arm": "ordinary",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 11948786.0,
+            "right_sum_on_complete_pairs": 10770870.0,
+            "aggregate_ratio_right_over_left": 0.9014196086531301,
+            "aggregate_percent_change_right_vs_left": -9.85803913468699,
+            "median_task_percent_change_right_vs_left": -9.618862826352037,
+            "median_task_ratio_right_over_left": 0.9038113717364796
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2039.993357,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.9107974394251912,
+            "aggregate_percent_change_right_vs_left": -8.92025605748088,
+            "median_task_percent_change_right_vs_left": 5.827377701075953,
+            "median_task_ratio_right_over_left": 1.0582737770107595
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2355.324529,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 1.3019749882628595,
+            "aggregate_percent_change_right_vs_left": 30.19749882628595,
+            "median_task_percent_change_right_vs_left": 54.26416514501976,
+            "median_task_ratio_right_over_left": 1.5426416514501975
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 0,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 28,
+            "left_sum_on_complete_pairs": null,
+            "right_sum_on_complete_pairs": null,
+            "aggregate_ratio_right_over_left": null,
+            "aggregate_percent_change_right_vs_left": null,
+            "median_task_percent_change_right_vs_left": null,
+            "median_task_ratio_right_over_left": null
+          }
+        }
+      },
+      {
+        "left_arm": "greedy-structure",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 0,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 13,
+          "solved_left_count": 15,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12453739.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 0.9864165292046028,
+            "aggregate_percent_change_right_vs_left": -1.3583470795397234,
+            "median_task_percent_change_right_vs_left": 5.10242028876946,
+            "median_task_ratio_right_over_left": 1.0510242028876946
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2092.609609,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 1.0315189172009578,
+            "aggregate_percent_change_right_vs_left": 3.1518917200957786,
+            "median_task_percent_change_right_vs_left": 5.957163899355066,
+            "median_task_ratio_right_over_left": 1.0595716389935506
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3038.582833,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 1.0377806455539862,
+            "aggregate_percent_change_right_vs_left": 3.778064555398619,
+            "median_task_percent_change_right_vs_left": 5.376219928841297,
+            "median_task_ratio_right_over_left": 1.053762199288413
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 623.315071413992,
+            "right_sum_on_complete_pairs": 645.3870437069563,
+            "aggregate_ratio_right_over_left": 1.035410618650523,
+            "aggregate_percent_change_right_vs_left": 3.5410618650522974,
+            "median_task_percent_change_right_vs_left": 4.891377993710522,
+            "median_task_ratio_right_over_left": 1.0489137799371053
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 53387.0,
+            "right_sum_on_complete_pairs": 53282.0,
+            "aggregate_ratio_right_over_left": 0.9980332290632551,
+            "aggregate_percent_change_right_vs_left": -0.19667709367449104,
+            "median_task_percent_change_right_vs_left": 0.0,
+            "median_task_ratio_right_over_left": 1.0
+          }
+        }
+      },
+      {
+        "left_arm": "greedy-structure",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 1,
+          "right_only_solved_count": 1,
+          "both_solved_count": 14,
+          "neither_solved_count": 12,
+          "solved_left_count": 15,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12809930.0,
+            "right_sum_on_complete_pairs": 11189176.0,
+            "aggregate_ratio_right_over_left": 0.8734767481165002,
+            "aggregate_percent_change_right_vs_left": -12.652325188349977,
+            "median_task_percent_change_right_vs_left": 2.155374957712386,
+            "median_task_ratio_right_over_left": 1.0215537495771239
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2092.609609,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.8878964896313825,
+            "aggregate_percent_change_right_vs_left": -11.210351036861754,
+            "median_task_percent_change_right_vs_left": -6.31531941612502,
+            "median_task_ratio_right_over_left": 0.9368468058387498
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3038.582833,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 1.009211791989348,
+            "aggregate_percent_change_right_vs_left": 0.9211791989347962,
+            "median_task_percent_change_right_vs_left": 6.124731354101975,
+            "median_task_ratio_right_over_left": 1.0612473135410196
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 623.315071413992,
+            "right_sum_on_complete_pairs": 864.8990761640016,
+            "aggregate_ratio_right_over_left": 1.3875792770451958,
+            "aggregate_percent_change_right_vs_left": 38.75792770451958,
+            "median_task_percent_change_right_vs_left": 39.74281193305961,
+            "median_task_ratio_right_over_left": 1.3974281193305962
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 53387.0,
+            "right_sum_on_complete_pairs": 53308.0,
+            "aggregate_ratio_right_over_left": 0.9985202390094967,
+            "aggregate_percent_change_right_vs_left": -0.1479760990503287,
+            "median_task_percent_change_right_vs_left": 0.0,
+            "median_task_ratio_right_over_left": 1.0
+          }
+        }
+      },
+      {
+        "left_arm": "greedy-focus-global",
+        "right_arm": "greedy-spans_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 27,
+            "missing_pair_count": 1,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 12734860.0,
+            "right_sum_on_complete_pairs": 12284574.0,
+            "aggregate_ratio_right_over_left": 0.9646414644526913,
+            "aggregate_percent_change_right_vs_left": -3.5358535547308723,
+            "median_task_percent_change_right_vs_left": 1.1937984496124043,
+            "median_task_ratio_right_over_left": 1.011937984496124
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2286.867975,
+            "right_sum_on_complete_pairs": 2158.566398,
+            "aggregate_ratio_right_over_left": 0.9438963777521961,
+            "aggregate_percent_change_right_vs_left": -5.610362224780385,
+            "median_task_percent_change_right_vs_left": -6.337047565866588,
+            "median_task_ratio_right_over_left": 0.9366295243413341
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3904.68994,
+            "right_sum_on_complete_pairs": 3153.382454,
+            "aggregate_ratio_right_over_left": 0.8075884391476164,
+            "aggregate_percent_change_right_vs_left": -19.241156085238366,
+            "median_task_percent_change_right_vs_left": -25.81818591237475,
+            "median_task_ratio_right_over_left": 0.7418181408762525
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 1271.8409082518192,
+            "right_sum_on_complete_pairs": 645.3870437069563,
+            "aggregate_ratio_right_over_left": 0.5074432183456489,
+            "aggregate_percent_change_right_vs_left": -49.255678165435114,
+            "median_task_percent_change_right_vs_left": -47.718679672549655,
+            "median_task_ratio_right_over_left": 0.5228132032745034
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 54784.0,
+            "right_sum_on_complete_pairs": 53282.0,
+            "aggregate_ratio_right_over_left": 0.9725832359813084,
+            "aggregate_percent_change_right_vs_left": -2.741676401869164,
+            "median_task_percent_change_right_vs_left": -2.9475532374983073,
+            "median_task_ratio_right_over_left": 0.9705244676250169
+          }
+        }
+      },
+      {
+        "left_arm": "greedy-focus-global",
+        "right_arm": "greedy-semantic_v3",
+        "solve_discordance": {
+          "planned_task_pair_count": 28,
+          "both_records_present_count": 28,
+          "left_only_solved_count": 2,
+          "right_only_solved_count": 0,
+          "both_solved_count": 15,
+          "neither_solved_count": 11,
+          "solved_left_count": 17,
+          "solved_right_count": 15
+        },
+        "paired_metrics": {
+          "total_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 13728523.0,
+            "right_sum_on_complete_pairs": 11189176.0,
+            "aggregate_ratio_right_over_left": 0.8150313038044952,
+            "aggregate_percent_change_right_vs_left": -18.49686961955048,
+            "median_task_percent_change_right_vs_left": -16.806324737031275,
+            "median_task_ratio_right_over_left": 0.8319367526296872
+          },
+          "agent_wall_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 2286.867975,
+            "right_sum_on_complete_pairs": 1858.020726,
+            "aggregate_ratio_right_over_left": 0.8124739802698929,
+            "aggregate_percent_change_right_vs_left": -18.75260197301071,
+            "median_task_percent_change_right_vs_left": -7.847967215371526,
+            "median_task_ratio_right_over_left": 0.9215203278462847
+          },
+          "attempt_elapsed_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 3904.68994,
+            "right_sum_on_complete_pairs": 3066.573626,
+            "aggregate_ratio_right_over_left": 0.785356500291032,
+            "aggregate_percent_change_right_vs_left": -21.4643499708968,
+            "median_task_percent_change_right_vs_left": -21.397845807242312,
+            "median_task_ratio_right_over_left": 0.7860215419275769
+          },
+          "pack_total_seconds": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 1271.8409082518192,
+            "right_sum_on_complete_pairs": 864.8990761640016,
+            "aggregate_ratio_right_over_left": 0.6800371575976665,
+            "aggregate_percent_change_right_vs_left": -31.99628424023335,
+            "median_task_percent_change_right_vs_left": -31.969675133424225,
+            "median_task_ratio_right_over_left": 0.6803032486657578
+          },
+          "pack_tokens": {
+            "planned_pair_count": 28,
+            "both_records_present_count": 28,
+            "complete_observed_pair_count": 28,
+            "missing_pair_count": 0,
+            "not_applicable_pair_count": 0,
+            "left_sum_on_complete_pairs": 54784.0,
+            "right_sum_on_complete_pairs": 53308.0,
+            "aggregate_ratio_right_over_left": 0.9730578271028038,
+            "aggregate_percent_change_right_vs_left": -2.694217289719625,
+            "median_task_percent_change_right_vs_left": -2.6353392667592015,
+            "median_task_ratio_right_over_left": 0.9736466073324079
+          }
+        }
+      }
+    ]
+  },
+  "pool_consistency": {
+    "path": "bench/broad_eval/proposal-audit/pool-consistency.final-ab-20261014T0606Z.json",
+    "sha256": "857de92528482c2751744e14f847d91a0c6521d6a511f781b5898f22f56346d0",
+    "expected_immutable_sha256": "857de92528482c2751744e14f847d91a0c6521d6a511f781b5898f22f56346d0",
+    "pair_count": 58,
+    "load_error_count": 0,
+    "reconstructed_side_count": 116,
+    "reconstruction_match_count": 116,
+    "exact_original_pool_hash_equal_count": 4,
+    "exact_original_pool_hash_different_count": 54,
+    "candidate_ids_identical_count": 56,
+    "candidate_ids_differ_count": 2,
+    "canonicalized_symbol_fingerprint_equal_count": 56,
+    "protected_field_difference_counts": {
+      "symbols": 338
+    },
+    "task_field_difference_pair_counts": {
+      "diagnostics": 2,
+      "eligibility": 2,
+      "split": 2
+    },
+    "semantic_pairs": 29,
+    "semantic_serialized_documents_compared": 3698,
+    "semantic_serialized_documents_different": 101,
+    "semantic_pairs_with_any_document_difference": 22,
+    "semantic_truncation_checked": false,
+    "interpretation": "Pool fingerprints are kept as recorded. Symbol-list order changes are real input differences for semantic symbols[:24]; canonicalized fingerprints only diagnose ordering. Sphinx 10325 also has prompt/task fields and 14 candidate IDs per arm outside the common set."
+  },
+  "phase_c_exclusion": {
+    "planned_attempt_count": 30,
+    "recorded_attempt_count": 30,
+    "agent_failure_count": 30,
+    "observed_usage_count": 0,
+    "graded_test_pass_count": 3,
+    "included_in_primary_metrics": false,
+    "reason": "All 30 processes failed quota; zero usage observed. Three passing grader results were on partial patches, so this is an unusable replication batch, not a clean replication."
+  },
+  "interpretation_limits": [
+    "This is a native agent campaign on Django, SymPy, and Sphinx issue tasks, not an official SWE-bench score.",
+    "One attempt per task/arm is descriptive; no confidence intervals or significance claims are made.",
+    "Solve rate is task-level agent-and-grader outcome; paired token ratios use only task pairs with usage observed on both sides.",
+    "Cached input is a subset of input, not an additional token category. Total = input + output; uncached input = input - cached input.",
+    "Benchmark attempt elapsed includes checkout/snapshot and independent grading; it is not exact user completion latency. Agent wall excludes checkout, pack preparation, and grading. Pack time excludes tokenizer initialization and import startup.",
+    "Pack token/time counters are preparation metrics and are separate from model input/output tokens.",
+    "Phase A/B input/pool diagnostics include a Sphinx 10325 manifest/task-prompt mismatch and symbol ordering variations; results preserve all 29 tasks, with a separate 28-task sensitivity view.",
+    "Phase C was excluded from primary estimates because all 30 agent processes failed quota and usage was absent; three test passes were partial patches and do not constitute clean replication."
+  ],
+  "leadtable_28_common_usage_crosscheck": {
+    "baseline_arm": "ordinary",
+    "common_usage_task_count": 28,
+    "missing_usage_task": "sympy__sympy-13043",
+    "exclusion_reason": "ordinary and spans usage are unavailable after timeout on this task; all candidates use the same 28-task usage-complete subset for this comparison.",
+    "candidates": [
+      {
+        "candidate_arm": "greedy-structure",
+        "candidate_phase": "phase-a",
+        "common_usage_task_count": 28,
+        "total_tokens_change_percent": 5.155591802258064,
+        "uncached_input_tokens_change_percent": 0.3004938335002372,
+        "all_29_agent_wall_change_percent": 2.3940293395183776,
+        "all_29_benchmark_elapsed_change_percent": 28.121656040425247,
+        "ordinary_solves": 18,
+        "candidate_solves": 16,
+        "all_29_agent_wall_pair_count": 29,
+        "all_29_elapsed_pair_count": 29
+      },
+      {
+        "candidate_arm": "greedy-focus-global",
+        "candidate_phase": "phase-a",
+        "common_usage_task_count": 28,
+        "total_tokens_change_percent": 6.4349709480252315,
+        "uncached_input_tokens_change_percent": 9.274569714398195,
+        "all_29_agent_wall_change_percent": 10.236648287651807,
+        "all_29_benchmark_elapsed_change_percent": 62.65356062847158,
+        "ordinary_solves": 18,
+        "candidate_solves": 18,
+        "all_29_agent_wall_pair_count": 29,
+        "all_29_elapsed_pair_count": 29
+      },
+      {
+        "candidate_arm": "greedy-spans_v3",
+        "candidate_phase": "phase-b",
+        "common_usage_task_count": 28,
+        "total_tokens_change_percent": 13.565482135756035,
+        "uncached_input_tokens_change_percent": 3.52667300005991,
+        "all_29_agent_wall_change_percent": 10.42598668389454,
+        "all_29_benchmark_elapsed_change_percent": 37.14660236552094,
+        "ordinary_solves": 18,
+        "candidate_solves": 16,
+        "all_29_agent_wall_pair_count": 29,
+        "all_29_elapsed_pair_count": 29
+      },
+      {
+        "candidate_arm": "greedy-semantic_v3",
+        "candidate_phase": "phase-b",
+        "common_usage_task_count": 28,
+        "total_tokens_change_percent": -2.812695569366519,
+        "uncached_input_tokens_change_percent": -5.000813070754273,
+        "all_29_agent_wall_change_percent": -4.549747620146693,
+        "all_29_benchmark_elapsed_change_percent": 33.10901949914384,
+        "ordinary_solves": 18,
+        "candidate_solves": 16,
+        "all_29_agent_wall_pair_count": 29,
+        "all_29_elapsed_pair_count": 29
+      }
+    ],
+    "crosscheck_passes_expected_reported_values": true
+  }
+}

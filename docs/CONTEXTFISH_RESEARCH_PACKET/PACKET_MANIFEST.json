@@ -1,0 +1,277 @@
+{
+  "schema": "contextfish.reasoning-packet.v1",
+  "purpose": "Mathematical research prompt and selected supporting evidence/source",
+  "file_count": 54,
+  "files": [
+    {
+      "path": "IMPLEMENTATION_CONTRACT.md",
+      "bytes": 7027,
+      "sha256": "dba35b980903faddf823329bd422fdbb5c8ed30d072b6a0f6aeea6e3b436cdc6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12207,
+      "sha256": "715552be1cdf73ff06f26ceccd8f3870b09ee70bf8713cc391d4f2736058cdf3"
+    },
+    {
+      "path": "bench/broad_eval/AMENDMENT_01.md",
+      "bytes": 2445,
+      "sha256": "f5a5baeb60c4ffb3b55d12bf75c7d877ab963b3e57cf47f9596b863a49f22de3"
+    },
+    {
+      "path": "bench/broad_eval/AMENDMENT_02.md",
+      "bytes": 1745,
+      "sha256": "42a3fe9e4d4e051e5fd21f1d66e35323abbce84714e5c6316b81b61f2f9a3f04"
+    },
+    {
+      "path": "bench/broad_eval/AMENDMENT_03.md",
+      "bytes": 1361,
+      "sha256": "9960f6f0eb92f543fd0e82628b1a51bae856c062bffa705ca871577595c39d35"
+    },
+    {
+      "path": "bench/broad_eval/PROTOCOL.md",
+      "bytes": 5289,
+      "sha256": "a82c41ede9e221d30d341419d9f528ab9b474e5a79c0d20c6a3e8964b6e395f9"
+    },
+    {
+      "path": "bench/broad_eval/completion-audit.json",
+      "bytes": 38539,
+      "sha256": "bb36ce1642dcb06438d480a4e5ae72ae694e67e387551ee0620998f1903a77f1"
+    },
+    {
+      "path": "bench/broad_eval/completion-audit.md",
+      "bytes": 17207,
+      "sha256": "4edf0df71688dbc4931b8c6514920ccac7fbe6eb602855e66d456bf132e3f07c"
+    },
+    {
+      "path": "bench/broad_eval/proposal-audit/pool-consistency.md",
+      "bytes": 4723,
+      "sha256": "8a97ac040329c09583188606ff448b9a52963d6864305308d36479fa78549805"
+    },
+    {
+      "path": "bench/broad_eval/proposal-audit/terminal-primary-metrics.json",
+      "bytes": 126920,
+      "sha256": "83f70337ebb59727cbbb1e850da3cba44ab8f09d0fdfd318d67b8d1a0ae49b08"
+    },
+    {
+      "path": "bench/broad_eval/proposal-audit/terminal-primary-metrics.md",
+      "bytes": 9482,
+      "sha256": "21cbcdca273bb147bd3127a241a0b18de453e7cb6b730315d70d29d4b19fe3c4"
+    },
+    {
+      "path": "docs/BROAD_EVALUATION_REPORT.md",
+      "bytes": 12020,
+      "sha256": "383fbd4cfa0279c15df1222661815889b056fd8567b2925b89f4db5a6ed44e0b"
+    },
+    {
+      "path": "docs/CHESS_MAPPING_EXPERIMENT.md",
+      "bytes": 13476,
+      "sha256": "ff90cd6a2d25d44a134fe0243ee8e69ef93a135fb57d22b82c11dcf418e26c5d"
+    },
+    {
+      "path": "docs/CHESS_SEMANTICS_RESEARCH.md",
+      "bytes": 13584,
+      "sha256": "fcf7c63a086429147aec62db2592e9e1d09ded0bf0bcd303ffdba57d19f3df49"
+    },
+    {
+      "path": "docs/CONTEXTFISH_DEEP_RESEARCH_PROMPT.md",
+      "bytes": 61845,
+      "sha256": "0b7a06e78ea0726b73d7f8beaac8b28e93b3822976a9a60c087750f0f6e2699c"
+    },
+    {
+      "path": "docs/CONTEXT_MANAGEMENT_RESEARCH.md",
+      "bytes": 21396,
+      "sha256": "eb3a10f97b67e3e6d93a22cfc1d119a0102f586d148c6cfc77528e62f5acf2de"
+    },
+    {
+      "path": "docs/EVALUATOR_LOOP_REPORT.md",
+      "bytes": 16005,
+      "sha256": "1d60e52cd077c91888beaf8e288ff486ecc9619fd235b485a3fe2e58833cafac"
+    },
+    {
+      "path": "docs/PRETRAINED_EVALUATOR_RESEARCH.md",
+      "bytes": 9330,
+      "sha256": "1860251149f20b21470df2c36a63fe4be5022753ef5c8e9948faa5ae38a4b661"
+    },
+    {
+      "path": "docs/REPEATED_EVAL_REPORT.md",
+      "bytes": 7590,
+      "sha256": "85a8ea8747f131df83e0d05310ff8037f340a6b74e2e99195d409cf227a37e38"
+    },
+    {
+      "path": "docs/REUSABLE_COMPONENTS.md",
+      "bytes": 12172,
+      "sha256": "32ae8ba575e7541ca0002cc96f997656cf2be66fccfdab1a8d542893632a8e21"
+    },
+    {
+      "path": "docs/TRANSFERABLE_METHODS.md",
+      "bytes": 9224,
+      "sha256": "a648b36a3f56f7804c5650eb1dc0cc005e1571f581c507b714ef2ecc27f3a3ad"
+    },
+    {
+      "path": "docs/evidence/broad-eval-primary-attempts.csv",
+      "bytes": 37332,
+      "sha256": "476343f9c2e76d84d2d91e5e6d687dafd2d1a62f395968bb6237028e7b82e55a"
+    },
+    {
+      "path": "experiments/evaluators-v3/semantic/README.md",
+      "bytes": 9490,
+      "sha256": "a859c1a2570d9b8d315274df34853fedad9409c39151770b3267fca8c79d61a3"
+    },
+    {
+      "path": "experiments/evaluators-v3/semantic/evaluator.py",
+      "bytes": 14331,
+      "sha256": "63918c9c95617446158787585115096934416f6f90b0e46a4e6980186f8143d0"
+    },
+    {
+      "path": "experiments/evaluators-v3/semantic/score_cli.py",
+      "bytes": 5378,
+      "sha256": "e1b8ab95d3201682419816a99755b88410df45fb0f7d5756a3deb286c7da13d1"
+    },
+    {
+      "path": "experiments/evaluators-v3/spans/README.md",
+      "bytes": 6155,
+      "sha256": "45bccb0b33049b7518ef1caec6019816890d1ef683b06cee5849b455170b4ee4"
+    },
+    {
+      "path": "experiments/evaluators-v3/spans/evaluator_spans.py",
+      "bytes": 25332,
+      "sha256": "1e65334e3b82af21b4a7ce5e27def4fd5e8054ef90d6d0ec33bfdb4714a9c484"
+    },
+    {
+      "path": "experiments/evaluators-v3/utility/research.md",
+      "bytes": 10085,
+      "sha256": "52441059136e4fb021d074af14c2a532c3807e483143209bf9bfa01ca7c62cdc"
+    },
+    {
+      "path": "experiments/evaluators-v3/utility/utility.py",
+      "bytes": 12444,
+      "sha256": "67fd08d350f630317c1b7d5a20d15f6f6b3a94792de5649c650b3c99c0bbc0cf"
+    },
+    {
+      "path": "src/contextfish/__init__.py",
+      "bytes": 90,
+      "sha256": "c5882d7b45286c0aca2c5291d403d2bd8095b2ab3f6a6b31ee89c991bc3576bd"
+    },
+    {
+      "path": "src/contextfish/__main__.py",
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/contextfish/_rust/Cargo.lock",
+      "bytes": 2673,
+      "sha256": "ce6b3fb707218e7d0dfe91508a6a2c685f5aed673bf9f8e617768c04921a1c96"
+    },
+    {
+      "path": "src/contextfish/_rust/Cargo.toml",
+      "bytes": 169,
+      "sha256": "71127e50859b2848911408ccfebedf70817709a1f5b499ecd098a21cf097e68a"
+    },
+    {
+      "path": "src/contextfish/_rust/src/lib.rs",
+      "bytes": 50880,
+      "sha256": "3e3345c734b20c2944d36048f1a5de5b2ddd03ddecb6fc21dd6060fa0005ead5"
+    },
+    {
+      "path": "src/contextfish/_rust/src/main.rs",
+      "bytes": 671,
+      "sha256": "ea48ad9d2564492d8b2a94899ddb095754f0b14e37bb46c9cffd701a9a2aad73"
+    },
+    {
+      "path": "src/contextfish/benchmark.py",
+      "bytes": 50769,
+      "sha256": "cd70618377505f48f77c208d35de839b6859abc3380727eba2c49d65638a4dec"
+    },
+    {
+      "path": "src/contextfish/chess_mapping.py",
+      "bytes": 15332,
+      "sha256": "ecee20ca8882482828d92d11329c2d503d9a1f32c02b8faa6c4792eebd00f849"
+    },
+    {
+      "path": "src/contextfish/chess_semantics.py",
+      "bytes": 12213,
+      "sha256": "81c525764a6192f4bb90adc74700e97ba10b17697bd09df37857f769bbd7d1ce"
+    },
+    {
+      "path": "src/contextfish/cli.py",
+      "bytes": 5702,
+      "sha256": "62a0f3efbaf6bf4c9f52f1ee559673bed607915f71860160cb168432ee7535c4"
+    },
+    {
+      "path": "src/contextfish/core.py",
+      "bytes": 2686,
+      "sha256": "af8197b558d93b2a81e0fd6c0792cd3bd88f22d53eef13c8162693ef6d27c71a"
+    },
+    {
+      "path": "src/contextfish/cpp_indexer.py",
+      "bytes": 45584,
+      "sha256": "9c8260a324ea9938a86b9e3e9cd5495b42222b2ec139148f7b5c710a025aeb0f"
+    },
+    {
+      "path": "src/contextfish/evaluation.py",
+      "bytes": 4115,
+      "sha256": "ba32a585ae31e170d53bbb9cef1d1ccd53099cb2b58b27c9f3a18895113e4a1c"
+    },
+    {
+      "path": "src/contextfish/evaluator_bm25.py",
+      "bytes": 30591,
+      "sha256": "f7db2382a944d758426224ed8fa68662d5a0c3006112182c49b0783e545c059c"
+    },
+    {
+      "path": "src/contextfish/evaluator_calibrated.py",
+      "bytes": 11907,
+      "sha256": "c6503e5256dd5006e110441142348879d59653c3e1194a9a05a8435fee19bf83"
+    },
+    {
+      "path": "src/contextfish/evaluator_focus.py",
+      "bytes": 24005,
+      "sha256": "d96184a6f2650c728a522e2bf373ef9f44c0759cbe216f211965c42829e62c75"
+    },
+    {
+      "path": "src/contextfish/evaluator_graph.py",
+      "bytes": 13772,
+      "sha256": "d684c370219d4d656c82932fdeb35146588a113aa731b735e60f14000163e23e"
+    },
+    {
+      "path": "src/contextfish/evaluator_structure.py",
+      "bytes": 32077,
+      "sha256": "fd402eb27c55ba5aae7b1b4575c81d142c28b34cfcf6383ba0a8601753d17428"
+    },
+    {
+      "path": "src/contextfish/indexer.py",
+      "bytes": 64080,
+      "sha256": "775db46480a45c9dafa056cc320bdde4511196d87f5cbdcf03f65788801c7d8b"
+    },
+    {
+      "path": "src/contextfish/packing.py",
+      "bytes": 7947,
+      "sha256": "1ca899300a268c55268d42cbd59a3b4c2040bb9d225e47e0acbaf2a4b7eeb9cf"
+    },
+    {
+      "path": "src/contextfish/rendering.py",
+      "bytes": 1905,
+      "sha256": "c7fd96ef75169acb1ec3bb72986ffecbfc50b8aa34403461be31305b3f4aae1f"
+    },
+    {
+      "path": "src/contextfish/retrieval.py",
+      "bytes": 42192,
+      "sha256": "b39e7ac085d0be459746ef40f448e3a1dcd738d3c23d54a5437c9e241bfae41e"
+    },
+    {
+      "path": "src/contextfish/retrieval_global.py",
+      "bytes": 21091,
+      "sha256": "c967e08bc2624f708cab38b43bd1cbd990143cd2343214b4ba52e2d61633eaf0"
+    },
+    {
+      "path": "src/contextfish/runner.py",
+      "bytes": 23466,
+      "sha256": "7923473fa2f665c92c7d7fa57216605d63fc1ce109a404c63c86ed710bbec31f"
+    },
+    {
+      "path": "src/contextfish/tokenizer.py",
+      "bytes": 1353,
+      "sha256": "d96c2193a74732a5ce3e4de12bb57586fa14cd34905d1e2077af886e26f1fcf0"
+    }
+  ]
+}
